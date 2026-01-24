@@ -53,71 +53,66 @@ const Projects = () => {
   return (
     <Layout>
       {/* Hero Section */}
-      <section className="snap-section-hero relative bg-gray-900 overflow-hidden">
-        {/* Background Image Grid */}
-        <div className="absolute inset-0 grid grid-cols-3 gap-1 opacity-40">
-          <div className="relative overflow-hidden">
-            <img
-              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop"
-              alt=""
-              className="w-full h-full object-cover scale-110"
-            />
-          </div>
-          <div className="relative overflow-hidden">
-            <img
-              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop"
-              alt=""
-              className="w-full h-full object-cover scale-110"
-            />
-          </div>
-          <div className="relative overflow-hidden">
-            <img
-              src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800&auto=format&fit=crop"
-              alt=""
-              className="w-full h-full object-cover scale-110"
-            />
+      <section className="snap-section-hero relative bg-primary overflow-hidden h-screen flex items-center justify-center">
+        {/* Background Image with Zoom Effect */}
+        <div className="absolute inset-0 overflow-hidden">
+          <div className="absolute inset-0 bg-black/60 z-10"></div> {/* Dark overlay */}
+          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div> {/* Gradient vignette */}
+          <img
+            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2700&auto=format&fit=crop"
+            alt="Our Projects"
+            className="w-full h-full object-cover transition-transform duration-[20000ms] hover:scale-110 motion-safe:animate-pulse-slow scale-105"
+            style={{ animation: 'none', transform: 'scale(1.05)' }} // Static scale for stability
+          />
+        </div>
+
+        <div className="container relative z-20 text-center px-4 pt-10">
+          <div className="max-w-4xl mx-auto flex flex-col items-center animate-fade-in-up">
+
+            {/* Brand Line */}
+            <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.5s_forwards]">
+              <span className="inline-block py-1.5 px-5 border border-white/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-white/90 backdrop-blur-md bg-white/5">
+                Our Work • Portfolio
+              </span>
+            </div>
+
+            {/* Headline */}
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight mb-8 leading-[1.1] text-white drop-shadow-2xl">
+              Projects That <br className="hidden md:block" />
+              <span className="bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent">Inspire</span> Excellence.
+            </h1>
+
+            {/* Two Line Copy */}
+            <div className="space-y-4 mb-12">
+              <p className="text-base md:text-xl text-gray-300 font-light max-w-2xl mx-auto leading-relaxed">
+                Discover how Nova Decorative transforms ordinary spaces into extraordinary experiences.
+              </p>
+            </div>
+
+            {/* Stats Row - Keeping the stats but styling them more minimally like the home aesthetic if needed, but for now just cleaner text */}
+            <div className="flex items-center justify-center gap-8 md:gap-16 opacity-80">
+              <div className="text-center">
+                <div className="text-2xl md:text-3xl font-light text-white mb-1">150+</div>
+                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Projects</div>
+              </div>
+              <div className="w-px h-8 bg-white/20"></div>
+              <div className="text-center">
+                <div className="text-2xl md:text-3xl font-light text-white mb-1">25+</div>
+                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Cities</div>
+              </div>
+              <div className="w-px h-8 bg-white/20"></div>
+              <div className="text-center">
+                <div className="text-2xl md:text-3xl font-light text-white mb-1">98%</div>
+                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Satisfaction</div>
+              </div>
+            </div>
+
           </div>
         </div>
 
-        {/* Gradient Overlay */}
-        <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/50 to-black/80"></div>
-
-        {/* Content */}
-        <div className="container relative z-10 text-center py-20">
-          {/* Label */}
-          <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full mb-8 border border-white/10">
-            <span className="w-2 h-2 bg-accent rounded-full animate-pulse"></span>
-            <span className="text-xs font-medium text-white/80 uppercase tracking-widest">Portfolio</span>
-          </div>
-
-          {/* Main Heading */}
-          <h1 className="text-5xl md:text-6xl lg:text-7xl font-light mb-6 text-white tracking-tight">
-            <span className="block">Our</span>
-            <span className="block font-semibold text-accent">Projects</span>
-          </h1>
-
-          {/* Subtitle */}
-          <p className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed mb-10 font-light">
-            Discover how Nova Decorative transforms ordinary spaces into extraordinary experiences.
-          </p>
-
-          {/* Stats Row */}
-          <div className="flex items-center justify-center gap-8 md:gap-16">
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-1">150+</div>
-              <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Projects</div>
-            </div>
-            <div className="w-px h-12 bg-white/20"></div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-1">25+</div>
-              <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Cities</div>
-            </div>
-            <div className="w-px h-12 bg-white/20"></div>
-            <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-white mb-1">98%</div>
-              <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Satisfaction</div>
-            </div>
-          </div>
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
+          <div className="w-[1px] h-16 bg-gradient-to-b from-transparent via-white to-transparent"></div>
         </div>
       </section>
 
