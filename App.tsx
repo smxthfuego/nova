@@ -1,5 +1,5 @@
 import React from 'react';
-import { HashRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import ProductList from './pages/ProductList';
 import ProductDetail from './pages/ProductDetail';
@@ -8,7 +8,6 @@ import Dealer from './pages/Dealer';
 import Contact from './pages/Contact';
 import Projects from './pages/Projects';
 import Installation from './pages/Installation';
-import { Layout } from './components/Layout';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -18,9 +17,25 @@ const ScrollToTop = () => {
   return null;
 };
 
+// Component to handle redirect from legacy hash URLs
+const RedirectOldHashRoutes = () => {
+  React.useEffect(() => {
+    // Check if we have a hash path (e.g., /#/about)
+    if (window.location.hash) {
+      const hashPath = window.location.hash.replace(/^#/, '');
+      if (hashPath) {
+        // Replace with the clean path
+        window.history.replaceState(null, '', hashPath);
+      }
+    }
+  }, []);
+  return null;
+};
+
 const App: React.FC = () => {
   return (
     <Router>
+      <RedirectOldHashRoutes />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
