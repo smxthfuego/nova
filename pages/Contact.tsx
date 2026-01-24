@@ -1,0 +1,240 @@
+import React, { useState } from "react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
+import { MapPin, Phone, Mail, Send, Clock, ShieldCheck, PenTool, Truck } from "lucide-react";
+import SendButton from "@/components/ui/send-button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
+import { Card, CardContent } from "@/components/ui/card";
+
+const Contact = () => {
+  const [formData, setFormData] = useState({
+    fullName: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: ""
+  });
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+
+    // Format the message for WhatsApp
+    const whatsappMessage = `*New Inquiry from Website*%0A%0A` +
+      `*Name:* ${formData.fullName}%0A` +
+      `*Email:* ${formData.email}%0A` +
+      `*Phone:* ${formData.phone || 'Not provided'}%0A` +
+      `*Subject:* ${formData.subject}%0A%0A` +
+      `*Message:*%0A${formData.message}`;
+
+    // WhatsApp number
+    const whatsappNumber = "919558011107"; // Updated to Nova Decorative contact
+
+    // Open WhatsApp with pre-filled message
+    window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, '_blank');
+  };
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
+    setFormData({
+      ...formData,
+      [e.target.name]: e.target.value
+    });
+  };
+
+  return (
+    <div className="w-full bg-white">
+      <Navbar />
+
+      {/* Hero Section */}
+      <section className="relative pt-32 pb-20 px-4 sm:px-6 bg-white overflow-hidden">
+        {/* Background Decorative Elements */}
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2" />
+
+        <div className="container mx-auto max-w-7xl relative z-10 text-center mt-16 md:mt-24">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl font-light mb-6 text-primary tracking-tight">
+            Let's Transform Your <span className="font-serif italic text-accent">Space</span>
+          </h1>
+          <p className="text-lg text-secondary font-light max-w-2xl mx-auto leading-relaxed">
+            Whether you're looking for premium ceiling tiles, wall panels, or a complete design consultation, we're here to bring your vision to life.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-16 px-4 sm:px-6">
+        <div className="container mx-auto max-w-7xl">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24">
+
+            {/* Contact Information */}
+            <div className="space-y-10">
+              <div>
+                <h2 className="text-3xl font-light text-primary mb-6">Contact Information</h2>
+                <p className="text-secondary leading-relaxed mb-8">
+                  Visit our showroom to see our collection in person, or reach out to us directly. We're committed to providing exceptional service for all your decorative needs.
+                </p>
+
+                <div className="space-y-6">
+                  <div className="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-100 transition-colors hover:border-accent/20 hover:shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center shrink-0 text-accent">
+                      <MapPin className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-medium text-primary mb-1">The Office</h3>
+                      <p className="text-secondary text-sm leading-relaxed">
+                        "Bansi" Shiv Srushti Park-1, <br />
+                        Pedak Road, Rajkot-360003
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-100 transition-colors hover:border-accent/20 hover:shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center shrink-0 text-accent">
+                      <Phone className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-medium text-primary mb-1">Phone</h3>
+                      <p className="text-secondary text-sm">
+                        <a href="tel:+919558011107" className="hover:text-accent transition-colors">+91 95580 11107</a>
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-100 transition-colors hover:border-accent/20 hover:shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center shrink-0 text-accent">
+                      <Mail className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-medium text-primary mb-1">Email</h3>
+                      <p className="text-secondary text-sm">
+                        <a href="mailto:info@novadecorative.com" className="hover:text-accent transition-colors">info@novadecorative.com</a>
+                      </p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start gap-4 p-4 rounded-xl bg-white border border-gray-100 transition-colors hover:border-accent/20 hover:shadow-sm">
+                    <div className="w-10 h-10 rounded-full bg-white shadow-sm flex items-center justify-center shrink-0 text-accent">
+                      <Clock className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-medium text-primary mb-1">Business Hours</h3>
+                      <p className="text-secondary text-sm">Mon - Sat: 9:00 AM - 7:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* Mini Features Grid */}
+              <div className="grid grid-cols-3 gap-4 pt-8 border-t border-gray-100">
+                <div className="text-center group">
+                  <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
+                    <ShieldCheck className="w-6 h-6 text-accent" strokeWidth={1.5} />
+                  </div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-primary">Premium Quality</h4>
+                </div>
+                <div className="text-center group">
+                  <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
+                    <Truck className="w-6 h-6 text-accent" strokeWidth={1.5} />
+                  </div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-primary">Pan-India Delivery</h4>
+                </div>
+                <div className="text-center group">
+                  <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
+                    <PenTool className="w-6 h-6 text-accent" strokeWidth={1.5} />
+                  </div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-primary">Custom Designs</h4>
+                </div>
+              </div>
+            </div>
+
+            {/* Contact Form */}
+            <div className="relative">
+              <Card className="bg-white border-none shadow-2xl shadow-gray-200/50">
+                <CardContent className="p-8 md:p-10">
+                  <div className="mb-8">
+                    <h3 className="text-2xl font-light text-primary mb-2">Send us a message</h3>
+                    <p className="text-sm text-secondary">Fill out the form below and we'll get back to you shortly.</p>
+                  </div>
+
+                  <form className="space-y-5" onSubmit={handleSubmit}>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                      <div className="space-y-2">
+                        <label className="text-xs font-bold uppercase tracking-wider text-secondary">Name</label>
+                        <Input
+                          name="fullName"
+                          value={formData.fullName}
+                          onChange={handleInputChange}
+                          placeholder="Your Name"
+                          className="bg-white border-gray-100 focus:bg-white focus:border-accent transition-all h-11"
+                          required
+                        />
+                      </div>
+                      <div className="space-y-2">
+                        <label className="text-xs font-bold uppercase tracking-wider text-secondary">Phone</label>
+                        <Input
+                          type="tel"
+                          name="phone"
+                          value={formData.phone}
+                          onChange={handleInputChange}
+                          placeholder="+91 Phone Number"
+                          className="bg-white border-gray-100 focus:bg-white focus:border-accent transition-all h-11"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="space-y-2">
+                      <label className="text-xs font-bold uppercase tracking-wider text-secondary">Email</label>
+                      <Input
+                        type="email"
+                        name="email"
+                        value={formData.email}
+                        onChange={handleInputChange}
+                        placeholder="your@email.com"
+                        className="bg-white border-gray-100 focus:bg-white focus:border-accent transition-all h-11"
+                        required
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <label className="text-xs font-bold uppercase tracking-wider text-secondary">Subject</label>
+                      <Input
+                        name="subject"
+                        value={formData.subject}
+                        onChange={handleInputChange}
+                        placeholder="Project Inquiry / Product Question"
+                        className="bg-white border-gray-100 focus:bg-white focus:border-accent transition-all h-11"
+                        required
+                      />
+                    </div>
+
+                    <div className="space-y-2">
+                      <label className="text-xs font-bold uppercase tracking-wider text-secondary">Message</label>
+                      <Textarea
+                        name="message"
+                        value={formData.message}
+                        onChange={handleInputChange}
+                        placeholder="Tell us about your project requirements..."
+                        rows={4}
+                        className="bg-white border-gray-100 focus:bg-white focus:border-accent transition-all resize-none"
+                        required
+                      />
+                    </div>
+
+                    <SendButton type="submit" className="w-full shadow-none">
+                      <span className="flex items-center justify-center gap-2">
+                        <Send className="h-4 w-4" />
+                        Send Message
+                      </span>
+                    </SendButton>
+                  </form>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </div>
+  );
+};
+
+export default Contact;
