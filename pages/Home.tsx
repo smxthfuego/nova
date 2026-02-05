@@ -1,48 +1,120 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { Section, SectionHeader, Button } from '../components/UI';
 import { CATEGORIES, PRODUCTS, TESTIMONIALS } from '../data';
-import { Check, Shield, PenTool, Truck, ArrowRight } from 'lucide-react';
+import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight } from 'lucide-react';
+import { motion } from 'motion/react';
 import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
 
+// Hero slider images
+const HERO_SLIDES = [
+  {
+    image: 'https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2700&auto=format&fit=crop',
+    title: 'Design That Transforms Spaces',
+    subtitle: 'Where architectural precision meets timeless elegance.',
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2700&auto=format&fit=crop',
+    title: 'Premium Ceiling Solutions',
+    subtitle: 'Elevate your interiors with our decorative ceiling tiles.',
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2700&auto=format&fit=crop',
+    title: '3D Wall Panel Excellence',
+    subtitle: 'Create stunning feature walls that demand attention.',
+  },
+];
+
+// Color palette for Select by Color section
+const COLOR_PALETTE = [
+  { name: 'Pure White', color: '#FFFFFF', textColor: '#1a1a1a' },
+  { name: 'Pearl Grey', color: '#E5E5E5', textColor: '#1a1a1a' },
+  { name: 'Antique Gold', color: '#D4AF37', textColor: '#1a1a1a' },
+  { name: 'Rose Gold', color: '#B76E79', textColor: '#ffffff' },
+  { name: 'Champagne', color: '#F7E7CE', textColor: '#1a1a1a' },
+  { name: 'Charcoal', color: '#36454F', textColor: '#ffffff' },
+  { name: 'Midnight Blue', color: '#191970', textColor: '#ffffff' },
+  { name: 'Walnut Brown', color: '#5C4033', textColor: '#ffffff' },
+];
+
 const Home = () => {
+  const [currentSlide, setCurrentSlide] = useState(0);
+
+  // Auto-advance slider
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+    }, 5000);
+    return () => clearInterval(interval);
+  }, []);
+
+  const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
+  const prevSlide = () => setCurrentSlide((prev) => (prev - 1 + HERO_SLIDES.length) % HERO_SLIDES.length);
+
   return (
     <Layout>
-      {/* Hero Section - Full Viewport */}
+      {/* Hero Section with Slider - Full Viewport */}
       <section className="snap-section-hero relative bg-primary overflow-hidden h-screen flex items-center justify-center">
-        {/* Background Image with Zoom Effect */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-black/60 z-10"></div> {/* Dark overlay */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div> {/* Gradient vignette */}
-          <img
-            src="https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2700&auto=format&fit=crop"
-            alt="Modern Interior"
-            className="w-full h-full object-cover transition-transform duration-[20000ms] hover:scale-110 motion-safe:animate-pulse-slow scale-105"
-            style={{ animation: 'none', transform: 'scale(1.05)' }} // Static scale for stability, CSS animation would be better with keyframes
-          />
+        {/* Slider Images */}
+        {HERO_SLIDES.map((slide, index) => (
+          <div
+            key={index}
+            className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
+          >
+            <div className="absolute inset-0 bg-black/60 z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div>
+            <img
+              src={slide.image}
+              alt={slide.title}
+              className="w-full h-full object-cover scale-105"
+            />
+          </div>
+        ))}
+
+        {/* Slider Navigation Arrows */}
+        <button
+          onClick={prevSlide}
+          className="absolute left-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all"
+        >
+          <ChevronLeft className="w-6 h-6 text-white" />
+        </button>
+        <button
+          onClick={nextSlide}
+          className="absolute right-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all"
+        >
+          <ChevronRight className="w-6 h-6 text-white" />
+        </button>
+
+        {/* Slider Dots */}
+        <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-30 flex gap-2">
+          {HERO_SLIDES.map((_, index) => (
+            <button
+              key={index}
+              onClick={() => setCurrentSlide(index)}
+              className={`w-2 h-2 rounded-full transition-all ${index === currentSlide ? 'bg-white w-8' : 'bg-white/50'}`}
+            />
+          ))}
         </div>
 
         <div className="container relative z-20 text-center px-4 pt-10">
           <div className="max-w-4xl mx-auto flex flex-col items-center animate-fade-in-up">
-
-            {/* Brand Line */}
             <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.5s_forwards]">
               <span className="inline-block py-1.5 px-5 border border-white/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-white/90 backdrop-blur-md bg-white/5">
                 Est. 2010 • Architectural Excellence
               </span>
             </div>
 
-            {/* Headline */}
             <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight mb-8 leading-[1.1] text-white drop-shadow-2xl">
-              Design That <br className="hidden md:block" />
-              <span className="bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent">Transforms</span> Spaces
+              {HERO_SLIDES[currentSlide].title.split(' ').slice(0, -1).join(' ')} <br className="hidden md:block" />
+              <span className="bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent">
+                {HERO_SLIDES[currentSlide].title.split(' ').slice(-1)}
+              </span>
             </h1>
 
-            {/* Two Line Copy */}
             <div className="space-y-4 mb-12">
               <p className="text-base md:text-xl text-gray-300 font-light max-w-2xl mx-auto leading-relaxed">
-                Where architectural precision meets timeless elegance.
+                {HERO_SLIDES[currentSlide].subtitle}
               </p>
             </div>
 
@@ -65,7 +137,6 @@ const Home = () => {
                 </div>
               </Link>
             </div>
-
           </div>
         </div>
 
@@ -75,42 +146,40 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Category Highlights - Full Viewport */}
-      <Section variant="content" className="bg-white">
-        <div className="mb-10 md:mb-12">
-          <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-3 text-primary">
+      {/* Category Highlights - Premium Compact Grid */}
+      <Section variant="content" className="bg-white !py-6 md:!py-8 !min-h-0">
+        <div className="mb-4 text-center mx-4">
+          <h2 className="text-lg md:text-xl lg:text-2xl font-light tracking-tight mb-2 text-primary">
             Curated <span className="text-accent">Collections</span>
           </h2>
-          <p className="text-sm md:text-base leading-relaxed text-secondary">Explore our range of premium surface solutions designed to elevate any environment.</p>
+          <p className="text-xs md:text-sm text-secondary max-w-lg mx-auto">Explore our range of premium surface solutions.</p>
         </div>
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+
+        <div className="grid grid-cols-4 gap-2 md:gap-3 max-w-5xl mx-auto px-4 md:px-6">
           {CATEGORIES.map(cat => (
-            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block">
-              <div className="relative aspect-[3/4] overflow-hidden bg-gray-100 rounded-xl mb-3 shadow-sm border border-gray-100 transition-shadow duration-300 group-hover:shadow-md">
-                <img
-                  src={cat.image}
-                  alt={cat.title}
-                  className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                />
-              </div>
-              <div className="pr-2">
-                <h3 className="text-base md:text-lg font-medium text-primary mb-1 group-hover:text-gray-600 transition-colors">{cat.title}</h3>
-                <p className="text-xs text-secondary leading-relaxed line-clamp-2 hidden md:block">{cat.description}</p>
-                <span className="inline-flex items-center text-[9px] md:text-[10px] font-bold uppercase tracking-widest text-primary relative pb-1 mt-2">
-                  View Range
-                  <ArrowRight size={10} className="ml-1 transition-transform group-hover:translate-x-1" />
-                </span>
+            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-lg md:rounded-xl aspect-[3/4] shadow-sm hover:shadow-xl transition-all duration-500">
+              <img
+                src={cat.image}
+                alt={cat.title}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300"></div>
+
+              <div className="absolute bottom-0 left-0 right-0 p-2 md:p-3 text-center transform group-hover:-translate-y-1 transition-transform duration-300">
+                <h3 className="text-[10px] md:text-xs font-bold text-white mb-1 tracking-wide uppercase shadow-sm">
+                  {cat.title}
+                </h3>
+                <span className="inline-block h-0.5 w-0 bg-accent group-hover:w-6 transition-all duration-300 ease-out"></span>
               </div>
             </Link>
           ))}
         </div>
       </Section>
 
-      {/* Why Choose Nova - Full Viewport */}
+      {/* Why Choose Nova - 6 Reasons */}
       <section className="snap-section-content bg-white border-t border-gray-100">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
-            {/* Content Left */}
             <div className="order-2 lg:order-1">
               <div className="mb-6">
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-4 text-primary">Why <span className="text-accent">Nova Decorative</span>?</h2>
@@ -119,21 +188,23 @@ const Home = () => {
                 </p>
               </div>
 
-              <div className="grid grid-cols-2 gap-3 md:gap-4">
+              <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
                 {[
                   { icon: Shield, title: "Premium Quality", desc: "High-grade, durable raw materials." },
                   { icon: PenTool, title: "Modern Designs", desc: "Trend-setting patterns by top designers." },
                   { icon: Check, title: "Easy Installation", desc: "Quick, hassle-free implementation." },
                   { icon: Truck, title: "Wide Distribution", desc: "Fast shipping across the country." },
+                  { icon: Headphones, title: "Expert Support", desc: "Dedicated team for your queries." },
+                  { icon: Leaf, title: "Eco-Friendly", desc: "Sustainable manufacturing practices." },
                 ].map((item, idx) => (
                   <div key={idx} className="flex flex-col items-start p-4 md:p-5 bg-white rounded-xl shadow-sm border border-gray-200 transition-all hover:shadow-md hover:border-gray-300">
                     <div className="flex items-center mb-2 w-full">
-                      <div className="p-2 bg-gray-50 rounded-lg text-accent mr-2">
+                      <div className="p-2 bg-white rounded-lg text-accent mr-2">
                         <item.icon className="w-4 h-4" strokeWidth={1.5} />
                       </div>
                       <h4 className="font-semibold text-xs md:text-sm text-primary">{item.title}</h4>
                     </div>
-                    <p className="text-[11px] md:text-xs text-secondary leading-relaxed">{item.desc}</p>
+                    <p className="text-[10px] md:text-xs text-secondary leading-relaxed">{item.desc}</p>
                   </div>
                 ))}
               </div>
@@ -143,12 +214,9 @@ const Home = () => {
               </div>
             </div>
 
-            {/* Image Right */}
             <div className="order-1 lg:order-2 relative">
               <div className="relative aspect-[4/3] w-full bg-gray-100 overflow-hidden rounded-2xl shadow-lg">
                 <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Quality Manufacturing" className="w-full h-full object-cover" />
-
-                {/* Integrated Stats Card */}
                 <div className="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100 flex items-center gap-4">
                   <div className="text-center px-2">
                     <span className="block text-2xl font-bold text-primary leading-none mb-1">15+</span>
@@ -165,62 +233,408 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Featured Products - Full Viewport */}
-      <Section variant="content" className="border-t border-gray-100">
-        <div className="flex justify-between items-end mb-8">
-          <div>
-            <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-2 text-primary">
-              Trending <span className="text-accent">Now</span>
-            </h2>
-            <p className="text-sm md:text-base leading-relaxed text-secondary">Our best-selling designs of the season.</p>
-          </div>
-          <Link to="/products" className="hidden md:block text-xs font-bold uppercase tracking-widest hover:text-accent border-b border-primary pb-1">View All</Link>
-        </div>
+      {/* Trending Now - Ultra Luxury Editorial Redesign */}
+      <Section variant="content" className="bg-white !py-12 md:!py-20 overflow-hidden">
+        <div className="container relative z-10">
+          <div className="flex flex-col md:flex-row justify-between items-end mb-10 gap-6">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1.2, ease: [0.23, 1, 0.32, 1] }}
+              className="max-w-xl"
+            >
+              <div className="mb-3 opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards]">
+                <span className="inline-block py-1 px-4 border border-accent/100 rounded-full text-[9px] font-bold tracking-[0.3em] uppercase text-accent bg-accent/5">
+                  Curated Excellence
+                </span>
+              </div>
+              <h2 className="text-3xl md:text-5xl font-light tracking-tight mb-4 text-primary leading-[1.1]">
+                Trending <span className="text-secondary italic font-serif opacity-70">Now</span>
+              </h2>
+              <p className="text-base md:text-lg text-secondary/80 font-light leading-relaxed max-w-md">
+                A thoughtfully selected ensemble of our most coveted designs.
+              </p>
+            </motion.div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 lg:gap-10">
-          {PRODUCTS.slice(0, 4).map(product => (
-            <div key={product.id} className="group cursor-pointer">
-              <Link to={`/products/${product.id}`}>
-                <div className="aspect-square bg-gray-50 overflow-hidden mb-4 relative rounded-lg transition-all duration-500">
-                  <img
-                    src={product.image}
-                    alt={product.name}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute top-3 left-3 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                    <span className="px-2 py-1 bg-white/90 backdrop-blur-sm text-[9px] font-bold uppercase tracking-widest text-primary rounded-sm shadow-sm">
-                      {product.category.replace('-', ' ')}
-                    </span>
-                  </div>
+            <motion.div
+              initial={{ opacity: 0, x: 20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1, delay: 0.5, ease: [0.23, 1, 0.32, 1] }}
+              className="pb-2"
+            >
+              <Link to="/products" className="group flex items-center gap-4 text-[10px] font-bold uppercase tracking-[0.3em] text-primary transition-all">
+                <span className="relative">
+                  View Full Collection
+                  <span className="absolute bottom-[-6px] left-0 w-full h-[1px] bg-primary/10 transition-colors duration-500"></span>
+                  <span className="absolute bottom-[-6px] left-0 w-0 h-[1px] bg-accent group-hover:w-full transition-all duration-700 ease-[0.23, 1, 0.32, 1]"></span>
+                </span>
+                <div className="w-8 h-8 rounded-full border border-gray-100 flex items-center justify-center group-hover:border-accent/30 group-hover:bg-accent/5 transition-all duration-700 group-hover:translate-x-2">
+                  <ArrowRight size={12} className="text-secondary group-hover:text-accent transition-colors" />
                 </div>
-                <h3 className="text-sm font-medium mb-1 text-primary group-hover:text-gray-600 transition-colors">{product.name}</h3>
-                <p className="text-[10px] text-secondary uppercase tracking-widest">{product.priceRange}</p>
               </Link>
+            </motion.div>
+          </div>
+
+          {/* Editorial Staggered Grid - Desktop */}
+          <div className="hidden md:grid grid-cols-4 gap-6 lg:gap-10 items-start pb-4">
+            {PRODUCTS.slice(0, 4).map((product, idx) => {
+              // Reduced vertical rhythm for compaction
+              const offsets = ['md:mt-0', 'md:mt-12', 'md:mt-6', 'md:mt-16'];
+              return (
+                <motion.div
+                  key={product.id}
+                  initial={{ opacity: 0, y: 60 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, margin: "-50px" }}
+                  transition={{ duration: 1.5, delay: idx * 0.15, ease: [0.23, 1, 0.32, 1] }}
+                  className={`group cursor-pointer ${offsets[idx]}`}
+                >
+                  <Link to={`/products/${product.id}`} className="block relative">
+                    <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] luxury-shadow bg-white">
+                      {/* Interactive Ambient Glow */}
+                      <div className="luxury-glow" />
+
+                      {/* Image Layer */}
+                      <div className="absolute inset-0 z-0 overflow-hidden">
+                        <img
+                          src={product.image}
+                          alt={product.name}
+                          className="w-full h-full object-cover transform scale-[1.05] transition-transform duration-[2.5s] ease-[0.23, 1, 0.32, 1] group-hover:scale-110"
+                        />
+                        {/* Cinematic Light Falloff Overlay */}
+                        <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-primary/10 to-transparent opacity-70 group-hover:opacity-50 transition-opacity duration-1000"></div>
+                        <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-primary/20 to-transparent opacity-40"></div>
+                      </div>
+
+                      {/* Refined Content Overlay */}
+                      <div className="absolute inset-0 z-10 p-6 lg:p-8 flex flex-col justify-end">
+                        <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-1000 ease-[0.23, 1, 0.32, 1]">
+                          <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-200 mb-3">
+                            <span className="inline-block px-2.5 py-0.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-[7px] font-bold uppercase tracking-[0.25em] text-white/90">
+                              {product.category.replace('-', ' ')}
+                            </span>
+                          </div>
+                          <h3 className="text-xl lg:text-2xl font-light text-white leading-tight tracking-tight drop-shadow-md">
+                            {product.name}
+                          </h3>
+                          <div className="w-0 group-hover:w-8 h-[1px] bg-accent/60 mt-3 transition-all duration-1000 delay-300"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </Link>
+                </motion.div>
+              );
+            })}
+          </div>
+
+          {/* Swipable Luxury Panels - Mobile */}
+          <div className="md:hidden">
+            <div className="luxury-scroll -mx-6 px-6 gap-4 pb-12">
+              {PRODUCTS.slice(0, 4).map((product, idx) => (
+                <motion.div
+                  key={product.id}
+                  initial={{ opacity: 0, scale: 0.98, x: 20 }}
+                  whileInView={{ opacity: 1, scale: 1, x: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 1, delay: idx * 0.1 }}
+                  className="luxury-scroll-item w-[75%] group"
+                >
+                  <Link to={`/products/${product.id}`} className="block">
+                    <div className="relative aspect-[3/4] overflow-hidden rounded-[1.5rem] luxury-shadow bg-white">
+                      <img
+                        src={product.image}
+                        alt={product.name}
+                        className="w-full h-full object-cover"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent opacity-80"></div>
+
+                      <div className="absolute inset-0 p-6 flex flex-col justify-end">
+                        <span className="text-[8px] font-bold uppercase tracking-[0.3em] text-white/60 mb-2">
+                          {product.category.replace('-', ' ')}
+                        </span>
+                        <h3 className="text-xl font-light text-white leading-tight">
+                          {product.name}
+                        </h3>
+                      </div>
+                    </div>
+                  </Link>
+                </motion.div>
+              ))}
             </div>
-          ))}
+          </div>
         </div>
       </Section>
 
-      {/* Application Areas - Full Viewport */}
-      <section className="snap-section-content bg-white border-t border-gray-100">
+      {/* Application Areas - Immersive Gallery */}
+      <section className="snap-section-content bg-white border-t border-gray-100 py-16 md:py-24">
         <div className="container">
-          <div className="mb-10 md:mb-12">
-            <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-3 text-primary">
+          <div className="mb-12 md:mb-16 text-center">
+            <h2 className="text-3xl md:text-4xl font-light tracking-tight mb-4 text-primary">
               <span className="text-accent">Applications</span>
             </h2>
-            <p className="text-sm md:text-base leading-relaxed text-secondary">Versatile solutions for every sector.</p>
+            <p className="text-base md:text-lg leading-relaxed text-secondary max-w-2xl mx-auto">Versatile solutions for every sector, tailored to your needs.</p>
           </div>
-          <div className="grid grid-cols-3 md:grid-cols-6 gap-3 md:gap-4">
-            {['Residential', 'Commercial', 'Hospitality', 'Retail', 'Film Sets', 'Events'].map((app, idx) => (
-              <div key={idx} className="border border-gray-200 p-4 md:p-6 flex items-center justify-center text-center hover:bg-gray-50 hover:border-gray-300 transition-all duration-300 aspect-square cursor-default rounded-xl hover:scale-105 group">
-                <span className="text-[10px] md:text-xs font-bold tracking-widest uppercase text-primary group-hover:text-primary">{app}</span>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
+            {[
+              { name: 'Residential', image: '/residential.webp' },
+              { name: 'Commercial', image: '/Commercial.webp' },
+              { name: 'Hospitality', image: '/Hospitality.webp' },
+              { name: 'Photobooth', image: '/photobooth.webp' },
+              { name: 'Film Sets', image: '/FilmSets.webp' },
+              { name: 'Events', image: '/Events.webp' }
+            ].map((app, idx) => (
+              <div key={idx} className="bg-white border border-gray-100 p-2 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-500 rounded-3xl group shadow-sm overflow-hidden">
+                <div className="aspect-[3/4] overflow-hidden rounded-2xl mb-3 bg-gray-50">
+                  <img
+                    src={app.image}
+                    alt={app.name}
+                    className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
+                  />
+                </div>
+                <div className="px-2 pb-2 text-center">
+                  <span className="text-[10px] md:text-xs font-bold tracking-[0.2em] uppercase text-primary group-hover:text-accent transition-colors">
+                    {app.name}
+                  </span>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Testimonials - Full Viewport */}
+      {/* Sampling Section */}
+      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+            <div>
+              <h2 className="text-3xl md:text-5xl font-light mb-6 text-primary leading-tight">
+                Request <span className="text-accent">Samples</span>
+              </h2>
+              <p className="text-lg text-secondary mb-8 leading-relaxed">
+                Experience our products firsthand. Order sample tiles and panels to see the quality, texture, and finish before you buy.
+              </p>
+              <ul className="space-y-4 mb-10">
+                <li className="flex items-center gap-4 text-secondary">
+                  <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-accent" />
+                  </div>
+                  <span className="text-base">Free samples for qualified projects</span>
+                </li>
+                <li className="flex items-center gap-4 text-secondary">
+                  <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-accent" />
+                  </div>
+                  <span className="text-base">Fast delivery within 3-5 business days</span>
+                </li>
+                <li className="flex items-center gap-4 text-secondary">
+                  <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
+                    <Check className="w-4 h-4 text-accent" />
+                  </div>
+                  <span className="text-base">Expert guidance on product selection</span>
+                </li>
+              </ul>
+              <Link to="/contact">
+                <Button variant="primary" className="py-4 px-10 text-sm">Request Samples</Button>
+              </Link>
+            </div>
+            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+              <img
+                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop"
+                alt="Product Samples"
+                className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Partner Programs: Dealers & Architects */}
+      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-4 text-primary">
+              Partner <span className="text-accent">Programs</span>
+            </h2>
+            <p className="text-lg text-secondary max-w-2xl mx-auto">
+              Join our network of dealers and design professionals
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
+            {/* Become a Dealer */}
+            <div className="bg-white p-10 md:p-12 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-2 transition-transform duration-500">
+              <h3 className="text-2xl md:text-3xl font-light mb-4 text-primary">Become a Dealer</h3>
+              <p className="text-secondary mb-8 leading-relaxed">
+                Partner with India's leading decorative surfaces manufacturer. Enjoy exclusive pricing, marketing support, and priority access to new collections.
+              </p>
+              <Link to="/dealers">
+                <button className="px-8 py-4 bg-primary text-white font-bold text-xs uppercase tracking-widest rounded-full hover:bg-accent transition-colors shadow-lg">
+                  Apply Now
+                </button>
+              </Link>
+            </div>
+
+            {/* Interior & Architects */}
+            <div className="bg-white p-10 md:p-12 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-2 transition-transform duration-500">
+              <h3 className="text-2xl md:text-3xl font-light mb-4 text-primary">For Architects</h3>
+              <p className="text-secondary mb-8 leading-relaxed">
+                Access our professional program for architects and interior designers. Get trade discounts, specification sheets, and dedicated project support.
+              </p>
+              <Link to="/contact">
+                <button className="px-8 py-4 bg-accent text-white font-bold text-xs uppercase tracking-widest rounded-full hover:bg-accent-dark transition-colors shadow-lg shadow-accent/20">
+                  Join Program
+                </button>
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Select by Color */}
+      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-4 text-primary">
+              Select by <span className="text-accent">Color</span>
+            </h2>
+            <p className="text-lg text-secondary max-w-2xl mx-auto">
+              Find the perfect match for your interior palette
+            </p>
+          </div>
+
+          <div className="grid grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 max-w-6xl mx-auto">
+            {COLOR_PALETTE.map((item, idx) => (
+              <Link
+                key={idx}
+                to={`/products?color=${item.name.toLowerCase().replace(' ', '-')}`}
+                className="group flex flex-col items-center"
+              >
+                <div
+                  className="w-16 h-16 md:w-24 md:h-24 rounded-full shadow-lg border-[6px] border-white group-hover:scale-110 transition-transform duration-300"
+                  style={{ backgroundColor: item.color }}
+                />
+                <span className="mt-4 text-xs font-bold text-secondary uppercase tracking-widest text-center group-hover:text-accent transition-colors">{item.name}</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* YouTube Shorts */}
+      <section className="py-8 md:py-12 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="text-center mb-8">
+            <h2 className="text-2xl md:text-3xl font-light mb-2 text-primary">
+              Watch Our <span className="text-accent">Shorts</span>
+            </h2>
+            <p className="text-sm md:text-base text-secondary max-w-2xl mx-auto">
+              Quick installation tips, design inspiration, and behind-the-scenes content
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 max-w-4xl mx-auto">
+            {[1, 2, 3, 4].map((_, idx) => (
+              <div key={idx} className="relative aspect-[9/16] rounded-xl overflow-hidden bg-gray-200 group cursor-pointer shadow-md hover:-translate-y-1 transition-transform duration-500">
+                <img
+                  src={`https://picsum.photos/id/${30 + idx}/400/700`}
+                  alt="YouTube Short"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
+                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-red-600 transition-colors duration-300 shadow-lg border border-white/30">
+                    <Play className="w-5 h-5 text-white fill-white ml-0.5" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          <div className="text-center mt-8">
+            <a href="#" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-primary hover:text-accent text-xs font-bold uppercase tracking-widest transition-colors border-b border-gray-200 pb-1 hover:border-accent">
+              View All on YouTube <ArrowRight size={14} />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Download Brochure */}
+      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="max-w-4xl mx-auto">
+            <div className="bg-primary rounded-3xl p-10 md:p-14 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
+              <div className="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+              <div className="flex-shrink-0 relative z-10">
+                <div className="w-24 h-32 md:w-36 md:h-48 bg-white rounded-lg shadow-xl flex items-center justify-center border border-gray-100 rotate-[-5deg] group-hover:rotate-0 transition-transform duration-500">
+                  <Download className="w-10 h-10 md:w-16 md:h-16 text-primary" />
+                </div>
+              </div>
+              <div className="text-center md:text-left flex-1 relative z-10">
+                <h2 className="text-2xl md:text-4xl font-light mb-4 text-white">
+                  Download Our <span className="text-accent">Brochure</span>
+                </h2>
+                <p className="text-white/80 mb-8 leading-relaxed text-lg">
+                  Get our comprehensive product catalogue with specifications, finishes, and design inspiration for your next project.
+                </p>
+                <a href="/catalog.pdf" download>
+                  <button className="py-3 px-8 bg-white text-primary rounded-full font-bold uppercase tracking-widest text-xs shadow-lg hover:bg-accent hover:text-white hover:shadow-accent/30 transition-all duration-300 transform hover:-translate-y-1 border border-white flex items-center gap-2">
+                    <Download size={22} /> Download Brochure
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Advantages Section */}
+      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+        <div className="container">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-light mb-4 text-primary">
+              Product <span className="text-accent">Advantages</span>
+            </h2>
+            <p className="text-lg text-secondary max-w-2xl mx-auto">
+              Engineered for quality, durability, and peace of mind
+            </p>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
+            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
+                <Star className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+              </div>
+              <h3 className="text-lg font-medium mb-2 text-primary">A Rated</h3>
+              <p className="text-secondary text-sm">Premium certified</p>
+            </div>
+            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
+                <Droplets className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+              </div>
+              <h3 className="text-lg font-medium mb-2 text-primary">Water Resistant</h3>
+              <p className="text-secondary text-sm">Moisture-proof</p>
+            </div>
+            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
+                <Wind className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+              </div>
+              <h3 className="text-lg font-medium mb-2 text-primary">Dust Proof</h3>
+              <p className="text-secondary text-sm">Easy maintenance</p>
+            </div>
+            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
+                <Flame className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+              </div>
+              <h3 className="text-lg font-medium mb-2 text-primary">Fire Resistant</h3>
+              <p className="text-secondary text-sm">Safe materials</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials */}
       <section className="snap-section-content bg-white border-t border-gray-100 overflow-hidden">
         <div className="container relative">
           <div className="mb-10 md:mb-12 text-center max-w-2xl mx-auto">
@@ -249,7 +663,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* CTA Section - Full Viewport */}
+      {/* CTA Section */}
       <section className="bg-white text-center border-t border-gray-100 py-16 md:py-20">
         <div className="container">
           <div className="max-w-2xl mx-auto">
@@ -259,7 +673,7 @@ const Home = () => {
             </p>
             <div className="flex flex-col sm:flex-row justify-center space-y-3 sm:space-y-0 sm:space-x-4">
               <Link to="/contact"><Button className="py-3 px-6">Enquire Now</Button></Link>
-              <a href="/catalog.pdf" download><Button variant="secondary" className="py-3 px-6">Download Catalogue</Button></a>
+              <a href="/catalog.pdf" download><Button variant="secondary" className="py-3 px-6">Download Brochure</Button></a>
             </div>
           </div>
         </div>

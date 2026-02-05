@@ -1,6 +1,6 @@
 import React from 'react';
 import { Layout } from '../components/Layout';
-import { Award, Handshake, ShieldCheck, Building2, CheckCircle2, Sparkles, PenTool, Factory } from 'lucide-react';
+import { Award, Handshake, ShieldCheck, Building2, CheckCircle2, Sparkles, PenTool, Factory, Droplets, Wind, Flame, Star } from 'lucide-react';
 
 const About = () => {
   const values = [
@@ -276,6 +276,59 @@ const About = () => {
                 <h3 className="text-xl font-medium mb-3 text-primary">Quality Assurance</h3>
                 <p className="text-secondary text-sm">
                   ISO-certified processes ensuring every product meets strict standards
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Advantages Section */}
+        <section className="py-16 md:py-20 bg-white border-t border-gray-100">
+          <div className="container">
+            <div className="text-center mb-12">
+              <h2 className="text-3xl md:text-4xl font-light mb-4 text-primary">
+                Product <span className="text-accent">Advantages</span>
+              </h2>
+              <p className="text-lg text-secondary max-w-2xl mx-auto">
+                Our products are engineered with quality and durability in mind
+              </p>
+            </div>
+
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
+              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
+                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Star className="w-8 h-8 text-accent" />
+                </div>
+                <h3 className="text-lg font-medium mb-2 text-primary">A Rated</h3>
+                <p className="text-secondary text-sm">
+                  Premium quality certified products
+                </p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
+                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Droplets className="w-8 h-8 text-accent" />
+                </div>
+                <h3 className="text-lg font-medium mb-2 text-primary">Water Resistant</h3>
+                <p className="text-secondary text-sm">
+                  Moisture-proof for any environment
+                </p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
+                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Wind className="w-8 h-8 text-accent" />
+                </div>
+                <h3 className="text-lg font-medium mb-2 text-primary">Dust Proof</h3>
+                <p className="text-secondary text-sm">
+                  Easy to clean and maintain
+                </p>
+              </div>
+              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
+                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Flame className="w-8 h-8 text-accent" />
+                </div>
+                <h3 className="text-lg font-medium mb-2 text-primary">Fire Resistant</h3>
+                <p className="text-secondary text-sm">
+                  Safe and fire-retardant materials
                 </p>
               </div>
             </div>

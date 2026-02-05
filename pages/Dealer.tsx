@@ -13,22 +13,25 @@ const Dealer = () => {
 
   return (
     <Layout>
-      {/* Hero Section with Form - Full Viewport */}
-      <section className="snap-section-hero bg-white">
-        <div className="container py-16">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+      {/* Hero Section - Split Layout matching Blog page */}
+      <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
+        <div className="container px-4 md:px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
             {/* Left Content */}
-            <div>
-              <span className="inline-block px-4 py-1.5 bg-accent/10 text-accent text-xs font-bold uppercase tracking-widest mb-6 rounded-full">Partner Program</span>
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-light mb-6 leading-tight text-primary">Grow Your Business with Nova</h1>
-              <p className="text-secondary text-base md:text-lg mb-8 leading-relaxed max-w-lg">
-                Join our network of elite dealers. Access exclusive pricing, marketing support, and a product range that sells itself.
+            <div className="max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
+
+              <h1 className="text-4xl md:text-5xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
+                Grow Your Business <br />
+                with <span className="italic text-[#4B99AD]">Premium Design</span>
+              </h1>
+              <p className="text-lg md:text-xl text-secondary/80 font-light mb-8 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                Join our network of elite dealers. Access exclusive pricing, marketing support, and a product range that transforms spaces effortlessly.
               </p>
-              <ul className="space-y-4 mb-8">
-                {['High margins & volume incentives', 'Dedicated account manager', 'Marketing collateral support', 'Priority shipping'].map(item => (
-                  <li key={item} className="flex items-center text-primary text-sm md:text-base">
-                    <div className="p-1 bg-accent/10 rounded-full mr-3">
-                      <CheckCircle size={16} className="text-accent" />
+              <ul className="space-y-4 mb-10 overflow-hidden">
+                {['High margins & volume incentives', 'Dedicated account management', 'Marketing collateral support', 'Priority global shipping'].map((item, i) => (
+                  <li key={item} className="flex items-center text-primary text-sm md:text-base animate-slide-in-right" style={{ animationDelay: `${i * 100 + 200}ms` }}>
+                    <div className="p-1.5 bg-[#4B99AD]/10 rounded-full mr-4">
+                      <CheckCircle size={18} className="text-[#4B99AD]" />
                     </div>
                     {item}
                   </li>
@@ -36,32 +39,173 @@ const Dealer = () => {
               </ul>
             </div>
 
-            {/* Right Form */}
-            <div className="bg-white text-primary p-8 rounded-2xl shadow-xl border border-gray-100">
-              {!submitted ? (
-                <form onSubmit={handleSubmit} className="space-y-4">
-                  <h3 className="text-xl font-bold mb-4 text-primary">Become a Dealer</h3>
-                  <div className="grid grid-cols-2 gap-4">
-                    <Input placeholder="First Name" required className="bg-white border border-gray-200" />
-                    <Input placeholder="Last Name" required className="bg-white border border-gray-200" />
-                  </div>
-                  <Input placeholder="Company Name" required className="bg-white border border-gray-200" />
-                  <Input type="email" placeholder="Email Address" required className="bg-white border border-gray-200" />
-                  <Input type="tel" placeholder="Phone Number" required className="bg-white border border-gray-200" />
-                  <Input placeholder="City / Region" required className="bg-white border border-gray-200" />
-                  <Button fullWidth className="mt-4 py-3">Submit Application</Button>
-                  <p className="text-xs text-secondary text-center mt-4">By submitting, you agree to our partner terms.</p>
-                </form>
-              ) : (
-                <div className="text-center py-12">
-                  <div className="inline-flex items-center justify-center w-16 h-16 bg-green-50 text-green-600 rounded-full mb-4">
-                    <CheckCircle size={32} />
-                  </div>
-                  <h3 className="text-2xl font-bold mb-3">Application Received</h3>
-                  <p className="text-secondary text-base">Our partnership team will review your details and contact you within 24 hours.</p>
-                </div>
-              )}
+            {/* Right Side Illustration */}
+            <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
+              <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                <img
+                  src="/dealership.png" // Placeholder
+                  alt="Partner Program Illustration"
+                  className="w-full h-auto object-contain drop-shadow-2xl"
+                />
+              </div>
+              {/* Decorative elements */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Dealer Application Form Section - Curved & Elegant */}
+      <section className="py-20 bg-white">
+        <div className="container max-w-4xl px-4">
+          <div className="bg-white p-10 md:p-14 rounded-[2.5rem] shadow-2xl shadow-gray-200/50 border border-gray-100 animate-scale-in">
+            {!submitted ? (
+              <>
+                <div className="text-center mb-12">
+                  <h2 className="text-3xl md:text-4xl font-bold text-[#2C3E50] mb-4">Dealer Application Form</h2>
+                  <p className="text-secondary max-w-md mx-auto text-base">Please provide your business details for a personalized partnership quote.</p>
+                </div>
+
+                <form onSubmit={handleSubmit} className="space-y-8">
+                  <div className="grid sm:grid-cols-2 gap-8">
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="name">Full Name *</label>
+                      <input
+                        className="flex h-12 w-full rounded-2xl border border-gray-200 bg-white px-5 py-2 text-base placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                        id="name"
+                        required
+                        placeholder="e.g., Jane Smith"
+                      />
+                    </div>
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="email">Email Address *</label>
+                      <input
+                        type="email"
+                        className="flex h-12 w-full rounded-2xl border border-gray-200 bg-white px-5 py-2 text-base placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                        id="email"
+                        required
+                        placeholder="jane@business.com"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid sm:grid-cols-2 gap-8">
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="phone">Phone Number *</label>
+                      <input
+                        type="tel"
+                        className="flex h-12 w-full rounded-2xl border border-gray-200 bg-white px-5 py-2 text-base placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                        id="phone"
+                        required
+                        placeholder="+91 00000 00000"
+                      />
+                    </div>
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="company">Company Name *</label>
+                      <input
+                        className="flex h-12 w-full rounded-2xl border border-gray-200 bg-white px-5 py-2 text-base placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                        id="company"
+                        required
+                        placeholder="Your Firm Name"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="grid sm:grid-cols-2 gap-8">
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="type">Business Type</label>
+                      <div className="relative">
+                        <select
+                          className="flex h-12 w-full appearance-none rounded-2xl border border-gray-200 bg-white px-5 py-2 text-sm placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                          id="type"
+                          defaultValue=""
+                        >
+                          <option value="" disabled>Select business type</option>
+                          <option value="retailer">Retailer / Showroom</option>
+                          <option value="distributor">Distributor / Wholesaler</option>
+                          <option value="architect">Architect / Designer</option>
+                          <option value="contractor">Contractor / Builder</option>
+                        </select>
+                        <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gray-400">
+                          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                        </div>
+                      </div>
+                    </div>
+                    <div className="space-y-2.5">
+                      <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="location">City / Region *</label>
+                      <input
+                        className="flex h-12 w-full rounded-2xl border border-gray-200 bg-white px-5 py-2 text-base placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
+                        id="location"
+                        required
+                        placeholder="e.g., Mumbai, MH"
+                      />
+                    </div>
+                  </div>
+
+                  <div className="space-y-6">
+                    <label className="text-sm font-semibold text-[#2C3E50] ml-1 block">Products of Interest</label>
+                    <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 bg-gray-50/50 p-6 rounded-3xl border border-gray-100/50">
+                      {['Self-Adhesive Panels', 'Ceiling Tiles', '3D Wall Panels', 'WPC Louvers', 'PVC Laminates', 'Full Collection'].map((item) => (
+                        <div key={item} className="flex items-center group cursor-pointer">
+                          <div className="relative flex items-center">
+                            <input
+                              type="checkbox"
+                              id={item}
+                              className="peer h-5 w-5 rounded-lg border-gray-300 text-[#4B99AD] focus:ring-[#4B99AD] cursor-pointer transition-all appearance-none border checked:bg-[#4B99AD] checked:border-transparent"
+                            />
+                            <svg className="absolute w-3.5 h-3.5 text-white pointer-events-none hidden peer-checked:block left-[3px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                          </div>
+                          <label
+                            htmlFor={item}
+                            className="text-sm font-medium text-secondary ml-3 cursor-pointer group-hover:text-[#4B99AD] transition-colors whitespace-nowrap"
+                          >
+                            {item}
+                          </label>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div className="space-y-2.5">
+                    <label className="text-sm font-semibold text-[#2C3E50] ml-1" htmlFor="description">Message / Requirements</label>
+                    <textarea
+                      className="flex w-full rounded-[2rem] border border-gray-200 bg-white px-6 py-4 text-sm placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] min-h-[140px] transition-all duration-300"
+                      id="description"
+                      placeholder="Please describe your business model, current scale, and how you plan to showcase Nova products..."
+                    ></textarea>
+                  </div>
+
+                  <button
+                    className="inline-flex items-center justify-center gap-3 whitespace-nowrap rounded-2xl text-base font-bold tracking-widest ring-offset-white transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#4B99AD] focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 bg-[#4B99AD] text-white hover:bg-[#3d8395] h-14 px-10 py-2 w-full shadow-xl shadow-[#4B99AD]/20 hover:shadow-2xl hover:shadow-[#4B99AD]/30 hover:-translate-y-1 uppercase"
+                    type="submit"
+                  >
+                    Submit Application
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" /><path d="m21.854 2.147-10.94 10.939" /></svg>
+                  </button>
+                  <p className="text-[11px] text-secondary/60 text-center font-medium uppercase tracking-tighter">
+                    By submitting, you agree to our authorized dealer terms & privacy policy.
+                  </p>
+                </form>
+              </>
+            ) : (
+              <div className="text-center py-16 animate-fade-in-up">
+                <div className="inline-flex items-center justify-center w-20 h-20 bg-[#4B99AD]/10 text-[#4B99AD] rounded-full mb-8">
+                  <CheckCircle size={40} />
+                </div>
+                <h3 className="text-3xl font-bold mb-4 text-[#2C3E50]">Application Received!</h3>
+                <p className="text-secondary text-lg mb-8 max-w-sm mx-auto leading-relaxed">
+                  Thank you for your interest. Our dealer coordinator will review your application and reach out within 24-48 business hours.
+                </p>
+                <div className="flex justify-center">
+                  <button
+                    onClick={() => setSubmitted(false)}
+                    className="px-8 py-3 rounded-full border border-[#4B99AD] text-[#4B99AD] font-bold hover:bg-[#4B99AD] hover:text-white transition-all"
+                  >
+                    Close
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
         </div>
       </section>

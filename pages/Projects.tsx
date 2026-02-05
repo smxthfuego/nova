@@ -168,15 +168,9 @@ const Projects = () => {
                   <h3 className="text-lg font-medium text-primary mb-2 group-hover:text-accent transition-colors">
                     {project.title}
                   </h3>
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5 text-secondary text-sm">
-                      <MapPin className="w-3.5 h-3.5" />
-                      <span>{project.location}</span>
-                    </div>
-                    <span className="px-3 py-1 bg-accent/10 text-accent text-[10px] font-bold uppercase tracking-wider rounded-full">
-                      {project.category}
-                    </span>
-                  </div>
+                  <span className="px-3 py-1 bg-accent/10 text-accent text-[10px] font-bold uppercase tracking-wider rounded-full">
+                    {project.category}
+                  </span>
                 </div>
               </div>
             ))}
@@ -271,10 +265,6 @@ const Projects = () => {
                       {selectedProject.title}
                     </h3>
                     <div className="flex items-center gap-4 text-secondary">
-                      <div className="flex items-center gap-1.5">
-                        <MapPin className="w-4 h-4" />
-                        <span>{selectedProject.location}</span>
-                      </div>
                       <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-bold uppercase tracking-wider rounded-full">
                         {selectedProject.category}
                       </span>

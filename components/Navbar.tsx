@@ -48,6 +48,7 @@ const Navbar = () => {
 
                     <Link to="/projects" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Projects</Link>
                     <Link to="/installation" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Installation</Link>
+                    <Link to="/blog" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Blog</Link>
                     <Link to="/about" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">About</Link>
                     <Link to="/dealers" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Dealers</Link>
                 </div>
@@ -80,6 +81,7 @@ const Navbar = () => {
                         </div>
                         <Link to="/projects" className="text-sm font-bold uppercase tracking-wider text-primary">Projects</Link>
                         <Link to="/installation" className="text-sm font-bold uppercase tracking-wider text-primary">Installation</Link>
+                        <Link to="/blog" className="text-sm font-bold uppercase tracking-wider text-primary">Blog</Link>
                         <Link to="/about" className="text-sm font-bold uppercase tracking-wider text-primary">About Us</Link>
                         <Link to="/dealers" className="text-sm font-bold uppercase tracking-wider text-primary">Become a Dealer</Link>
                         <Link to="/contact" className="text-sm font-bold uppercase tracking-wider text-primary">Contact</Link>

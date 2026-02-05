@@ -3,27 +3,51 @@ import { Product, Category, Testimonial, Project } from './types';
 export const CATEGORIES: Category[] = [
   {
     id: 'ceiling-tiles',
-    title: 'Ceiling Tiles',
-    description: 'Transform overhead spaces with our premium PVC and mineral fiber ceiling tiles.',
-    image: 'https://picsum.photos/id/16/800/600',
+    title: 'Decorative Ceiling Tiles',
+    description: 'Transform overhead spaces with our premium PVC and mineral fiber ceiling tiles. Acoustic precision meets aesthetic brilliance.',
+    image: 'https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 'wall-panels',
+    title: 'Decorative Wall Panels',
+    description: 'Elegant wall panels that add texture and depth to any room. Perfect for accent walls and feature areas.',
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop',
   },
   {
     id: '3d-wall-panels',
     title: '3D Wall Panels',
-    description: 'Add depth and architectural character with our signature 3D wall panels.',
-    image: 'https://picsum.photos/id/42/800/600',
+    description: 'Add depth and architectural character with our signature 3D wall panels. Create stunning feature walls that demand attention.',
+    image: 'https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=800&auto=format&fit=crop',
   },
   {
     id: 'self-adhesive',
     title: 'Self-Adhesive Panels',
-    description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes.',
-    image: 'https://picsum.photos/id/56/800/600',
+    description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.',
+    image: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=800&auto=format&fit=crop',
   },
   {
     id: 'large-format',
     title: '20x40 Inch Panels',
-    description: 'Grand scale panels for commercial lobbies and expansive feature walls.',
-    image: 'https://picsum.photos/id/24/800/600',
+    description: 'Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.',
+    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 'jharukha',
+    title: 'Jharukha Panels',
+    description: 'Traditional Indian jharukha-inspired decorative panels. Bring heritage elegance to modern spaces.',
+    image: 'https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 'ganesh-decor',
+    title: 'Ganesh Decor Panels',
+    description: 'Beautifully crafted Ganesh-themed decorative panels for pooja rooms, entryways, and spiritual spaces.',
+    image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format&fit=crop',
+  },
+  {
+    id: 'wall-art',
+    title: 'Wall Art & Accessories',
+    description: 'Curated collection of wall art and decorative accessories to complement your interior design vision.',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop',
   },
 ];
 

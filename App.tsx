@@ -8,6 +8,7 @@ import Dealer from './pages/Dealer';
 import Contact from './pages/Contact';
 import Projects from './pages/Projects';
 import Installation from './pages/Installation';
+import Blog from './pages/Blog';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -46,6 +47,7 @@ const App: React.FC = () => {
         <Route path="/contact" element={<Contact />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/installation" element={<Installation />} />
+        <Route path="/blog" element={<Blog />} />
       </Routes>
     </Router>
   );

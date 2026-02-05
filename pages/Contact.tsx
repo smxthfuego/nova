@@ -134,7 +134,7 @@ const Contact = () => {
                   <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
                     <Truck className="w-6 h-6 text-accent" strokeWidth={1.5} />
                   </div>
-                  <h4 className="text-xs font-bold uppercase tracking-wider text-primary">Pan-India Delivery</h4>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-primary">Worldwide Delivery</h4>
                 </div>
                 <div className="text-center group">
                   <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">

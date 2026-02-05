@@ -57,14 +57,14 @@
         },
         extend: {
           colors: {
-            primary: '#1a1a1a', // Almost black for text/headings
+            primary: '#12353b', // Brand Deep Teal (replacing black)
             secondary: '#64748b', // Slate 500 for subtext
             accent: '#4B99AD', // Brand teal rgb(75, 153, 173)
             'accent-dark': '#3d7a8a', // Darker teal for hover states
             offwhite: '#fafafa',
           },
           fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
+            sans: ['Outfit', 'Inter', 'system-ui', 'sans-serif'],
             serif: ['Playfair Display', 'serif'],
           },
           spacing: {
@@ -76,9 +76,11 @@
     };
   </script>
 
-  <!-- Fonts -->
+  <!-- Fonts - Outfit (Gilmer equivalent) + Inter + Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap"
     rel="stylesheet">
 
   <!-- Styles -->
@@ -89,7 +91,7 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
+      font-family: 'Outfit', 'Inter', sans-serif;
       background-color: #ffffff;
       color: #1a1a1a;
       -webkit-font-smoothing: antialiased;
@@ -191,20 +193,76 @@
       animation: fadeInUp 0.8s ease-out forwards;
     }
 
-    @keyframes shimmer {
-      from {
-        transform: translateX(-100%);
-      }
-
-      to {
-        transform: translateX(100%);
-      }
+    /* Luxury Grain Texture Overlay */
+    .luxury-grain {
+      position: relative;
     }
 
-    /* Ensure content doesn't overflow sections */
-    .snap-section-inner {
-      max-height: calc(100vh - 10rem);
-      overflow: hidden;
+    .luxury-grain::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.05;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3e%3cfilter id='noiseFilter'%3e%3cfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3e%3c/filter%3e%3crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3e%3c/svg%3e");
+      z-index: 1;
+      filter: sepia(100%) hue-rotate(130deg) saturate(50%) brightness(30%);
+    }
+
+    /* Luxury Shadows & Glows - Using Brand Deep Teal */
+    .luxury-shadow {
+      box-shadow: 0 10px 30px -10px rgba(18, 53, 59, 0.08),
+        0 4px 10px -5px rgba(18, 53, 59, 0.04);
+      transition: all 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .luxury-shadow:hover {
+      box-shadow: 0 40px 80px -20px rgba(18, 53, 59, 0.12),
+        0 10px 40px -10px rgba(75, 153, 173, 0.15);
+      transform: translateY(-8px) scale(1.01);
+    }
+
+    .luxury-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(75, 153, 173, 0.15) 0%, transparent 70%);
+      opacity: 0;
+      transition: opacity 0.7s ease;
+      z-index: 0;
+    }
+
+    .group:hover .luxury-glow {
+      opacity: 1;
+    }
+
+    /* Sequential Animations */
+    .stagger-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    .stagger-item.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Mobile Horizontal Scroll */
+    .luxury-scroll {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .luxury-scroll::-webkit-scrollbar {
+      display: none;
+    }
+
+    .luxury-scroll-item {
+      scroll-snap-align: center;
+      flex-shrink: 0;
     }
   </style>
 

@@ -122,39 +122,37 @@ const ProductList = () => {
               {filteredProducts.length > 0 ? (
                 <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                   {filteredProducts.map(product => (
-                    <div key={product.id} className="group relative">
-                      <Link to={`/products/${product.id}`}>
-                        {/* Rounded Product Image */}
-                        <div className="aspect-square bg-gray-100 overflow-hidden mb-3 relative rounded-xl shadow-sm transition-all duration-300 group-hover:shadow-md">
-                          <img
-                            src={product.image}
-                            alt={product.name}
-                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                          />
-                          {/* Glassmorphism Overlay */}
-                          <div className="absolute inset-0 bg-white/20 backdrop-blur-md opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-center justify-center">
-                            <div className="px-4 py-2 bg-white/80 backdrop-blur-xl rounded-full shadow-lg transform scale-95 group-hover:scale-100 transition-all duration-500">
-                              <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View Details</span>
-                            </div>
+                    <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                      <Link to={`/products/${product.id}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
+                        <img
+                          src={product.image}
+                          alt={product.name}
+                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        />
+                        {/* Glassmorphism Overlay */}
+                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                          <div className="px-5 py-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                            <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View</span>
                           </div>
-                        </div>
-                        <div className="flex justify-between items-start px-1">
-                          <div>
-                            <h3 className="text-sm font-medium text-primary group-hover:text-secondary transition-colors">{product.name}</h3>
-                            <p className="text-xs text-secondary mt-0.5">{product.category.replace('-', ' ')}</p>
-                          </div>
-                          <span className="text-sm font-semibold text-primary">{product.priceRange}</span>
                         </div>
                       </Link>
-                      <div className="mt-3">
-                        <a
-                          href={`https://wa.me/15551234567?text=I am interested in ${product.name}`}
-                          target="_blank"
-                          rel="noreferrer"
-                          className="block w-full py-2 border border-gray-200 text-center text-[10px] font-bold uppercase hover:bg-primary hover:text-white hover:border-primary transition-colors rounded-full text-primary tracking-widest"
-                        >
-                          Enquire
-                        </a>
+
+                      <div className="px-3 pb-2 pt-4 flex flex-col flex-grow">
+                        <div className="mb-4">
+                          <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
+                          <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
+                        </div>
+
+                        <div className="mt-auto">
+                          <a
+                            href={`https://wa.me/15551234567?text=I am interested in ${product.name}`}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="block w-full py-3 bg-gray-50 border border-transparent rounded-xl text-center text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all duration-300 group-hover:border-primary/10"
+                          >
+                            Enquire
+                          </a>
+                        </div>
                       </div>
                     </div>
                   ))}
