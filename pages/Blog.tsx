@@ -111,7 +111,7 @@ const Blog = () => {
                         <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-20">
                             <div className="relative z-10 animate-fade-in-up">
                                 <img
-                                    src="/blog.png"
+                                    src="/blog.webp"
                                     alt="Creative Design Illustration"
                                     className="w-full h-auto object-contain drop-shadow-xl"
                                 />

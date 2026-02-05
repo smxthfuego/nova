@@ -77,28 +77,14 @@ const About = () => {
               {/* Hero Illustration/Image */}
               <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
                 <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
-                  <div className="relative aspect-square rounded-[3rem] overflow-hidden shadow-2xl luxury-shadow border border-gray-100 bg-white p-12">
+                  <div className="relative">
                     <img
-                      src="/logo.png"
+                      src="/nova3dlogo.webp"
                       alt="Nova Decorative Logo"
                       className="w-full h-full object-contain opacity-90 transition-transform duration-700 hover:scale-105"
                     />
                   </div>
-                  {/* Floating Card Detail */}
-                  <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 hidden md:block animate-bounce-slow">
-                    <div className="flex items-center gap-4">
-                      <div className="p-3 bg-accent/10 rounded-xl">
-                        <Award className="w-6 h-6 text-accent" />
-                      </div>
-                      <div>
-                        <div className="text-sm font-bold text-primary">ISO Certified</div>
-                        <div className="text-[10px] text-secondary text-gilmer">Quality Guaranteed</div>
-                      </div>
-                    </div>
-                  </div>
                 </div>
-                {/* Decorative elements */}
-                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
               </div>
             </div>
           </div>

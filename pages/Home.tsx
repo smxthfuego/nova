@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { Section, SectionHeader, Button } from '../components/UI';
 import { CATEGORIES, PRODUCTS, TESTIMONIALS } from '../data';
-import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight, Feather, Users } from 'lucide-react';
 import { motion } from 'motion/react';
 import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
 
@@ -146,30 +146,32 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Category Highlights - Premium Compact Grid */}
-      <Section variant="content" className="bg-white !py-6 md:!py-8 !min-h-0">
-        <div className="mb-4 text-center mx-4">
-          <h2 className="text-lg md:text-xl lg:text-2xl font-light tracking-tight mb-2 text-primary">
+      {/* Category Highlights - Enlarged Premium Grid */}
+      <Section variant="content" className="bg-white !py-12 md:!py-24 !min-h-0">
+        <div className="mb-10 md:mb-16 text-center mx-4">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-4 text-primary">
             Curated <span className="text-accent">Collections</span>
           </h2>
-          <p className="text-xs md:text-sm text-secondary max-w-lg mx-auto">Explore our range of premium surface solutions.</p>
+          <p className="text-sm md:text-base text-secondary max-w-2xl mx-auto leading-relaxed">Explore our range of premium surface solutions, architecturally engineered for modern excellence.</p>
         </div>
 
-        <div className="grid grid-cols-4 gap-2 md:gap-3 max-w-5xl mx-auto px-4 md:px-6">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-7xl mx-auto px-4 md:px-8">
           {CATEGORIES.map(cat => (
-            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-lg md:rounded-xl aspect-[3/4] shadow-sm hover:shadow-xl transition-all duration-500">
+            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-2xl md:rounded-[2.5rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-700 hover:-translate-y-2">
               <img
                 src={cat.image}
                 alt={cat.title}
-                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300"></div>
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
 
-              <div className="absolute bottom-0 left-0 right-0 p-2 md:p-3 text-center transform group-hover:-translate-y-1 transition-transform duration-300">
-                <h3 className="text-[10px] md:text-xs font-bold text-white mb-1 tracking-wide uppercase shadow-sm">
+              <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-center transform transition-transform duration-500">
+                <h3 className="text-sm md:text-lg font-bold text-white mb-2 tracking-[0.1em] uppercase drop-shadow-lg">
                   {cat.title}
                 </h3>
-                <span className="inline-block h-0.5 w-0 bg-accent group-hover:w-6 transition-all duration-300 ease-out"></span>
+                <div className="flex justify-center">
+                  <span className="h-0.5 w-0 bg-accent group-hover:w-12 transition-all duration-500 ease-out"></span>
+                </div>
               </div>
             </Link>
           ))}
@@ -464,26 +466,54 @@ const Home = () => {
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
             {/* Become a Dealer */}
-            <div className="bg-white p-10 md:p-12 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-2 transition-transform duration-500">
-              <h3 className="text-2xl md:text-3xl font-light mb-4 text-primary">Become a Dealer</h3>
-              <p className="text-secondary mb-8 leading-relaxed">
+            <div className="bg-white p-10 md:p-12 rounded-[2.5rem] shadow-xl border border-gray-100 hover:-translate-y-2 transition-all duration-500 group">
+              <div className="mb-8 flex items-center gap-6">
+                <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-primary/10 transition-colors">
+                  <img
+                    src="/dealer-icon.webp"
+                    alt="Dealer Icon"
+                    className="w-full h-full object-contain"
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none';
+                    }}
+                  />
+                  {/* Fallback Icon Space */}
+                  <Users className="w-8 h-8 text-primary opacity-20 group-hover:opacity-40 transition-opacity" style={{ position: 'absolute' }} />
+                </div>
+                <h3 className="text-2xl md:text-3xl font-light text-primary">Become a Dealer</h3>
+              </div>
+              <p className="text-secondary mb-8 leading-relaxed text-sm md:text-base">
                 Partner with India's leading decorative surfaces manufacturer. Enjoy exclusive pricing, marketing support, and priority access to new collections.
               </p>
               <Link to="/dealers">
-                <button className="px-8 py-4 bg-primary text-white font-bold text-xs uppercase tracking-widest rounded-full hover:bg-accent transition-colors shadow-lg">
+                <button className="px-10 py-4 bg-[#4B99AD] text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
                   Apply Now
                 </button>
               </Link>
             </div>
 
             {/* Interior & Architects */}
-            <div className="bg-white p-10 md:p-12 rounded-3xl shadow-xl border border-gray-100 hover:-translate-y-2 transition-transform duration-500">
-              <h3 className="text-2xl md:text-3xl font-light mb-4 text-primary">For Architects</h3>
-              <p className="text-secondary mb-8 leading-relaxed">
-                Access our professional program for architects and interior designers. Get trade discounts, specification sheets, and dedicated project support.
+            <div className="bg-white p-10 md:p-12 rounded-[2.5rem] shadow-xl border border-gray-100 hover:-translate-y-2 transition-all duration-500 group">
+              <div className="mb-8 flex items-center gap-6">
+                <div className="w-16 h-16 bg-accent/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-accent/10 transition-colors">
+                  <img
+                    src="/architect-icon.webp"
+                    alt="Architect Icon"
+                    className="w-full h-full object-contain"
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none';
+                    }}
+                  />
+                  {/* Fallback Icon Space */}
+                  <Palette className="w-8 h-8 text-accent opacity-20 group-hover:opacity-40 transition-opacity" style={{ position: 'absolute' }} />
+                </div>
+                <h3 className="text-2xl md:text-3xl font-light text-primary">For Architects</h3>
+              </div>
+              <p className="text-secondary mb-8 leading-relaxed text-sm md:text-base">
+                Access our professional program for architects and interior designers. Get trade discounts, specification sheets, and dedicated support.
               </p>
               <Link to="/contact">
-                <button className="px-8 py-4 bg-accent text-white font-bold text-xs uppercase tracking-widest rounded-full hover:bg-accent-dark transition-colors shadow-lg shadow-accent/20">
+                <button className="px-10 py-4 bg-[#4B99AD] text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
                   Join Program
                 </button>
               </Link>
@@ -523,18 +553,18 @@ const Home = () => {
       </section>
 
       {/* YouTube Shorts */}
-      <section className="py-8 md:py-12 bg-white border-t border-gray-100">
+      <section className="py-12 md:py-16 bg-white border-t border-gray-100">
         <div className="container">
-          <div className="text-center mb-8">
-            <h2 className="text-2xl md:text-3xl font-light mb-2 text-primary">
+          <div className="text-center mb-10">
+            <h2 className="text-3xl md:text-4xl font-light mb-3 text-primary">
               Watch Our <span className="text-accent">Shorts</span>
             </h2>
-            <p className="text-sm md:text-base text-secondary max-w-2xl mx-auto">
+            <p className="text-base md:text-lg text-secondary max-w-2xl mx-auto">
               Quick installation tips, design inspiration, and behind-the-scenes content
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 max-w-4xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
             {[1, 2, 3, 4].map((_, idx) => (
               <div key={idx} className="relative aspect-[9/16] rounded-xl overflow-hidden bg-gray-200 group cursor-pointer shadow-md hover:-translate-y-1 transition-transform duration-500">
                 <img
@@ -589,46 +619,61 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Advantages Section */}
-      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
+      {/* Product Advantages Section - Compact Split Layout */}
+      <section className="py-12 md:py-16 bg-white border-t border-gray-100 overflow-hidden">
         <div className="container">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-4 text-primary">
-              Product <span className="text-accent">Advantages</span>
-            </h2>
-            <p className="text-lg text-secondary max-w-2xl mx-auto">
-              Engineered for quality, durability, and peace of mind
-            </p>
-          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+            {/* Left side: Content & 2x2 Grid */}
+            <div className="order-2 lg:order-1">
+              <div className="mb-6 md:mb-8">
+                <h2 className="text-2xl md:text-4xl font-light mb-2 text-primary leading-tight">
+                  Product <span className="text-accent">Advantages</span>
+                </h2>
+                <p className="text-sm md:text-base text-secondary leading-relaxed max-w-lg">
+                  Engineering excellence for maximum durability, safety, and ease of maintenance.
+                </p>
+              </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
-            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
-                <Star className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+              <div className="grid grid-cols-2 gap-4">
+                {[
+                  { icon: Star, title: "Fire A Rated", desc: "Safety certified" },
+                  { icon: Droplets, title: "Water Resistant", desc: "Moisture proof" },
+                  { icon: Wind, title: "Dust Proof", desc: "Easy clean" },
+                  { icon: Feather, title: "Light Weight", desc: "Easy install" }
+                ].map((item, idx) => (
+                  <div key={idx} className="bg-white rounded-xl p-5 border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 group">
+                    <div className="w-10 h-10 bg-white rounded-lg flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors shadow-sm border border-gray-50">
+                      <item.icon className="w-5 h-5 text-secondary group-hover:text-accent transition-colors" />
+                    </div>
+                    <h3 className="text-base font-bold mb-1 text-primary">{item.title}</h3>
+                    <p className="text-[10px] md:text-xs text-secondary leading-tight">{item.desc}</p>
+                  </div>
+                ))}
               </div>
-              <h3 className="text-lg font-medium mb-2 text-primary">A Rated</h3>
-              <p className="text-secondary text-sm">Premium certified</p>
             </div>
-            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
-                <Droplets className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
+
+            {/* Right side: Compact Image Area */}
+            <div className="order-1 lg:order-2 relative">
+              <div className="relative aspect-[16/10] rounded-3xl overflow-hidden shadow-lg luxury-shadow group">
+                <img
+                  src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=2000&auto=format&fit=crop"
+                  alt="Premium Interior Advantage"
+                  className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-50"></div>
+
+                {/* Compact Floating badge */}
+                <div className="absolute bottom-4 left-4 right-4 bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-xl shadow-xl">
+                  <div className="flex items-center gap-3">
+                    <div className="w-8 h-8 rounded-full bg-accent flex items-center justify-center text-white shrink-0">
+                      <Shield className="w-4 h-4" />
+                    </div>
+                    <div>
+                      <h4 className="text-white font-bold text-xs tracking-wide uppercase">Premium Quality</h4>
+                    </div>
+                  </div>
+                </div>
               </div>
-              <h3 className="text-lg font-medium mb-2 text-primary">Water Resistant</h3>
-              <p className="text-secondary text-sm">Moisture-proof</p>
-            </div>
-            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
-                <Wind className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
-              </div>
-              <h3 className="text-lg font-medium mb-2 text-primary">Dust Proof</h3>
-              <p className="text-secondary text-sm">Easy maintenance</p>
-            </div>
-            <div className="bg-white rounded-2xl p-8 text-center border border-gray-100 shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
-              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-accent/10 transition-colors">
-                <Flame className="w-8 h-8 text-secondary group-hover:text-accent transition-colors" />
-              </div>
-              <h3 className="text-lg font-medium mb-2 text-primary">Fire Resistant</h3>
-              <p className="text-secondary text-sm">Safe materials</p>
             </div>
           </div>
         </div>

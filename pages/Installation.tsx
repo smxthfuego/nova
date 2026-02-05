@@ -68,12 +68,12 @@ const Installation = () => {
 
   return (
     <Layout>
-      {/* Hero Section - Split Layout matching Blog/Dealer */}
+      {/* Hero Section - Full Viewport Split Layout matching Blog style */}
       <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
         <div className="container px-4 md:px-6">
           <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
             {/* Text Content */}
-            <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
+            <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-20">
               <h1 className="text-4xl md:text-5xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
                 Master the Art of <br />
                 <span className="italic text-[#4B99AD]">Perfect Installation</span>
@@ -91,20 +91,21 @@ const Installation = () => {
               </div>
             </div>
 
-            {/* Hero Illustration/Image */}
-            <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
+            {/* Hero Illustration - Area cleared for a clean PNG icon */}
+            <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-20">
               <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
-                <div className="relative aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-2xl luxury-shadow">
-                  <img
-                    src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop"
-                    alt="Installation Professional"
-                    className="w-full h-full object-cover"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
-                </div>
+                <img
+                  src="/installation.webp"
+                  alt="Installation Guide Illustration"
+                  className="w-full h-auto object-contain"
+                  onError={(e) => {
+                    // Fallback without any box shadow or background
+                    e.currentTarget.src = "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop";
+                    e.currentTarget.className = "w-full h-auto object-cover rounded-3xl";
+                  }}
+                />
               </div>
-              {/* Decorative elements */}
-              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
+              {/* Subtle background glow removed for maximum icon focus */}
             </div>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import React, { useState, useMemo } from 'react';
 import { Layout } from '../components/Layout';
 import { PROJECTS } from '../data';
-import { Search, X, ChevronLeft, ChevronRight, MapPin } from 'lucide-react';
+import { Search, X, ChevronLeft, ChevronRight, MapPin, ArrowRight } from 'lucide-react';
 import { Project } from '../types';
 
 const Projects = () => {
@@ -52,69 +52,74 @@ const Projects = () => {
 
   return (
     <Layout>
-      {/* Hero Section */}
-      <section className="snap-section-hero relative bg-primary overflow-hidden h-screen flex items-center justify-center">
-        {/* Background Image with Zoom Effect */}
-        <div className="absolute inset-0 overflow-hidden">
-          <div className="absolute inset-0 bg-black/60 z-10"></div> {/* Dark overlay */}
-          <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div> {/* Gradient vignette */}
-          <img
-            src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2700&auto=format&fit=crop"
-            alt="Our Projects"
-            className="w-full h-full object-cover transition-transform duration-[20000ms] hover:scale-110 motion-safe:animate-pulse-slow scale-105"
-            style={{ animation: 'none', transform: 'scale(1.05)' }} // Static scale for stability
-          />
-        </div>
-
-        <div className="container relative z-20 text-center px-4 pt-10">
-          <div className="max-w-4xl mx-auto flex flex-col items-center animate-fade-in-up">
-
-            {/* Brand Line */}
-            <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.5s_forwards]">
-              <span className="inline-block py-1.5 px-5 border border-white/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-white/90 backdrop-blur-md bg-white/5">
-                Our Work • Portfolio
-              </span>
-            </div>
-
-            {/* Headline */}
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight mb-8 leading-[1.1] text-white drop-shadow-2xl">
-              Projects That <br className="hidden md:block" />
-              <span className="bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent">Inspire</span> Excellence.
-            </h1>
-
-            {/* Two Line Copy */}
-            <div className="space-y-4 mb-12">
-              <p className="text-base md:text-xl text-gray-300 font-light max-w-2xl mx-auto leading-relaxed">
-                Discover how Nova Decorative transforms ordinary spaces into extraordinary experiences.
-              </p>
-            </div>
-
-            {/* Stats Row - Keeping the stats but styling them more minimally like the home aesthetic if needed, but for now just cleaner text */}
-            <div className="flex items-center justify-center gap-8 md:gap-16 opacity-80">
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-light text-white mb-1">150+</div>
-                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Projects</div>
+      {/* Hero Section - Full Viewport Split Layout matching Blog/Installation style */}
+      <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
+        <div className="container px-4 md:px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+            {/* Refined Left Side Content - Organized into 2 Rows */}
+            <div className="flex-1 max-w-2xl text-center md:text-left order-2 md:order-1 md:pl-10 lg:pl-20">
+              {/* Row 1: Massive Headline */}
+              <div className="mb-10 md:mb-12">
+                <h1 className="text-4xl md:text-5xl lg:text-5xl font-serif leading-[1.05] text-[#2C3E50] animate-fade-in-up">
+                  Architectural <span className="italic text-[#4B99AD]">Excellence</span> <br />
+                  Inspiration Gallery
+                </h1>
               </div>
-              <div className="w-px h-8 bg-white/20"></div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-light text-white mb-1">25+</div>
-                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Cities</div>
-              </div>
-              <div className="w-px h-8 bg-white/20"></div>
-              <div className="text-center">
-                <div className="text-2xl md:text-3xl font-light text-white mb-1">98%</div>
-                <div className="text-[10px] uppercase tracking-widest text-gray-400 font-medium">Satisfaction</div>
+
+              {/* Row 2: Content, Stats & CTA Block */}
+              <div className="space-y-10 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+                <p className="text-lg md:text-xl text-secondary/80 font-light max-w-lg mx-auto md:mx-0 leading-relaxed">
+                  Discover how Nova Decorative transforms ordinary spaces into extraordinary experiences through our curated portfolio of premium installations.
+                </p>
+
+                {/* Stats Integrated Cleanly */}
+                <div className="flex flex-wrap items-center justify-center md:justify-start gap-6 md:gap-10">
+                  <div className="flex flex-col">
+                    <span className="text-2xl md:text-3xl font-light text-primary">150+</span>
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">Projects Done</span>
+                  </div>
+                  <div className="w-px h-10 bg-gray-100 hidden sm:block"></div>
+                  <div className="flex flex-col">
+                    <span className="text-2xl md:text-3xl font-light text-primary">25+</span>
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">Indian Cities</span>
+                  </div>
+                  <div className="w-px h-10 bg-gray-100 hidden sm:block"></div>
+                  <div className="flex flex-col">
+                    <span className="text-2xl md:text-3xl font-light text-primary">98%</span>
+                    <span className="text-[10px] uppercase tracking-[0.2em] text-accent font-bold">Happy Clients</span>
+                  </div>
+                </div>
+
+                <div className="pt-2">
+                  <a href="#gallery" className="inline-flex items-center px-10 py-4 bg-[#4B99AD] text-white rounded-full font-bold text-sm tracking-[0.15em] uppercase hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-[#4B99AD]/40 hover:-translate-y-1 group">
+                    Explore Gallery <ArrowRight size={18} className="ml-2 transition-transform group-hover:translate-x-1" />
+                  </a>
+                </div>
               </div>
             </div>
 
+            {/* Hero Illustration - Area for PNG icon */}
+            <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-20">
+              <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '400ms' }}>
+                <img
+                  src="/projects.webp"
+                  alt="Portfolio Projects Illustration"
+                  className="w-full h-auto object-contain"
+                  onError={(e) => {
+                    e.currentTarget.src = "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop";
+                    e.currentTarget.className = "w-full h-auto object-cover rounded-3xl";
+                  }}
+                />
+              </div>
+              {/* Decorative accent behind icon */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
+            </div>
           </div>
         </div>
-
-        {/* Scroll Indicator */}
-        <div className="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50">
-          <div className="w-[1px] h-16 bg-gradient-to-b from-transparent via-white to-transparent"></div>
-        </div>
       </section>
+
+      {/* Anchor for gallery */}
+      <div id="gallery"></div>
 
       {/* Projects Gallery Section */}
       <section className="snap-section-content bg-white border-t border-gray-100">

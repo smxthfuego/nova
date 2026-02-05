@@ -43,7 +43,7 @@ const Dealer = () => {
             <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
               <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
                 <img
-                  src="/dealership.png" // Placeholder
+                  src="/dealership.webp" // Placeholder
                   alt="Partner Program Illustration"
                   className="w-full h-auto object-contain drop-shadow-2xl"
                 />
