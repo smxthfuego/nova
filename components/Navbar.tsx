@@ -27,30 +27,30 @@ const Navbar = () => {
                 </Link>
 
                 {/* Desktop Menu */}
-                <div className="hidden lg:flex items-center space-x-6">
-                    <Link to="/" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Home</Link>
+                <div className="hidden lg:flex items-center space-x-2">
+                    <Link to="/" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>Home</Link>
 
                     <div className="relative group">
-                        <button className="flex items-center text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">
+                        <button className={`flex items-center text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname.startsWith('/products') ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>
                             Products <ChevronDown size={14} className="ml-1" />
                         </button>
                         {/* Rounded Dropdown */}
                         <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 border border-gray-100 mt-2 overflow-hidden">
-                            <Link to="/products" className="block px-6 py-3 text-xs font-medium text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">All Products</Link>
+                            <Link to="/products" className="block px-6 py-3 text-xs font-bold text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">All Products</Link>
                             <div className="h-px bg-gray-100 my-1 mx-6"></div>
                             {CATEGORIES.map(cat => (
-                                <Link key={cat.id} to={`/products?category=${cat.id}`} className="block px-6 py-3 text-xs font-medium text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">
+                                <Link key={cat.id} to={`/products?category=${cat.id}`} className="block px-6 py-3 text-xs font-bold text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">
                                     {cat.title}
                                 </Link>
                             ))}
                         </div>
                     </div>
 
-                    <Link to="/projects" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Projects</Link>
-                    <Link to="/installation" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Installation</Link>
-                    <Link to="/blog" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Blog</Link>
-                    <Link to="/about" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">About</Link>
-                    <Link to="/dealers" className="text-xs font-bold tracking-wider uppercase text-primary hover:text-accent transition-colors">Dealers</Link>
+                    <Link to="/projects" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/projects' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>Projects</Link>
+                    <Link to="/installation" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/installation' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>Installation</Link>
+                    <Link to="/blog" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/blog' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>Blog</Link>
+                    <Link to="/about" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/about' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>About</Link>
+                    <Link to="/dealers" className={`text-xs font-black tracking-wider uppercase transition-all px-4 py-2 rounded-full ${location.pathname === '/dealers' ? 'bg-accent/15 text-accent' : 'text-primary hover:text-accent hover:bg-gray-50'}`}>Dealers</Link>
                 </div>
 
                 {/* CTA */}
@@ -70,23 +70,23 @@ const Navbar = () => {
             {isOpen && (
                 <div className="lg:hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 h-screen overflow-y-auto pb-24">
                     <div className="flex flex-col p-6 space-y-6">
-                        <Link to="/" className="text-sm font-bold uppercase tracking-wider text-primary">Home</Link>
+                        <Link to="/" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Home</Link>
                         <div className="space-y-4">
-                            <p className="text-xs font-bold text-secondary uppercase tracking-widest">Products</p>
+                            <p className="text-xs font-black text-secondary uppercase tracking-widest">Products</p>
                             {CATEGORIES.map(cat => (
-                                <Link key={cat.id} to={`/products?category=${cat.id}`} className="block text-sm pl-4 border-l-2 border-transparent hover:border-primary transition-colors text-primary">
+                                <Link key={cat.id} to={`/products?category=${cat.id}`} className="block text-sm font-bold pl-4 border-l-2 border-transparent hover:border-accent transition-colors text-primary">
                                     {cat.title}
                                 </Link>
                             ))}
                         </div>
-                        <Link to="/projects" className="text-sm font-bold uppercase tracking-wider text-primary">Projects</Link>
-                        <Link to="/installation" className="text-sm font-bold uppercase tracking-wider text-primary">Installation</Link>
-                        <Link to="/blog" className="text-sm font-bold uppercase tracking-wider text-primary">Blog</Link>
-                        <Link to="/about" className="text-sm font-bold uppercase tracking-wider text-primary">About Us</Link>
-                        <Link to="/dealers" className="text-sm font-bold uppercase tracking-wider text-primary">Become a Dealer</Link>
-                        <Link to="/contact" className="text-sm font-bold uppercase tracking-wider text-primary">Contact</Link>
+                        <Link to="/projects" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/projects' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Projects</Link>
+                        <Link to="/installation" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/installation' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Installation</Link>
+                        <Link to="/blog" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/blog' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Blog</Link>
+                        <Link to="/about" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/about' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>About Us</Link>
+                        <Link to="/dealers" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/dealers' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Become a Dealer</Link>
+                        <Link to="/contact" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/contact' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Contact</Link>
 
-                        <Link to="/contact" className="w-full text-center px-6 py-4 bg-primary text-white text-xs font-bold tracking-widest uppercase rounded-full">
+                        <Link to="/contact" className="w-full text-center px-6 py-4 bg-primary text-white text-xs font-black tracking-widest uppercase rounded-full">
                             Get Quote
                         </Link>
                     </div>

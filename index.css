@@ -1,0 +1,109 @@
+/* Global Styles for Nova Decorative - AGGRESSIVE FONT OVERRIDE */
+
+:root {
+    --font-gilmer: 'Gilmer', 'Outfit', 'Inter', sans-serif !important;
+}
+
+/* Force Gilmer on everything */
+* {
+    font-family: 'Gilmer', sans-serif !important;
+}
+
+/* Force Gilmer on tailwind utilities */
+.font-sans,
+.font-serif,
+.font-mono {
+    font-family: 'Gilmer', sans-serif !important;
+}
+
+body {
+    font-family: var(--font-gilmer) !important;
+    font-weight: 500 !important;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Headings: "more weight but not bold" -> Increased to 600 + subtle shadow for "meat" */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.text-4xl,
+.text-5xl,
+.text-6xl,
+.text-7xl,
+.text-8xl,
+.hero-title,
+.product-card-title,
+.font-serif,
+.font-bold,
+.font-semibold {
+    font-family: var(--font-gilmer) !important;
+    font-weight: 900 !important;
+    /* Maximum boldness */
+    text-shadow: 0.2px 0 0.2px currentColor, -0.2px 0 0.2px currentColor;
+    /* Thicker shadow for more visual weight */
+    letter-spacing: -0.01em;
+}
+
+/* Specific weight for content */
+p,
+span,
+li,
+label,
+input,
+textarea,
+.text-base,
+.text-sm,
+.text-xs,
+.text-lg,
+.text-xl {
+    font-weight: 500 !important;
+    text-shadow: 0.05px 0 0.05px currentColor;
+    /* Mini boost for content too */
+}
+
+/* Heading-like elements should have more weight */
+h1 *,
+h2 *,
+h3 *,
+h4 *,
+h5 *,
+h6 * {
+    font-weight: 600 !important;
+}
+
+/* Ensure hero section text uses Gilmer */
+.snap-section-hero h1,
+.snap-section-hero p,
+.snap-section-hero span,
+.hero-subtitle {
+    font-family: var(--font-gilmer) !important;
+}
+
+/* Overriding font-serif specifically as it's used in many heroes */
+.font-serif {
+    font-family: 'Gilmer', sans-serif !important;
+}
+
+/* Handle "not bold" for headings even if they have bold classes */
+.font-bold,
+.font-semibold {
+    font-weight: 600 !important;
+}
+
+/* "Regular font weight for the content" */
+.font-light,
+.font-thin,
+.font-normal {
+    font-weight: 500 !important;
+}
+
+/* Global button font */
+button,
+a.btn,
+.relative.px-8.py-4 span {
+    font-family: var(--font-gilmer) !important;
+    font-weight: 600 !important;
+}

@@ -68,15 +68,50 @@ const Installation = () => {
 
   return (
     <Layout>
-      {/* Hero Section - Full Viewport */}
-      <section className="snap-section-hero bg-white">
-        <div className="container text-center py-20">
-          <h1 className="text-4xl md:text-5xl font-light mb-4 text-primary">Installation <span className="text-accent">Guide</span></h1>
-          <p className="text-lg text-secondary max-w-xl mx-auto leading-relaxed">
-            Installing our panels is simple and quick. Follow our step-by-step guides for a flawless finish.
-          </p>
+      {/* Hero Section - Split Layout matching Blog/Dealer */}
+      <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
+        <div className="container px-4 md:px-6">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+            {/* Text Content */}
+            <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
+              <h1 className="text-4xl md:text-5xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
+                Master the Art of <br />
+                <span className="italic text-[#4B99AD]">Perfect Installation</span>
+              </h1>
+              <p className="text-lg md:text-xl text-secondary/80 font-light mb-8 max-w-md mx-auto md:mx-0 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                Expert guides, technical specifications, and step-by-step videos to help you achieve a professional finish with Nova products.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+                <a href="#guides" className="px-8 py-4 bg-[#4B99AD] text-white rounded-full font-bold text-sm tracking-widest uppercase hover:bg-[#3d8395] transition-all shadow-lg hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
+                  View Guides
+                </a>
+                <Button variant="outline" className="rounded-full px-8 py-4 text-sm">
+                  Watch Tutorials
+                </Button>
+              </div>
+            </div>
+
+            {/* Hero Illustration/Image */}
+            <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
+              <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                <div className="relative aspect-[4/3] rounded-[2.5rem] overflow-hidden shadow-2xl luxury-shadow">
+                  <img
+                    src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800&auto=format&fit=crop"
+                    alt="Installation Professional"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+                </div>
+              </div>
+              {/* Decorative elements */}
+              <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
+            </div>
+          </div>
         </div>
       </section>
+
+      {/* Anchor for guides */}
+      <div id="guides"></div>
 
       {/* Tab Navigation */}
       <Section variant="content" className="border-t border-gray-100 !pt-8 !pb-0 !min-h-0">

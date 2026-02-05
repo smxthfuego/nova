@@ -38,46 +38,67 @@ const About = () => {
   return (
     <Layout>
       <div className="min-h-screen">
-        {/* Hero Section */}
-        <section className="snap-section-hero relative bg-white overflow-hidden">
-          <div className="container text-center py-20">
-            {/* Elegant Icon */}
-            <div className="mb-8 flex justify-center">
-              <div className="w-20 h-20 bg-accent/10 rounded-full flex items-center justify-center border-2 border-accent/20">
-                <Factory className="w-10 h-10 text-accent" />
-              </div>
-            </div>
+        {/* Hero Section - Split Layout matching Blog/Dealer */}
+        <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
+          <div className="container px-4 md:px-6">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+              {/* Text Content */}
+              <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
+                <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards] flex justify-center md:justify-start">
+                  <span className="inline-block py-1.5 px-5 border border-accent/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-accent/90 backdrop-blur-md bg-accent/5">
+                    Est. 2010 • Architectural Excellence
+                  </span>
+                </div>
+                <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
+                  Crafting <br />
+                  <span className="italic text-[#4B99AD]">Excellence</span>
+                </h1>
+                <p className="text-lg md:text-xl text-secondary/80 font-light mb-10 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                  With over 15 years of excellence in architectural surfaces, we've been transforming spaces across the nation with premium ceiling tiles and decorative wall panels.
+                </p>
 
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-light mb-6 tracking-tight text-primary">
-              Crafting <span className="text-accent">Excellence</span>
-            </h1>
-            <p className="text-lg md:text-xl text-secondary leading-relaxed mb-12 max-w-3xl mx-auto">
-              With over 15 years of excellence in architectural surfaces, we've been transforming
-              spaces across the nation with premium ceiling tiles and decorative wall panels.
-            </p>
+                {/* Minimal Stats integrated into hero */}
+                <div className="grid grid-cols-3 gap-6 max-w-md mx-auto md:mx-0 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
+                  <div className="text-center md:text-left">
+                    <div className="text-2xl md:text-3xl font-serif text-accent mb-1">15+</div>
+                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold font-gilmer">Years</p>
+                  </div>
+                  <div className="text-center md:text-left border-x border-gray-100">
+                    <div className="text-2xl md:text-3xl font-serif text-accent mb-1">1000+</div>
+                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Projects</p>
+                  </div>
+                  <div className="text-center md:text-left">
+                    <div className="text-2xl md:text-3xl font-serif text-accent mb-1">50K</div>
+                    <p className="text-secondary text-[10px] uppercase tracking-widest font-bold">Sq. Ft.</p>
+                  </div>
+                </div>
+              </div>
 
-            {/* Minimal Stats */}
-            <div className="grid grid-cols-3 gap-8 max-w-2xl mx-auto">
-              <div className="text-center">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center border-2 border-accent/20 mx-auto mb-3">
-                  <Award className="w-8 h-8 text-accent" />
+              {/* Hero Illustration/Image */}
+              <div className="flex-1 w-full max-w-lg order-1 md:order-2 relative md:pr-10 mx-auto">
+                <div className="relative z-10 animate-fade-in-up" style={{ animationDelay: '300ms' }}>
+                  <div className="relative aspect-square rounded-[3rem] overflow-hidden shadow-2xl luxury-shadow border border-gray-100 bg-white p-12">
+                    <img
+                      src="/logo.png"
+                      alt="Nova Decorative Logo"
+                      className="w-full h-full object-contain opacity-90 transition-transform duration-700 hover:scale-105"
+                    />
+                  </div>
+                  {/* Floating Card Detail */}
+                  <div className="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-gray-100 hidden md:block animate-bounce-slow">
+                    <div className="flex items-center gap-4">
+                      <div className="p-3 bg-accent/10 rounded-xl">
+                        <Award className="w-6 h-6 text-accent" />
+                      </div>
+                      <div>
+                        <div className="text-sm font-bold text-primary">ISO Certified</div>
+                        <div className="text-[10px] text-secondary text-gilmer">Quality Guaranteed</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-                <div className="text-2xl md:text-3xl font-light text-primary mb-1">15+</div>
-                <p className="text-secondary text-sm">Years</p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center border-2 border-accent/20 mx-auto mb-3">
-                  <CheckCircle2 className="w-8 h-8 text-accent" />
-                </div>
-                <div className="text-2xl md:text-3xl font-light text-primary mb-1">1000+</div>
-                <p className="text-secondary text-sm">Projects</p>
-              </div>
-              <div className="text-center">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center border-2 border-accent/20 mx-auto mb-3">
-                  <Building2 className="w-8 h-8 text-accent" />
-                </div>
-                <div className="text-2xl md:text-3xl font-light text-primary mb-1">50K</div>
-                <p className="text-secondary text-sm">Sq. Ft. Facility</p>
+                {/* Decorative elements */}
+                <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-[#4B99AD]/5 rounded-full blur-3xl -z-10 animate-pulse-slow"></div>
               </div>
             </div>
           </div>

@@ -209,7 +209,7 @@ export const PROJECTS: Project[] = [
     id: 5,
     title: 'Cineplex Gold',
     location: 'Pune',
-    image: 'https://images.unsplash.com/photo-1517604931442-71053e3e2c3c?q=80&w=800&auto=format&fit=crop',
+    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop',
     category: 'Commercial',
     images: [
       'https://images.unsplash.com/photo-1517604931442-71053e3e2c3c?q=80&w=800&auto=format&fit=crop',

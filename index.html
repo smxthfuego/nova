@@ -64,7 +64,7 @@
             offwhite: '#fafafa',
           },
           fontFamily: {
-            sans: ['Outfit', 'Inter', 'system-ui', 'sans-serif'],
+            sans: ['Gilmer'],
             serif: ['Playfair Display', 'serif'],
           },
           spacing: {
@@ -76,22 +76,27 @@
     };
   </script>
 
-  <!-- Fonts - Outfit (Gilmer equivalent) + Inter + Playfair Display -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;600&display=swap"
-    rel="stylesheet">
+  <!-- Fonts - Gilmer (Local) -->
 
   <!-- Styles -->
   <style>
+    @font-face {
+      font-family: 'Gilmer';
+      src: url('/gilmer-regular.otf') format('opentype');
+      font-weight: 100 900;
+      /* Support range to allow synthetic bolding if needed */
+      font-style: normal;
+      font-display: swap;
+    }
+
     html {
       font-size: 100%;
       scroll-behavior: smooth;
     }
 
     body {
-      font-family: 'Outfit', 'Inter', sans-serif;
+      font-family: 'Gilmer', sans-serif;
+      font-weight: 500;
       background-color: #ffffff;
       color: #1a1a1a;
       -webkit-font-smoothing: antialiased;
@@ -103,12 +108,11 @@
     h4,
     h5,
     h6 {
+      font-family: 'Gilmer', sans-serif;
+      font-weight: 900;
       letter-spacing: -0.02em;
     }
 
-    .font-serif {
-      font-family: 'Playfair Display', serif;
-    }
 
     /* Full Viewport Sections */
     .snap-section {

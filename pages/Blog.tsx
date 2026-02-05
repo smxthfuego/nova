@@ -54,7 +54,7 @@ const BLOG_POSTS = [
         id: 6,
         title: 'Photobooth Backdrops: Creating Stunning Setups',
         excerpt: 'How decorative panels are revolutionizing photobooth designs for events, weddings, and commercial photography.',
-        image: 'https://images.unsplash.com/photo-1517604931442-71053e3e2c3c?q=80&w=800&auto=format&fit=crop',
+        image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop',
         category: 'Creative Ideas',
         date: '2025-12-15',
         readTime: '5 min read',
