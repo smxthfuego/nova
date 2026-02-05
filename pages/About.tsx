@@ -1,6 +1,7 @@
 import React from 'react';
+import { motion } from 'motion/react';
 import { Layout } from '../components/Layout';
-import { Award, Handshake, ShieldCheck, Building2, CheckCircle2, Sparkles, PenTool, Factory, Droplets, Wind, Flame, Star } from 'lucide-react';
+import { Award, Handshake, ShieldCheck, Building2, CheckCircle2, Sparkles, PenTool, Factory, Droplets, Wind, Flame, Star, Target, Lightbulb } from 'lucide-react';
 
 const About = () => {
   const values = [
@@ -90,90 +91,256 @@ const About = () => {
           </div>
         </section>
 
-        {/* Story Section */}
-        <section className="py-16 md:py-20 bg-white border-t border-gray-100">
-          <div className="container">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-              <div className="space-y-6">
-                <h2 className="text-3xl md:text-4xl font-light text-primary mb-4">
-                  Our <span className="text-accent">Story</span>
-                </h2>
-                <div className="space-y-4 text-base md:text-lg text-secondary leading-relaxed">
-                  <p>
-                    Founded in 2008 in India, Nova Decorative Industries began with a simple
-                    vision: to provide world-class architectural surfaces that combine aesthetic
-                    excellence with manufacturing precision.
-                  </p>
-                  <p>
-                    What started as a small boutique gypsum molding unit has evolved into a
-                    premier manufacturer of advanced architectural surfaces. We've successfully
-                    completed over 1,000+ installations across residential, commercial, and
-                    hospitality sectors.
-                  </p>
-                  <p>
-                    Today, our 50,000 sq. ft. state-of-the-art facility utilizes cutting-edge
-                    technology to produce 3D wall panels, PVC ceiling tiles, and acoustic solutions
-                    that grace the interiors of 5-star hotels, corporate headquarters, and luxury
-                    residences nationwide.
-                  </p>
-                </div>
-              </div>
+        {/* Story Section - Refined Editorial Layout */}
+        <section className="relative py-20 md:py-24 bg-white overflow-hidden">
+          {/* Animated Background Elements */}
+          <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+            <motion.div
+              animate={{
+                x: [0, 80, 0],
+                y: [0, -40, 0],
+                rotate: [0, 45, 0]
+              }}
+              transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+              className="absolute -top-24 -left-24 w-80 h-80 bg-accent/5 rounded-full blur-3xl"
+            />
+            <motion.div
+              animate={{
+                x: [0, -60, 0],
+                y: [0, 80, 0],
+                scale: [1, 1.1, 1]
+              }}
+              transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+              className="absolute top-1/2 -right-32 w-[24rem] h-[24rem] bg-primary/5 rounded-full blur-[100px]"
+            />
+            <div className="absolute bottom-0 left-1/4 w-px h-full bg-gradient-to-b from-transparent via-gray-100 to-transparent"></div>
+          </div>
 
-              <div className="flex items-center justify-center">
-                <div className="relative w-full max-w-md aspect-square rounded-3xl overflow-hidden shadow-2xl border border-gray-100">
-                  <img
-                    src="/logo.png"
-                    alt="Nova Decorative Industries"
-                    className="w-full h-full object-contain p-12 bg-white"
-                  />
+          <div className="container relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+              {/* Image Column */}
+              <motion.div
+                initial={{ opacity: 0, x: -50 }}
+                whileInView={{ opacity: 1, x: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
+                className="lg:col-span-5 order-2 lg:order-1"
+              >
+                <div className="relative group">
+                  {/* Decorative Frame */}
+                  <div className="absolute -inset-4 border border-accent/20 rounded-[3rem] -z-10 group-hover:inset-0 transition-all duration-700"></div>
+
+                  <div className="relative aspect-[4/5] rounded-[2.5rem] overflow-hidden shadow-2xl luxury-shadow border border-white">
+                    <img
+                      src="/nova-hq.webp" // Replaced with a more architectural placeholder
+                      alt="Nova Manufacturing Excellence"
+                      className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                      onError={(e) => {
+                        e.currentTarget.src = "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=1200";
+                      }}
+                    />
+
+                    {/* Immersive Overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent opacity-40"></div>
+
+                    {/* Floating Detail Card */}
+                    <motion.div
+                      initial={{ opacity: 0, scale: 0.8, y: 20 }}
+                      whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ delay: 0.5, duration: 0.8 }}
+                      className="absolute bottom-8 left-8 right-8 bg-white/10 backdrop-blur-xl border border-white/20 p-6 rounded-2xl shadow-2xl"
+                    >
+                      <div className="flex items-center gap-4">
+                        <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white shadow-lg">
+                          <Factory size={20} />
+                        </div>
+                        <div>
+                          <div className="text-white font-bold text-sm uppercase tracking-widest">Global Standards</div>
+                          <div className="text-white/70 text-[10px] uppercase tracking-wider">Manufacturing Hub</div>
+                        </div>
+                      </div>
+                    </motion.div>
+                  </div>
                 </div>
+              </motion.div>
+
+              {/* Text Column */}
+              <div className="lg:col-span-7 order-1 lg:order-2 space-y-8 lg:pl-10">
+                <motion.div
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.8 }}
+                >
+                  <span className="inline-block py-1 px-4 bg-accent/5 border border-accent/10 rounded-full text-[9px] font-bold tracking-[0.3em] uppercase text-accent mb-5">
+                    Our Heritage
+                  </span>
+                  <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] leading-tight tracking-tight">
+                    The Nova <span className="italic text-[#4B99AD]">Narrative</span>
+                  </h2>
+                </motion.div>
+
+                <div className="space-y-5 text-base md:text-lg text-secondary/80 font-light leading-relaxed">
+                  <motion.p
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.2, duration: 0.8 }}
+                  >
+                    Founded in 2010, Nova Decorative began with a focused vision: to bridge the gap between architectural imagination and technical reality. What started as an ambitious venture has evolved into a pioneer of premium surface solutions.
+                  </motion.p>
+
+                  <motion.p
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.4, duration: 0.8 }}
+                    className="border-l-4 border-accent/20 pl-6 py-1 italic font-serif text-[#4B99AD]/80"
+                  >
+                    "We don't just manufacture panels; we engineer the backdrop of modern living."
+                  </motion.p>
+
+                  <motion.p
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ delay: 0.6, duration: 0.8 }}
+                  >
+                    Today, our state-of-the-art facility utilizes cutting-edge technology to produce 3D wall panels and acoustic solutions that grace the interiors of luxury hotels, corporate HQs, and premium residences nationwide.
+                  </motion.p>
+                </div>
+
+                <motion.div
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: 0.8, duration: 0.8 }}
+                  className="pt-4"
+                >
+                  <div className="flex flex-wrap gap-8 md:gap-10">
+                    <div>
+                      <div className="text-2xl font-light text-primary mb-1">1000+</div>
+                      <div className="text-[9px] uppercase tracking-widest text-[#4B99AD] font-bold">Installations</div>
+                    </div>
+                    <div className="w-px h-6 bg-gray-100 place-self-center"></div>
+                    <div>
+                      <div className="text-2xl font-light text-primary mb-1">Nationwide</div>
+                      <div className="text-[9px] uppercase tracking-widest text-[#4B99AD] font-bold">Presence</div>
+                    </div>
+                  </div>
+                </motion.div>
               </div>
             </div>
           </div>
         </section>
 
-        {/* Mission & Vision Section */}
-        <section className="py-16 md:py-20 bg-white border-t border-gray-100">
-          <div className="container">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-              <div className="bg-gradient-to-br from-accent to-accent/70 p-0.5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
-                <div className="bg-white h-full p-8 rounded-2xl">
-                  <h3 className="text-2xl font-light text-primary mb-4">Our <span className="text-accent">Mission</span></h3>
-                  <ul className="space-y-4 text-secondary leading-relaxed">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To elevate architectural interiors by engineering superior decorative surfaces that enhance building aesthetics and functionality.</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To deliver premium solutions that consistently set new industry benchmarks for quality, design innovation, and environmental responsibility.</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To commit to exceptional customer satisfaction through responsive support and personalized service that builds lasting partnerships.</span>
-                    </li>
-                  </ul>
-                </div>
+        {/* Mission & Vision Section - Refined Editorial */}
+        <section className="py-20 md:py-24 bg-white relative overflow-hidden border-t border-gray-100">
+          {/* Subtle Branded Bloom */}
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[50rem] h-[50rem] bg-accent/[0.02] rounded-full blur-[100px] pointer-events-none"></div>
+
+          <div className="container relative z-10">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+
+              {/* Mission Column */}
+              <div className="relative">
+                <motion.div
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
+                  className="space-y-12"
+                >
+                  <div className="flex items-center gap-5">
+                    <motion.div
+                      animate={{ y: [0, -8, 0] }}
+                      transition={{ duration: 6, repeat: Infinity, ease: "easeInOut" }}
+                      className="w-16 h-16 rounded-2xl bg-white shadow-[0_8px_30px_rgba(0,0,0,0.04)] border border-gray-100 flex items-center justify-center relative overflow-hidden group shrink-0"
+                    >
+                      <div className="absolute inset-0 bg-accent/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+                      <Target className="w-6 h-6 text-accent relative z-10" />
+                    </motion.div>
+                    <div className="h-px flex-1 bg-gradient-to-r from-gray-200 to-transparent"></div>
+                  </div>
+
+                  <div>
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
+                      Our <span className="italic text-[#4B99AD] block md:inline">Mission</span>
+                    </h3>
+
+                    <p className="text-lg md:text-xl text-secondary/70 font-light leading-relaxed max-w-xl">
+                      To redefine architectural boundaries by engineering <span className="text-primary font-medium">superior surfaces</span> that balance aesthetic poetry with manufacturing precision.
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-4">
+                    <div className="space-y-3">
+                      <div className="text-[10px] font-bold tracking-[0.4em] uppercase text-accent/60">Excellence</div>
+                      <div className="h-0.5 w-8 bg-accent/20"></div>
+                      <p className="text-sm text-secondary/60 leading-relaxed">Pioneering new standards in surface engineering and durability.</p>
+                    </div>
+                    <div className="space-y-3">
+                      <div className="text-[10px] font-bold tracking-[0.4em] uppercase text-accent/60">Partnership</div>
+                      <div className="h-0.5 w-8 bg-accent/20"></div>
+                      <p className="text-sm text-secondary/60 leading-relaxed">Building lifelong relationships through absolute transparency.</p>
+                    </div>
+                  </div>
+                </motion.div>
+
+                {/* Vertical Architectural Line */}
+                <div className="absolute -left-10 md:-left-16 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-gray-100 to-transparent hidden md:block"></div>
               </div>
-              <div className="bg-gradient-to-br from-accent/70 to-accent p-0.5 rounded-2xl shadow-lg hover:shadow-xl transition-shadow">
-                <div className="bg-white h-full p-8 rounded-2xl">
-                  <h3 className="text-2xl font-light text-primary mb-4">Our <span className="text-accent">Vision</span></h3>
-                  <ul className="space-y-4 text-secondary leading-relaxed">
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To become the most trusted name in India's architectural surfaces industry, recognized for integrity and uncompromising quality.</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To be synonymous with cutting-edge innovation, constantly integrating sustainable materials and advanced manufacturing techniques.</span>
-                    </li>
-                    <li className="flex items-start">
-                      <CheckCircle2 className="w-5 h-5 text-accent mr-3 mt-1 flex-shrink-0" />
-                      <span>To achieve a future where our products define premium spaces and inspire design excellence in every project we touch.</span>
-                    </li>
-                  </ul>
-                </div>
+
+              {/* Vision Column */}
+              <div className="relative pt-12 lg:pt-32">
+                <motion.div
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 1.2, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
+                  className="space-y-12"
+                >
+                  <div className="flex items-center gap-5">
+                    <motion.div
+                      animate={{ y: [0, 8, 0] }}
+                      transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
+                      className="w-16 h-16 rounded-2xl bg-white shadow-[0_8px_30px_rgba(0,0,0,0.04)] border border-gray-100 flex items-center justify-center relative overflow-hidden group shrink-0"
+                    >
+                      <div className="absolute inset-0 bg-[#4B99AD]/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+                      <Lightbulb className="w-6 h-6 text-[#4B99AD] relative z-10" />
+                    </motion.div>
+                    <div className="h-px flex-1 bg-gradient-to-r from-gray-200 to-transparent"></div>
+                  </div>
+
+                  <div>
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
+                      Our <span className="italic text-[#4B99AD] block md:inline">Vision</span>
+                    </h3>
+
+                    <p className="text-lg md:text-xl text-secondary/70 font-light leading-relaxed max-w-xl">
+                      To be the silent orchestrator of <span className="text-primary font-medium">iconic spaces</span>, where every surface tells a story of innovation and enduring quality.
+                    </p>
+                  </div>
+
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-4">
+                    <div className="space-y-3">
+                      <div className="text-[10px] font-bold tracking-[0.4em] uppercase text-[#4B99AD]/60">Trust</div>
+                      <div className="h-0.5 w-8 bg-[#4B99AD]/20"></div>
+                      <p className="text-sm text-secondary/60 leading-relaxed">Becoming India's most respected architectural surface brand.</p>
+                    </div>
+                    <div className="space-y-3">
+                      <div className="text-[10px] font-bold tracking-[0.4em] uppercase text-[#4B99AD]/60">Ecology</div>
+                      <div className="h-0.5 w-8 bg-[#4B99AD]/20"></div>
+                      <p className="text-sm text-secondary/60 leading-relaxed">Harmonizing advanced manufacturing with green responsibility.</p>
+                    </div>
+                  </div>
+                </motion.div>
+
+                {/* Dot Pattern Decorative */}
+                <div className="absolute -right-12 -top-12 w-40 h-40 opacity-[0.03] pointer-events-none -z-10 hidden md:block" style={{ backgroundImage: 'radial-gradient(#000 1.5px, transparent 1.5px)', backgroundSize: '20px 20px' }}></div>
               </div>
+
             </div>
           </div>
         </section>
@@ -289,57 +456,85 @@ const About = () => {
           </div>
         </section>
 
-        {/* Advantages Section */}
-        <section className="py-16 md:py-20 bg-white border-t border-gray-100">
-          <div className="container">
-            <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-light mb-4 text-primary">
-                Product <span className="text-accent">Advantages</span>
-              </h2>
-              <p className="text-lg text-secondary max-w-2xl mx-auto">
-                Our products are engineered with quality and durability in mind
-              </p>
+        {/* Product Advantages Section - Premium Minimalist Grid */}
+        <section className="py-24 md:py-32 bg-white relative overflow-hidden border-t border-gray-100">
+          <div className="container relative z-10">
+            <div className="text-center mb-16 md:mb-20">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.8 }}
+              >
+                <h2 className="text-3xl md:text-5xl font-serif text-[#2C3E50] mb-6">
+                  Product <span className="italic text-[#4B99AD]">Advantages</span>
+                </h2>
+                <div className="h-1 w-12 bg-accent/20 mx-auto"></div>
+              </motion.div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
-              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Star className="w-8 h-8 text-accent" />
-                </div>
-                <h3 className="text-lg font-medium mb-2 text-primary">A Rated</h3>
-                <p className="text-secondary text-sm">
-                  Premium quality certified products
-                </p>
-              </div>
-              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Droplets className="w-8 h-8 text-accent" />
-                </div>
-                <h3 className="text-lg font-medium mb-2 text-primary">Water Resistant</h3>
-                <p className="text-secondary text-sm">
-                  Moisture-proof for any environment
-                </p>
-              </div>
-              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Wind className="w-8 h-8 text-accent" />
-                </div>
-                <h3 className="text-lg font-medium mb-2 text-primary">Dust Proof</h3>
-                <p className="text-secondary text-sm">
-                  Easy to clean and maintain
-                </p>
-              </div>
-              <div className="bg-white rounded-2xl p-6 md:p-8 text-center border border-gray-100 shadow-sm hover:shadow-lg transition-all hover:-translate-y-1">
-                <div className="w-16 h-16 bg-accent/10 rounded-full flex items-center justify-center mx-auto mb-4">
-                  <Flame className="w-8 h-8 text-accent" />
-                </div>
-                <h3 className="text-lg font-medium mb-2 text-primary">Fire Resistant</h3>
-                <p className="text-secondary text-sm">
-                  Safe and fire-retardant materials
-                </p>
-              </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-10 max-w-7xl mx-auto">
+              {[
+                {
+                  title: "Fire A Rated",
+                  desc: "Safety certified",
+                  icon: <Flame className="w-7 h-7" />,
+                  accent: "text-orange-500",
+                  bg: "bg-orange-50/50"
+                },
+                {
+                  title: "Water Resistant",
+                  desc: "Moisture proof",
+                  icon: <Droplets className="w-7 h-7" />,
+                  accent: "text-blue-500",
+                  bg: "bg-blue-50/50"
+                },
+                {
+                  title: "Dust Proof",
+                  desc: "Easy clean",
+                  icon: <Sparkles className="w-7 h-7" />,
+                  accent: "text-accent",
+                  bg: "bg-accent/5"
+                },
+                {
+                  title: "Light Weight",
+                  desc: "Easy install",
+                  icon: <Wind className="w-7 h-7" />,
+                  accent: "text-teal-500",
+                  bg: "bg-teal-50/50"
+                }
+              ].map((advantage, index) => (
+                <motion.div
+                  key={index}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  whileHover={{ y: -8 }}
+                  className="group relative bg-white p-8 md:p-10 rounded-[2rem] border border-gray-100 shadow-[0_5px_20px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_40px_rgba(0,0,0,0.05)] transition-all duration-500 text-center"
+                >
+                  <div className={`w-16 h-16 ${advantage.bg} rounded-2xl flex items-center justify-center mx-auto mb-8 group-hover:scale-110 transition-transform duration-500 relative overflow-hidden`}>
+                    <div className={`${advantage.accent} relative z-10`}>
+                      {advantage.icon}
+                    </div>
+                  </div>
+
+                  <h3 className="text-xl font-medium text-primary mb-3 tracking-tight">
+                    {advantage.title}
+                  </h3>
+                  <p className="text-secondary/60 text-sm font-light tracking-wide uppercase">
+                    {advantage.desc}
+                  </p>
+
+                  {/* Subtle hover indicator */}
+                  <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-0 h-[1.5px] bg-accent/20 group-hover:w-12 transition-all duration-500"></div>
+                </motion.div>
+              ))}
             </div>
           </div>
+
+          {/* Decorative Corner Element */}
+          <div className="absolute top-0 right-0 w-64 h-64 bg-accent/[0.01] rounded-full blur-[100px] pointer-events-none"></div>
         </section>
       </div>
     </Layout>
