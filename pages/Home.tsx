@@ -150,7 +150,7 @@ const Home = () => {
       <Section variant="content" className="bg-white !py-12 md:!py-24 !min-h-0">
         <div className="mb-10 md:mb-16 text-center mx-4">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-4 text-primary">
-            Curated <span className="text-accent">Collections</span>
+            Product  <span className="text-accent">Categories</span>
           </h2>
           <p className="text-sm md:text-base text-secondary max-w-2xl mx-auto leading-relaxed">Explore our range of premium surface solutions, architecturally engineered for modern excellence.</p>
         </div>
