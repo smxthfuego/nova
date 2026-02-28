@@ -36,13 +36,34 @@ const ProductList = () => {
 
   return (
     <Layout>
-      {/* Hero Section - Full Viewport */}
-      <section className="snap-section-hero bg-white">
-        <div className="container text-center py-20">
-          <h1 className="text-4xl md:text-5xl font-light mb-4 text-primary">Our <span className="text-accent">Collections</span></h1>
-          <p className="text-lg text-secondary max-w-2xl mx-auto leading-relaxed">
-            Discover our range of premium decorative solutions. From 3D panels to classic ceiling tiles, find the perfect match for your project.
-          </p>
+      {/* Hero Section - Immersive Full Viewport */}
+      <section className="relative h-screen min-h-[600px] w-full flex items-center justify-center overflow-hidden">
+        {/* Background Image Layer */}
+        <div className="absolute inset-0 z-0">
+          <img
+            src="/collections-hero-full.png"
+            alt="Collections Background"
+            className="w-full h-full object-cover object-center scale-[1.01]"
+          />
+          {/* Subtle Contrast Gradient for depth and text legibility */}
+          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60"></div>
+        </div>
+
+        <div className="container relative z-10 text-center px-4 animate-fade-in">
+          <div className="max-w-5xl mx-auto space-y-8">
+            <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif font-medium tracking-tight text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.6)]">
+              Our <span className="text-secondary italic">Collections</span>
+            </h1>
+            <p className="text-xl md:text-3xl text-white/95 font-light leading-relaxed max-w-4xl mx-auto drop-shadow-lg">
+              Architectural surface solutions that redefine the boundary between imagination and reality.
+            </p>
+          </div>
+        </div>
+
+        {/* Scroll Indicator */}
+        <div className="absolute bottom-12 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+          <div className="w-[1px] h-16 bg-gradient-to-b from-white to-transparent"></div>
         </div>
       </section>
 

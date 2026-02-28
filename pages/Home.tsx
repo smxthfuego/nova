@@ -101,7 +101,7 @@ const Home = () => {
           <div className="max-w-4xl mx-auto flex flex-col items-center animate-fade-in-up">
             <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.5s_forwards]">
               <span className="inline-block py-1.5 px-5 border border-white/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-white/90 backdrop-blur-md bg-white/5">
-                Est. 2010 • Architectural Excellence
+                Est. 2019 • Architectural Excellence
               </span>
             </div>
 
@@ -195,7 +195,7 @@ const Home = () => {
                   { icon: Shield, title: "Premium Quality", desc: "High-grade, durable raw materials." },
                   { icon: PenTool, title: "Modern Designs", desc: "Trend-setting patterns by top designers." },
                   { icon: Check, title: "Easy Installation", desc: "Quick, hassle-free implementation." },
-                  { icon: Truck, title: "Wide Distribution", desc: "Fast shipping across the country." },
+                  { icon: Truck, title: "Wide Distribution", desc: "Fast shipping across the world." },
                   { icon: Headphones, title: "Expert Support", desc: "Dedicated team for your queries." },
                   { icon: Leaf, title: "Eco-Friendly", desc: "Sustainable manufacturing practices." },
                 ].map((item, idx) => (
@@ -221,7 +221,7 @@ const Home = () => {
                 <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Quality Manufacturing" className="w-full h-full object-cover" />
                 <div className="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100 flex items-center gap-4">
                   <div className="text-center px-2">
-                    <span className="block text-2xl font-bold text-primary leading-none mb-1">15+</span>
+                    <span className="block text-2xl font-bold text-primary leading-none mb-1">7+</span>
                     <span className="text-[9px] uppercase tracking-widest text-secondary font-bold">Years</span>
                   </div>
                   <div className="w-px h-8 bg-gray-200"></div>
@@ -422,7 +422,7 @@ const Home = () => {
                   <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">
                     <Check className="w-4 h-4 text-accent" />
                   </div>
-                  <span className="text-base">Free samples for qualified projects</span>
+                  <span className="text-base">Samples available for qualified projects</span>
                 </li>
                 <li className="flex items-center gap-4 text-secondary">
                   <div className="w-8 h-8 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0">

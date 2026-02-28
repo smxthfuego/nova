@@ -28,12 +28,12 @@ const About = () => {
   ];
 
   const milestones = [
-    { year: "2008", event: "Founded as a boutique gypsum molding unit" },
-    { year: "2012", event: "Expanded into 3D wall panels production" },
-    { year: "2015", event: "Launched self-adhesive product line" },
-    { year: "2018", event: "Opened 50,000 sq. ft. state-of-the-art facility" },
-    { year: "2021", event: "Achieved ISO certification for quality management" },
-    { year: "2024", event: "Leading manufacturer in architectural surfaces" },
+    { year: "2019", event: "Established with a vision for architectural excellence" },
+    { year: "2021", event: "Commissioned 50,000 sq. ft. state-of-the-art facility" },
+    { year: "2022", event: "Launched premium 3D wall panel collections" },
+    { year: "2023", event: "Introduced advanced self-adhesive product lines" },
+    { year: "2024", event: "Achieved AAMA Class A Fire Rating certification" },
+    { year: "2025", event: "India's leading pioneer in luxury architectural surfaces" },
   ];
 
   return (
@@ -47,7 +47,7 @@ const About = () => {
               <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
                 <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards] flex justify-center md:justify-start">
                   <span className="inline-block py-1.5 px-5 border border-accent/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-accent/90 backdrop-blur-md bg-accent/5">
-                    Est. 2010 • Architectural Excellence
+                    Est. 2019 • Architectural Excellence
                   </span>
                 </div>
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
@@ -55,13 +55,13 @@ const About = () => {
                   <span className="italic text-[#4B99AD]">Excellence</span>
                 </h1>
                 <p className="text-lg md:text-xl text-secondary/80 font-light mb-10 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
-                  With over 15 years of excellence in architectural surfaces, we've been transforming spaces across the nation with premium ceiling tiles and decorative wall panels.
+                  With over 7 years of excellence in architectural surfaces, we've been transforming spaces across the nation with premium ceiling tiles and decorative wall panels.
                 </p>
 
                 {/* Minimal Stats integrated into hero */}
                 <div className="grid grid-cols-3 gap-6 max-w-md mx-auto md:mx-0 animate-fade-in-up" style={{ animationDelay: '200ms' }}>
                   <div className="text-center md:text-left">
-                    <div className="text-2xl md:text-3xl font-serif text-accent mb-1">15+</div>
+                    <div className="text-2xl md:text-3xl font-serif text-accent mb-1">7+</div>
                     <p className="text-secondary text-[10px] uppercase tracking-widest font-bold font-gilmer">Years</p>
                   </div>
                   <div className="text-center md:text-left border-x border-gray-100">
@@ -188,7 +188,7 @@ const About = () => {
                     viewport={{ once: true }}
                     transition={{ delay: 0.2, duration: 0.8 }}
                   >
-                    Founded in 2010, Nova Decorative began with a focused vision: to bridge the gap between architectural imagination and technical reality. What started as an ambitious venture has evolved into a pioneer of premium surface solutions.
+                    Founded in 2019, Nova Decorative began with a focused vision: to bridge the gap between architectural imagination and technical reality. What started as an ambitious venture has evolved into a pioneer of premium surface solutions.
                   </motion.p>
 
                   <motion.p

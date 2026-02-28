@@ -135,7 +135,7 @@ const Installation = () => {
               }`}
           >
             <Layers className="w-5 h-5" />
-            Decorative Ceiling Tiles
+            Decorative Ceiling Tiles and Wall Panels
           </button>
         </div>
       </Section>
@@ -147,7 +147,7 @@ const Installation = () => {
           <div className="bg-gray-50/50 rounded-2xl p-6 md:p-8">
             <SectionHeader
               title="Step-by-Step Process"
-              subtitle={activeTab === 'self-adhesive' ? 'For Self-Adhesive Wall Panels' : 'For Decorative Ceiling Tiles'}
+              subtitle={activeTab === 'self-adhesive' ? 'For Self-Adhesive Wall Panels' : 'For Decorative Ceiling Tiles and Wall Panels'}
               compact
             />
             <div className="space-y-4 mt-6">

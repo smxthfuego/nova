@@ -21,10 +21,16 @@ const Navbar = () => {
     return (
         <nav className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-4 px-4">
             <div className={`transition-all duration-300 rounded-full ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-white shadow-md'} px-6 py-2 flex items-center justify-between w-full max-w-5xl`}>
-                {/* Logo */}
-                <Link to="/" className="flex items-center">
-                    <img src="/logo.png" alt="Nova Decorative Industries" className="h-10 w-auto" />
-                </Link>
+                <div className="flex flex-col items-center justify-center">
+                    <Link to="/" className="flex items-center">
+                        <img src="/logo.png" alt="Nova Decorative Industries" className="h-8 md:h-9 w-auto" />
+                    </Link>
+                    <div className="hidden md:flex items-center mt-1">
+                        <span className="bg-[#4B99AD]/10 text-[#4B99AD] text-[7px] font-bold px-1.5 py-0.5 rounded uppercase tracking-[0.15em] whitespace-nowrap">
+                         Class A Fire Rated
+                        </span>
+                    </div>
+                </div>
 
                 {/* Desktop Menu */}
                 <div className="hidden lg:flex items-center space-x-2">

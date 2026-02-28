@@ -44,9 +44,9 @@ export const CATEGORIES: Category[] = [
     image: '/categoriesimg/ganeshdecorpanels.png',
   },
   {
-    id: 'wall-art',
-    title: 'Wall Art & Accessories',
-    description: 'Curated collection of wall art and decorative accessories to complement your interior design vision.',
+    id: 'class-a-fire-rated-ribbon',
+    title: 'Class A Fire Rated Ribbon',
+    description: 'Class A Fire Rated structural ribbon panels designed to meet the highest safety standards without compromising on aesthetics.',
     image: '/categoriesimg/wallartdecor.png',
   },
 ];
