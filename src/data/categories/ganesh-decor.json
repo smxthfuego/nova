@@ -1,0 +1,35 @@
+[
+    {
+        "id": "22",
+        "name": "Divine Ganesh Wall Panel",
+        "category": "ganesh-decor",
+        "priceRange": "₹₹₹₹",
+        "image": "/categoriesimg/ganeshdecorpanels.png",
+        "colorName": "White Ceramic",
+        "variants": [
+            {
+                "id": "22-1",
+                "colorName": "White Ceramic",
+                "image": "/categoriesimg/ganeshdecorpanels.png"
+            }
+        ],
+        "description": "Spiritually inspired wall decor featuring Lord Ganesh. This panel is crafted with high-precision CNC to create a serene Atmosphere in your spiritual spaces.",
+        "features": [
+            "CNC Cut Precision",
+            "Easy to Clean",
+            "Serene Aesthetics"
+        ],
+        "specs": {
+            "size": "2ft x 2ft",
+            "thickness": "8mm",
+            "material": "PVC / HDMR",
+            "finish": "Glossy White",
+            "weight": "1.5kg/panel"
+        },
+        "applications": [
+            "Pooja Room",
+            "Home Entry",
+            "Yoga Studio"
+        ]
+    }
+]

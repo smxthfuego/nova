@@ -1,0 +1,35 @@
+[
+    {
+        "id": "23",
+        "name": "Structural Ribbon Panel",
+        "category": "charcoal-louvers",
+        "priceRange": "₹₹₹₹₹",
+        "image": "/categoriesimg/wallartdecor.png",
+        "colorName": "Architectural Grey",
+        "variants": [
+            {
+                "id": "23-1",
+                "colorName": "Architectural Grey",
+                "image": "/categoriesimg/wallartdecor.png"
+            }
+        ],
+        "description": "High-performance ribbon panel designed to meet the strictest Class A fire safety regulations. These panels are perfect for high-traffic commercial spaces.",
+        "features": [
+            "Class A Fire Rated",
+            "High Impact Resistant",
+            "Sound Absorbing"
+        ],
+        "specs": {
+            "size": "2ft x 8ft",
+            "thickness": "18mm",
+            "material": "Acoustic Composite",
+            "finish": "Brushed Metal",
+            "weight": "8kg/full panel"
+        },
+        "applications": [
+            "Emergency Exits",
+            "Public Lobbies",
+            "Cinema Walls"
+        ]
+    }
+]

@@ -157,13 +157,19 @@ const Home = () => {
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-7xl mx-auto px-4 md:px-8">
           {CATEGORIES.map(cat => (
-            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-2xl md:rounded-[2.5rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-700 hover:-translate-y-2">
+            <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-2xl md:rounded-[2.5rem] hover:rounded-[1rem] md:hover:rounded-[1.5rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-700 hover:-translate-y-2">
               <img
                 src={cat.image}
                 alt={cat.title}
                 className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
+
+              <div className="absolute top-4 right-4 z-20">
+                <span className="bg-[#E53935]/90 backdrop-blur-md text-white text-[8px] md:text-[10px] font-bold px-3 py-1.5 rounded-full shadow-lg uppercase tracking-wider block transform transition-transform border border-white/20">
+                  Class A Fire Rated
+                </span>
+              </div>
 
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-center transform transition-transform duration-500">
                 <h3 className="text-sm md:text-lg font-bold text-white mb-2 tracking-[0.1em] uppercase drop-shadow-lg">
@@ -293,7 +299,7 @@ const Home = () => {
                   transition={{ duration: 1.5, delay: idx * 0.15, ease: [0.23, 1, 0.32, 1] }}
                   className={`group cursor-pointer ${offsets[idx]}`}
                 >
-                  <Link to={`/products/${product.id}`} className="block relative">
+                  <Link to={`/products/${product.slug}`} className="block relative">
                     <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] luxury-shadow bg-white">
                       {/* Interactive Ambient Glow */}
                       <div className="luxury-glow" />
@@ -343,7 +349,7 @@ const Home = () => {
                   transition={{ duration: 1, delay: idx * 0.1 }}
                   className="luxury-scroll-item w-[75%] group"
                 >
-                  <Link to={`/products/${product.id}`} className="block">
+                  <Link to={`/products/${product.slug}`} className="block">
                     <div className="relative aspect-[3/4] overflow-hidden rounded-[1.5rem] luxury-shadow bg-white">
                       <img
                         src={product.image}
@@ -453,67 +459,95 @@ const Home = () => {
       </section>
 
       {/* Partner Programs: Dealers & Architects */}
-      <section className="py-16 md:py-24 bg-white border-t border-gray-100">
-        <div className="container">
+      <section className="relative py-16 md:py-24 bg-black border-t border-gray-900 overflow-hidden">
+        {/* Subtle branding gradient */}
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(75,153,173,0.15)_0%,transparent_50%)] pointer-events-none"></div>
+
+        {/* Animated stars background - Many smaller stars */}
+        <div className="absolute inset-0 pointer-events-none">
+          {Array.from({ length: 50 }).map((_, i) => (
+            <div
+              key={i}
+              className="absolute bg-white rounded-full animate-[ping_ease-in-out_infinite_both]"
+              style={{
+                top: `${Math.random() * 100}%`,
+                left: `${Math.random() * 100}%`,
+                width: `${Math.random() * 2 + 0.5}px`,
+                height: `${Math.random() * 2 + 0.5}px`,
+                animationDuration: `${Math.random() * 3 + 2}s`,
+                animationDelay: `${Math.random() * 5}s`,
+                opacity: Math.random() * 0.7 + 0.3,
+              }}
+            ></div>
+          ))}
+        </div>
+
+        <div className="container relative z-10">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-light mb-4 text-primary">
+            <h2 className="text-3xl md:text-5xl font-light mb-4 text-white">
               Partner <span className="text-accent">Programs</span>
             </h2>
-            <p className="text-lg text-secondary max-w-2xl mx-auto">
+            <p className="text-lg text-gray-400 max-w-2xl mx-auto">
               Join our network of dealers and design professionals
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
             {/* Become a Dealer */}
-            <div className="bg-white p-10 md:p-12 rounded-[2.5rem] shadow-xl border border-gray-100 hover:-translate-y-2 transition-all duration-500 group">
-              <div className="mb-8 flex items-center gap-6">
-                <div className="w-16 h-16 bg-primary/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-primary/10 transition-colors">
+            <div className="relative bg-white/5 backdrop-blur-lg p-10 md:p-12 rounded-[2.5rem] shadow-2xl border border-white/10 hover:border-white/20 transition-all duration-500 group overflow-hidden">
+              {/* Branding gradient "sun ray" from top right */}
+              <div className="absolute top-0 right-0 w-[150%] h-[150%] bg-[radial-gradient(ellipse_at_top_right,rgba(183, 241, 255, 0.4)_0%,rgba(75,153,173,0.1)_30%,transparent_70%)] pointer-events-none transform -translate-y-1/2 translate-x-1/4 group-hover:scale-110 transition-transform duration-700"></div>
+
+              <div className="mb-8 flex items-center gap-6 relative z-10">
+                <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-white/10 transition-colors">
                   <img
                     src="/dealer-icon.webp"
                     alt="Dealer Icon"
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-contain filter brightness-0 invert opacity-80 group-hover:opacity-100 transition-opacity"
                     onError={(e) => {
                       e.currentTarget.style.display = 'none';
                     }}
                   />
                   {/* Fallback Icon Space */}
-                  <Users className="w-8 h-8 text-primary opacity-20 group-hover:opacity-40 transition-opacity" style={{ position: 'absolute' }} />
+                  <Users className="w-8 h-8 text-white opacity-40 group-hover:opacity-60 transition-opacity" style={{ position: 'absolute' }} />
                 </div>
-                <h3 className="text-2xl md:text-3xl font-light text-primary">Become a Dealer</h3>
+                <h3 className="text-2xl md:text-3xl font-light text-white">Become a Dealer</h3>
               </div>
-              <p className="text-secondary mb-8 leading-relaxed text-sm md:text-base">
+              <p className="text-gray-400 mb-8 leading-relaxed text-sm md:text-base relative z-10">
                 Partner with India's leading decorative surfaces manufacturer. Enjoy exclusive pricing, marketing support, and priority access to new collections.
               </p>
-              <Link to="/dealers">
-                <button className="px-10 py-4 bg-[#4B99AD] text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
+              <Link to="/dealers" className="relative z-10 inline-block">
+                <button className="px-10 py-4 bg-accent text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-accent/30 hover:-translate-y-1">
                   Apply Now
                 </button>
               </Link>
             </div>
 
             {/* Interior & Architects */}
-            <div className="bg-white p-10 md:p-12 rounded-[2.5rem] shadow-xl border border-gray-100 hover:-translate-y-2 transition-all duration-500 group">
-              <div className="mb-8 flex items-center gap-6">
-                <div className="w-16 h-16 bg-accent/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-accent/10 transition-colors">
+            <div className="relative bg-white/5 backdrop-blur-lg p-10 md:p-12 rounded-[2.5rem] shadow-2xl border border-white/10 hover:border-white/20 transition-all duration-500 group overflow-hidden">
+              {/* Branding gradient "sun ray" from top right */}
+              <div className="absolute top-0 right-0 w-[150%] h-[150%] bg-[radial-gradient(ellipse_at_top_right,rgba(75,153,173,0.4)_0%,rgba(75,153,173,0.1)_30%,transparent_70%)] pointer-events-none transform -translate-y-1/2 translate-x-1/4 group-hover:scale-110 transition-transform duration-700"></div>
+
+              <div className="mb-8 flex items-center gap-6 relative z-10">
+                <div className="w-16 h-16 bg-white/5 rounded-2xl flex items-center justify-center p-3 group-hover:bg-white/10 transition-colors">
                   <img
                     src="/architect-icon.webp"
                     alt="Architect Icon"
-                    className="w-full h-full object-contain"
+                    className="w-full h-full object-contain filter brightness-0 invert opacity-80 group-hover:opacity-100 transition-opacity"
                     onError={(e) => {
                       e.currentTarget.style.display = 'none';
                     }}
                   />
                   {/* Fallback Icon Space */}
-                  <Palette className="w-8 h-8 text-accent opacity-20 group-hover:opacity-40 transition-opacity" style={{ position: 'absolute' }} />
+                  <Palette className="w-8 h-8 text-white opacity-40 group-hover:opacity-60 transition-opacity" style={{ position: 'absolute' }} />
                 </div>
-                <h3 className="text-2xl md:text-3xl font-light text-primary">For Architects</h3>
+                <h3 className="text-2xl md:text-3xl font-light text-white">For Architects</h3>
               </div>
-              <p className="text-secondary mb-8 leading-relaxed text-sm md:text-base">
+              <p className="text-gray-400 mb-8 leading-relaxed text-sm md:text-base relative z-10">
                 Access our professional program for architects and interior designers. Get trade discounts, specification sheets, and dedicated support.
               </p>
-              <Link to="/contact">
-                <button className="px-10 py-4 bg-[#4B99AD] text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
+              <Link to="/contact" className="relative z-10 inline-block">
+                <button className="px-10 py-4 bg-accent text-white font-bold text-xs md:text-sm uppercase tracking-widest rounded-full hover:bg-[#3d8395] transition-all shadow-xl hover:shadow-accent/30 hover:-translate-y-1">
                   Join Program
                 </button>
               </Link>
@@ -534,7 +568,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 max-w-6xl mx-auto">
+          <div className="grid grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 max-w-5xl mx-auto">
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
@@ -542,10 +576,10 @@ const Home = () => {
                 className="group flex flex-col items-center"
               >
                 <div
-                  className="w-16 h-16 md:w-24 md:h-24 rounded-full shadow-lg border-[6px] border-white group-hover:scale-110 transition-transform duration-300"
+                  className="w-24 h-24 md:w-48 md:h-48 rounded-2xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition-all duration-500"
                   style={{ backgroundColor: item.color }}
                 />
-                <span className="mt-4 text-xs font-bold text-secondary uppercase tracking-widest text-center group-hover:text-accent transition-colors">{item.name}</span>
+                <span className="mt-3 text-[10px] md:text-xs font-bold text-secondary uppercase tracking-wider text-center group-hover:text-accent transition-colors">{item.name}</span>
               </Link>
             ))}
           </div>
@@ -596,9 +630,96 @@ const Home = () => {
           <div className="max-w-4xl mx-auto">
             <div className="bg-primary rounded-3xl p-10 md:p-14 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-              <div className="flex-shrink-0 relative z-10">
-                <div className="w-24 h-32 md:w-36 md:h-48 bg-white rounded-lg shadow-xl flex items-center justify-center border border-gray-100 rotate-[-5deg] group-hover:rotate-0 transition-transform duration-500">
-                  <Download className="w-10 h-10 md:w-16 md:h-16 text-primary" />
+              <div className="flex-shrink-0 w-full max-w-[280px] md:max-w-[380px] relative z-10 group">
+                <div className="w-full aspect-square relative flex items-center justify-center transform group-hover:scale-105 transition-transform duration-700 ease-out">
+                  <svg viewBox="0 0 400 400" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="cover1" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#12353b" />
+                        <stop offset="100%" stopColor="#0a1d20" />
+                      </linearGradient>
+                      <linearGradient id="cover1-accent" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stopColor="#4B99AD" />
+                        <stop offset="100%" stopColor="#12353b" stopOpacity="0" />
+                      </linearGradient>
+                      <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stopColor="#D4AF37" />
+                        <stop offset="50%" stopColor="#FFF2CD" />
+                        <stop offset="100%" stopColor="#997A15" />
+                      </linearGradient>
+
+                      <filter id="shadow-back" x="-20%" y="-20%" width="150%" height="150%">
+                        <feDropShadow dx="-10" dy="15" stdDeviation="15" floodColor="#000" floodOpacity="0.5" />
+                      </filter>
+                      <filter id="shadow-front" x="-20%" y="-20%" width="150%" height="150%">
+                        <feDropShadow dx="-15" dy="25" stdDeviation="25" floodColor="#000" floodOpacity="0.6" />
+                      </filter>
+                    </defs>
+
+                    {/* Back Brochure */}
+                    <g transform="translate(160, 40) rotate(12) scale(0.9)" filter="url(#shadow-back)" className="transition-transform duration-700 group-hover:translate-x-4 group-hover:-translate-y-2 group-hover:rotate-15">
+                      {/* Base */}
+                      <rect width="220" height="310" rx="4" fill="#f8fafc" />
+
+                      {/* Dark overlay graphic */}
+                      <path d="M 0 0 L 220 0 L 220 220 L 0 260 Z" fill="url(#cover1)" rx="4" />
+                      <path d="M 0 0 L 220 0 L 220 220 L 0 260 Z" fill="url(#cover1-accent)" rx="4" opacity="0.6" />
+
+                      {/* Decorative Gold Elements */}
+                      <circle cx="170" cy="80" r="45" fill="none" stroke="url(#gold)" strokeWidth="1.5" opacity="0.6" />
+                      <circle cx="170" cy="80" r="65" fill="none" stroke="url(#gold)" strokeWidth="0.5" strokeDasharray="4 4" opacity="0.4" />
+
+                      {/* Spine detail */}
+                      <path d="M 12 0 L 12 310" stroke="#e2e8f0" strokeWidth="1" />
+                      <path d="M 14 0 L 14 310" stroke="#cbd5e1" strokeWidth="0.5" />
+
+                      {/* Text Elements */}
+                      <text x="30" y="50" fill="#fff" fontSize="10" fontWeight="bold" letterSpacing="4">TECHNICAL</text>
+                      <text x="30" y="65" fill="#4B99AD" fontSize="10" fontWeight="bold" letterSpacing="4">SPECIFICATIONS</text>
+
+                      <text x="30" y="150" fill="#fff" fontSize="28" fontFamily="Georgia, serif" fontStyle="italic">Volume 1</text>
+                    </g>
+
+                    {/* Front Brochure */}
+                    <g transform="translate(60, 60) rotate(-8) scale(0.95)" filter="url(#shadow-front)" className="transition-transform duration-700 group-hover:-translate-x-4 group-hover:-rotate-12">
+                      {/* Base/Pages */}
+                      <rect width="230" height="320" rx="4" fill="#ffffff" />
+                      {/* Right Edge Pages representation */}
+                      <path d="M 224 5 L 230 10 L 230 315 L 224 320 Z" fill="#cbd5e1" />
+                      <path d="M 221 2 L 227 7 L 227 317 L 221 320 Z" fill="#e2e8f0" />
+
+                      {/* Cover Surface */}
+                      <rect x="0" y="0" width="224" height="320" rx="4" fill="#ffffff" />
+
+                      {/* Geometric Design overlaying the white cover */}
+                      <path d="M 0 160 Q 110 140 224 190 L 224 320 L 0 320 Z" fill="url(#cover1)" />
+                      <path d="M 0 180 Q 110 160 224 200 L 224 320 L 0 320 Z" fill="#4B99AD" opacity="0.95" />
+
+                      {/* Subtle Spine */}
+                      <rect x="0" y="0" width="16" height="320" fill="#000" opacity="0.03" />
+                      <line x1="16" y1="0" x2="16" y2="320" stroke="#000" strokeWidth="1" opacity="0.1" />
+
+                      {/* Nova Logo Construct */}
+                      <g transform="translate(30, 60)">
+                        <text x="0" y="0" fill="#12353b" fontSize="32" fontWeight="800" letterSpacing="1">N</text>
+                        {/* The 'o' in Nova as a colorful circle */}
+                        <circle cx="38" cy="-11" r="11" fill="transparent" stroke="#4B99AD" strokeWidth="3" />
+                        <circle cx="38" cy="-11" r="11" fill="transparent" stroke="#e74c3c" strokeWidth="3" strokeDasharray="15 50" strokeDashoffset="5" />
+                        <circle cx="38" cy="-11" r="11" fill="transparent" stroke="#f1c40f" strokeWidth="3" strokeDasharray="10 50" strokeDashoffset="25" />
+                        <text x="56" y="0" fill="#12353b" fontSize="32" fontWeight="800" letterSpacing="1">VA</text>
+
+                        <text x="2" y="18" fill="#64748b" fontSize="8" fontWeight="bold" letterSpacing="4">DECORATIVE</text>
+                      </g>
+
+                      <text x="30" y="120" fill="#12353b" fontSize="11" fontWeight="bold" letterSpacing="2">2026/27</text>
+
+                      <text x="30" y="240" fill="#ffffff" fontSize="32" fontFamily="Georgia, serif">Product</text>
+                      <text x="30" y="275" fill="#ffffff" fontSize="34" fontFamily="Georgia, serif" fontWeight="bold">Catalogue</text>
+
+                      {/* Elegant Line */}
+                      <line x1="30" y1="295" x2="80" y2="295" stroke="url(#gold)" strokeWidth="2.5" />
+                    </g>
+                  </svg>
                 </div>
               </div>
               <div className="text-center md:text-left flex-1 relative z-10">

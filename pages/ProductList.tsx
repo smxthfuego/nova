@@ -144,7 +144,7 @@ const ProductList = () => {
                 <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                   {filteredProducts.map(product => (
                     <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
-                      <Link to={`/products/${product.id}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
+                      <Link to={`/products/${product.slug}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
                         <img
                           src={product.image}
                           alt={product.name}

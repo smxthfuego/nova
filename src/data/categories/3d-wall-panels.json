@@ -1,0 +1,111 @@
+[
+    {
+        "id": "7",
+        "name": "Emerald Prism Square",
+        "category": "3d-wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/a.jpeg",
+        "colorName": "Emerald Green",
+        "variants": [
+            {
+                "id": "7-1",
+                "colorName": "Emerald Green",
+                "image": "/productimages/a.jpeg"
+            },
+            {
+                "id": "7-2",
+                "colorName": "Matte White",
+                "image": "/productimages/b.jpeg"
+            },
+            {
+                "id": "7-3",
+                "colorName": "Charcoal Black",
+                "image": "/productimages/c.jpeg"
+            }
+        ],
+        "description": "Geometric 3D wall panel featuring a grid of varying beveled squares in a calming green finish. Creates captivating light and shadow effects.",
+        "features": [
+            "Waterproof",
+            "Easy to Install",
+            "Modern Aesthetic"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "1.5mm",
+            "material": "PVC",
+            "finish": "Matte Emerald Green",
+            "weight": "320g/tile"
+        },
+        "applications": [
+            "Accent Wall",
+            "Lounge Area",
+            "Bedroom"
+        ]
+    },
+    {
+        "id": "8",
+        "name": "Arctic Diamond Facet",
+        "category": "3d-wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/b.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "8-1",
+                "colorName": "Matte White",
+                "image": "/productimages/b.jpeg"
+            }
+        ],
+        "description": "Striking white 3D wall panel with sharp, asymmetric triangular facets. Creates a dynamic focus and architectural depth for contemporary interiors.",
+        "features": [
+            "Paintable",
+            "Impact Resistant",
+            "Seamless Design"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "1.5mm",
+            "material": "PVC",
+            "finish": "Matte White",
+            "weight": "350g/tile"
+        },
+        "applications": [
+            "Living Room TV Unit",
+            "Office Reception",
+            "Dining Area"
+        ]
+    },
+    {
+        "id": "9",
+        "name": "Charcoal Staggered Block",
+        "category": "3d-wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/c.jpeg",
+        "colorName": "Charcoal",
+        "variants": [
+            {
+                "id": "9-1",
+                "colorName": "Charcoal",
+                "image": "/productimages/c.jpeg"
+            }
+        ],
+        "description": "Sophisticated dark charcoal 3D wall panel featuring staggered rectangular blocks with subtle bevels. Perfect for moody, dramatic feature walls.",
+        "features": [
+            "Noise Reduction",
+            "Durable",
+            "Elegant Finish"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "1.5mm",
+            "material": "PVC",
+            "finish": "Matte Charcoal",
+            "weight": "340g/tile"
+        },
+        "applications": [
+            "Home Theater",
+            "Executive Office",
+            "Bar Area"
+        ]
+    }
+]

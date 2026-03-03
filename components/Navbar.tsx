@@ -25,11 +25,7 @@ const Navbar = () => {
                     <Link to="/" className="flex items-center">
                         <img src="/logo.png" alt="Nova Decorative Industries" className="h-8 md:h-9 w-auto" />
                     </Link>
-                    <div className="hidden md:flex items-center mt-1">
-                        <span className="bg-[#4B99AD]/10 text-[#4B99AD] text-[7px] font-bold px-1.5 py-0.5 rounded uppercase tracking-[0.15em] whitespace-nowrap">
-                         Class A Fire Rated
-                        </span>
-                    </div>
+
                 </div>
 
                 {/* Desktop Menu */}

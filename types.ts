@@ -1,9 +1,18 @@
+export interface ProductVariant {
+  id: string;
+  colorName: string;
+  image: string;
+}
+
 export interface Product {
   id: string;
   name: string;
+  slug?: string;
   category: string;
   priceRange: string;
   image: string;
+  colorName?: string;
+  variants?: ProductVariant[];
   description: string;
   features: string[];
   specs: {

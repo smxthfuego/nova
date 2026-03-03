@@ -1,0 +1,101 @@
+[
+    {
+        "id": "13",
+        "name": "Elegant Filigree Ceiling Tile",
+        "category": "ceiling-tiles",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/dc1.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "13-1",
+                "colorName": "Matte White",
+                "image": "/productimages/dc1.jpeg"
+            }
+        ],
+        "description": "A beautifully intricate ceiling tile featuring delicate filigree patterns. Transform your ceiling into a work of art with this timeless design.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "2ft x 2ft",
+            "thickness": "0.8mm",
+            "material": "PVC",
+            "finish": "Matte White",
+            "weight": "250g/tile"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "14",
+        "name": "Vintage Baroque Ceiling Tile",
+        "category": "ceiling-tiles",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/dc2.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "14-1",
+                "colorName": "Matte White",
+                "image": "/productimages/dc2.jpeg"
+            }
+        ],
+        "description": "Add historical charm to your space with this Baroque-inspired ceiling tile. Features deep embossing and classical motifs for a dramatic overhead effect.",
+        "features": [
+            "Fire Retardant",
+            "Eco-friendly",
+            "Highly Durable"
+        ],
+        "specs": {
+            "size": "2ft x 2ft",
+            "thickness": "0.8mm",
+            "material": "PVC",
+            "finish": "Matte White",
+            "weight": "260g/tile"
+        },
+        "applications": [
+            "Luxury Dinning",
+            "Hospitality",
+            "Office Lobby"
+        ]
+    },
+    {
+        "id": "15",
+        "name": "Majestic Ornate Ceiling Tile",
+        "category": "ceiling-tiles",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/dc3.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "15-1",
+                "colorName": "Matte White",
+                "image": "/productimages/dc3.jpeg"
+            }
+        ],
+        "description": "A grand and ornate ceiling tile designed for high-impact interiors. Perfect for creating a sense of scale and luxury in any room.",
+        "features": [
+            "Paintable",
+            "Washable",
+            "Termite Proof"
+        ],
+        "specs": {
+            "size": "2ft x 2ft",
+            "thickness": "0.9mm",
+            "material": "PVC",
+            "finish": "Matte White",
+            "weight": "280g/tile"
+        },
+        "applications": [
+            "Grand Hall",
+            "Boutique Hotel",
+            "Corporate Suite"
+        ]
+    }
+]

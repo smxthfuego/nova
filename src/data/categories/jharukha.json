@@ -1,0 +1,35 @@
+[
+    {
+        "id": "21",
+        "name": "Traditional Jharukha Panel",
+        "category": "jharukha",
+        "priceRange": "₹₹₹₹",
+        "image": "/categoriesimg/jharukhapanels.png",
+        "colorName": "Original Wood",
+        "variants": [
+            {
+                "id": "21-1",
+                "colorName": "Original Wood",
+                "image": "/categoriesimg/jharukhapanels.png"
+            }
+        ],
+        "description": "Exquisite wall panel inspired by traditional Indian Jharukha architecture. Handcrafted details that bring timeless heritage to modern interiors.",
+        "features": [
+            "Handcrafted Look",
+            "Heritage Design",
+            "Termite Proof"
+        ],
+        "specs": {
+            "size": "2ft x 3ft",
+            "thickness": "12mm",
+            "material": "HDMR / Wood",
+            "finish": "Natural Wood",
+            "weight": "2kg/panel"
+        },
+        "applications": [
+            "Pooja Room",
+            "Entrance Lobby",
+            "Feature Wall"
+        ]
+    }
+]

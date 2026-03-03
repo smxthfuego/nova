@@ -1,0 +1,101 @@
+[
+    {
+        "id": "16",
+        "name": "Horizon Linear Panel",
+        "category": "large-format",
+        "priceRange": "₹₹₹₹",
+        "image": "/productimages/ww1.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "16-1",
+                "colorName": "Matte White",
+                "image": "/productimages/ww1.jpeg"
+            }
+        ],
+        "description": "A grand 20x40 inch panel featuring sleek linear textures. Designed for seamless, high-impact coverage in expansive commercial or residential spaces.",
+        "features": [
+            "Grand Scale",
+            "Minimal Seams",
+            "High Impact"
+        ],
+        "specs": {
+            "size": "20in x 40in",
+            "thickness": "2.0mm",
+            "material": "Reinforced PVC",
+            "finish": "Matte White",
+            "weight": "650g/panel"
+        },
+        "applications": [
+            "Hotel Lobby",
+            "Airport Lounge",
+            "Modern Office"
+        ]
+    },
+    {
+        "id": "17",
+        "name": "Cascade Wave Panel",
+        "category": "large-format",
+        "priceRange": "₹₹₹₹",
+        "image": "/productimages/ww2.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "17-1",
+                "colorName": "Matte White",
+                "image": "/productimages/ww2.jpeg"
+            }
+        ],
+        "description": "A large-format panel with a cascading wave pattern. Creates a sense of movement and architectural elegance across large wall surfaces.",
+        "features": [
+            "Seamless Look",
+            "Durable",
+            "Architectural Depth"
+        ],
+        "specs": {
+            "size": "20in x 40in",
+            "thickness": "2.0mm",
+            "material": "Reinforced PVC",
+            "finish": "Matte White",
+            "weight": "680g/panel"
+        },
+        "applications": [
+            "Boutique Mall",
+            "Corporate Lobby",
+            "Luxury Residence"
+        ]
+    },
+    {
+        "id": "18",
+        "name": "Zenith Geometric Panel",
+        "category": "large-format",
+        "priceRange": "₹₹₹₹",
+        "image": "/productimages/ww3.jpeg",
+        "colorName": "Matte White",
+        "variants": [
+            {
+                "id": "18-1",
+                "colorName": "Matte White",
+                "image": "/productimages/ww3.jpeg"
+            }
+        ],
+        "description": "A sophisticated 20x40 inch panel with refined geometric details. Perfect for creating a bold, contemporary statement with minimal installation effort.",
+        "features": [
+            "Commercial Grade",
+            "Paintable",
+            "Impact Resistant"
+        ],
+        "specs": {
+            "size": "20in x 40in",
+            "thickness": "2.0mm",
+            "material": "Reinforced PVC",
+            "finish": "Matte White",
+            "weight": "700g/panel"
+        },
+        "applications": [
+            "Theater Lobby",
+            "Exhibition Hall",
+            "Executive Suite"
+        ]
+    }
+]

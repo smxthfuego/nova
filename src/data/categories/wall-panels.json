@@ -1,0 +1,106 @@
+[
+    {
+        "id": "10",
+        "name": "Textured Flow Wave",
+        "category": "wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/d1.jpeg",
+        "colorName": "Wood Texture",
+        "variants": [
+            {
+                "id": "10-1",
+                "colorName": "Wood Texture",
+                "image": "/productimages/d1.jpeg"
+            },
+            {
+                "id": "10-2",
+                "colorName": "Light Oak",
+                "image": "/productimages/d2.jpeg"
+            }
+        ],
+        "description": "A sophisticated wall panel featuring an elegant flowing texture that adds a contemporary and dynamic touch to your interiors.",
+        "features": [
+            "Waterproof",
+            "Easy to Install",
+            "Premium Texture"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "2.0mm",
+            "material": "PVC Composite",
+            "finish": "Premium Finish",
+            "weight": "350g/panel"
+        },
+        "applications": [
+            "Accent Wall",
+            "Lounge Area",
+            "Bedroom Headboard"
+        ]
+    },
+    {
+        "id": "11",
+        "name": "Abstract Geometric Relief",
+        "category": "wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/d2.jpeg",
+        "colorName": "Light Oak",
+        "variants": [
+            {
+                "id": "11-1",
+                "colorName": "Light Oak",
+                "image": "/productimages/d2.jpeg"
+            }
+        ],
+        "description": "A striking decorative panel with clean geometric relief patterns, designed to create stunning architectural depth and visual intrigue.",
+        "features": [
+            "Impact Resistant",
+            "Seamless Design",
+            "Low Maintenance"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "2.0mm",
+            "material": "PVC Composite",
+            "finish": "Premium Finish",
+            "weight": "360g/panel"
+        },
+        "applications": [
+            "Office Reception",
+            "Dining Area",
+            "Feature Wall"
+        ]
+    },
+    {
+        "id": "12",
+        "name": "Classic Motif Elegance",
+        "category": "wall-panels",
+        "priceRange": "₹₹₹",
+        "image": "/productimages/d3.jpeg",
+        "colorName": "Classic White",
+        "variants": [
+            {
+                "id": "12-1",
+                "colorName": "Classic White",
+                "image": "/productimages/d3.jpeg"
+            }
+        ],
+        "description": "A beautifully crafted panel inspired by classic decorative motifs. Perfect for adding a touch of timeless luxury and elegance.",
+        "features": [
+            "Noise Reduction",
+            "Durable",
+            "Elegant Detail"
+        ],
+        "specs": {
+            "size": "500mm x 500mm",
+            "thickness": "2.0mm",
+            "material": "PVC Composite",
+            "finish": "Premium Finish",
+            "weight": "350g/panel"
+        },
+        "applications": [
+            "Living Room TV Unit",
+            "Executive Office",
+            "Hallway"
+        ]
+    }
+]
