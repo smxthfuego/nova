@@ -11,6 +11,16 @@
                 "id": "13-1",
                 "colorName": "Matte White",
                 "image": "/productimages/dc1.jpeg"
+            },
+            {
+                "id": "13-2",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg"
+            },
+            {
+                "id": "13-3",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg"
             }
         ],
         "description": "A beautifully intricate ceiling tile featuring delicate filigree patterns. Transform your ceiling into a work of art with this timeless design.",
@@ -38,12 +48,22 @@
         "category": "ceiling-tiles",
         "priceRange": "₹₹₹",
         "image": "/productimages/dc2.jpeg",
-        "colorName": "Matte White",
+        "colorName": "Ivory Cream",
         "variants": [
             {
                 "id": "14-1",
-                "colorName": "Matte White",
+                "colorName": "Ivory Cream",
                 "image": "/productimages/dc2.jpeg"
+            },
+            {
+                "id": "14-2",
+                "colorName": "Matte White",
+                "image": "/productimages/dc1.jpeg"
+            },
+            {
+                "id": "14-3",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg"
             }
         ],
         "description": "Add historical charm to your space with this Baroque-inspired ceiling tile. Features deep embossing and classical motifs for a dramatic overhead effect.",
@@ -71,12 +91,22 @@
         "category": "ceiling-tiles",
         "priceRange": "₹₹₹",
         "image": "/productimages/dc3.jpeg",
-        "colorName": "Matte White",
+        "colorName": "Pearl Linen",
         "variants": [
             {
                 "id": "15-1",
-                "colorName": "Matte White",
+                "colorName": "Pearl Linen",
                 "image": "/productimages/dc3.jpeg"
+            },
+            {
+                "id": "15-2",
+                "colorName": "Matte White",
+                "image": "/productimages/dc1.jpeg"
+            },
+            {
+                "id": "15-3",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg"
             }
         ],
         "description": "A grand and ornate ceiling tile designed for high-impact interiors. Perfect for creating a sense of scale and luxury in any room.",

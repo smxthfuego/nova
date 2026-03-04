@@ -27,7 +27,7 @@ const Footer = () => {
 
 
 
-            <div className="container relative z-10 mx-auto px-4 min-h-screen flex flex-col justify-center pt-32 md:pt-20 pb-20">
+            <div className="container relative z-10 mx-auto px-4 min-h-screen flex flex-col justify-center pt-32 md:pt-20 pb-10">
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 items-start">
                     {/* Company Info */}
                     <div className="space-y-6 flex flex-col items-center md:items-start">
@@ -148,10 +148,7 @@ const Footer = () => {
                                     <MapPin size={14} className="text-white" />
                                 </div>
                                 <span className="text-white/80 text-sm leading-relaxed text-left">
-                                    "Bansi" Shiv Srushti Park-1,<br />
-                                    Pedak Road, Rajkot-360003<br />
-                                    Gujarat, India
-                                </span>
+                                    217 Amar Arcade 1 Manhar plot Opp.Rajkot Peoples co op bank Rajkot-360002                                </span>
                             </li>
                             <li className="flex items-center group justify-center md:justify-start">
                                 <div className="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center mr-3 flex-shrink-0 group-hover:bg-white/20 transition-colors duration-300">

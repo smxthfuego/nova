@@ -16,6 +16,11 @@
                 "id": "10-2",
                 "colorName": "Light Oak",
                 "image": "/productimages/d2.jpeg"
+            },
+            {
+                "id": "10-3",
+                "colorName": "Classic White",
+                "image": "/productimages/d3.jpeg"
             }
         ],
         "description": "A sophisticated wall panel featuring an elegant flowing texture that adds a contemporary and dynamic touch to your interiors.",
@@ -49,6 +54,16 @@
                 "id": "11-1",
                 "colorName": "Light Oak",
                 "image": "/productimages/d2.jpeg"
+            },
+            {
+                "id": "11-2",
+                "colorName": "Wood Texture",
+                "image": "/productimages/d1.jpeg"
+            },
+            {
+                "id": "11-3",
+                "colorName": "Classic White",
+                "image": "/productimages/d3.jpeg"
             }
         ],
         "description": "A striking decorative panel with clean geometric relief patterns, designed to create stunning architectural depth and visual intrigue.",
@@ -82,6 +97,16 @@
                 "id": "12-1",
                 "colorName": "Classic White",
                 "image": "/productimages/d3.jpeg"
+            },
+            {
+                "id": "12-2",
+                "colorName": "Wood Texture",
+                "image": "/productimages/d1.jpeg"
+            },
+            {
+                "id": "12-3",
+                "colorName": "Light Oak",
+                "image": "/productimages/d2.jpeg"
             }
         ],
         "description": "A beautifully crafted panel inspired by classic decorative motifs. Perfect for adding a touch of timeless luxury and elegance.",

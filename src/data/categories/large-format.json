@@ -11,6 +11,16 @@
                 "id": "16-1",
                 "colorName": "Matte White",
                 "image": "/productimages/ww1.jpeg"
+            },
+            {
+                "id": "16-2",
+                "colorName": "Chalk Sand",
+                "image": "/productimages/ww2.jpeg"
+            },
+            {
+                "id": "16-3",
+                "colorName": "Concrete Grey",
+                "image": "/productimages/ww3.jpeg"
             }
         ],
         "description": "A grand 20x40 inch panel featuring sleek linear textures. Designed for seamless, high-impact coverage in expansive commercial or residential spaces.",
@@ -38,12 +48,22 @@
         "category": "large-format",
         "priceRange": "₹₹₹₹",
         "image": "/productimages/ww2.jpeg",
-        "colorName": "Matte White",
+        "colorName": "Chalk Sand",
         "variants": [
             {
                 "id": "17-1",
-                "colorName": "Matte White",
+                "colorName": "Chalk Sand",
                 "image": "/productimages/ww2.jpeg"
+            },
+            {
+                "id": "17-2",
+                "colorName": "Matte White",
+                "image": "/productimages/ww1.jpeg"
+            },
+            {
+                "id": "17-3",
+                "colorName": "Concrete Grey",
+                "image": "/productimages/ww3.jpeg"
             }
         ],
         "description": "A large-format panel with a cascading wave pattern. Creates a sense of movement and architectural elegance across large wall surfaces.",
@@ -71,12 +91,22 @@
         "category": "large-format",
         "priceRange": "₹₹₹₹",
         "image": "/productimages/ww3.jpeg",
-        "colorName": "Matte White",
+        "colorName": "Concrete Grey",
         "variants": [
             {
                 "id": "18-1",
-                "colorName": "Matte White",
+                "colorName": "Concrete Grey",
                 "image": "/productimages/ww3.jpeg"
+            },
+            {
+                "id": "18-2",
+                "colorName": "Matte White",
+                "image": "/productimages/ww1.jpeg"
+            },
+            {
+                "id": "18-3",
+                "colorName": "Chalk Sand",
+                "image": "/productimages/ww2.jpeg"
             }
         ],
         "description": "A sophisticated 20x40 inch panel with refined geometric details. Perfect for creating a bold, contemporary statement with minimal installation effort.",

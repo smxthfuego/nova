@@ -11,6 +11,16 @@
                 "id": "23-1",
                 "colorName": "Architectural Grey",
                 "image": "/categoriesimg/wallartdecor.png"
+            },
+            {
+                "id": "23-2",
+                "colorName": "Charcoal Black",
+                "image": "/productimages/c.jpeg"
+            },
+            {
+                "id": "23-3",
+                "colorName": "Natural Wood",
+                "image": "/productimages/d1.jpeg"
             }
         ],
         "description": "High-performance ribbon panel designed to meet the strictest Class A fire safety regulations. These panels are perfect for high-traffic commercial spaces.",

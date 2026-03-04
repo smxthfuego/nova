@@ -28,14 +28,14 @@ const HERO_SLIDES = [
 
 // Color palette for Select by Color section
 const COLOR_PALETTE = [
-  { name: 'Pure White', color: '#FFFFFF', textColor: '#1a1a1a' },
-  { name: 'Pearl Grey', color: '#E5E5E5', textColor: '#1a1a1a' },
-  { name: 'Antique Gold', color: '#D4AF37', textColor: '#1a1a1a' },
-  { name: 'Rose Gold', color: '#B76E79', textColor: '#ffffff' },
-  { name: 'Champagne', color: '#F7E7CE', textColor: '#1a1a1a' },
-  { name: 'Charcoal', color: '#36454F', textColor: '#ffffff' },
-  { name: 'Midnight Blue', color: '#191970', textColor: '#ffffff' },
-  { name: 'Walnut Brown', color: '#5C4033', textColor: '#ffffff' },
+  { name: 'Emerald Green', image: '/productimages/a.jpeg' },
+  { name: 'Wood Texture', image: '/productimages/d1.jpeg' },
+  { name: 'Classic White', image: '/productimages/d3.jpeg' },
+  { name: 'Timber Grain', image: '/productimages/sa1.jpeg' },
+  { name: 'Slate Black', image: '/productimages/sa2.jpeg' },
+  { name: 'Sandstone Touch', image: '/productimages/sa3.jpeg' },
+  { name: 'Charcoal Black', image: '/productimages/c.jpeg' },
+  { name: 'Matte White', image: '/productimages/b.jpeg' },
 ];
 
 const Home = () => {
@@ -568,18 +568,19 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-4 md:grid-cols-8 gap-6 md:gap-8 max-w-5xl mx-auto">
+          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-4 gap-6 md:gap-12 max-w-4xl mx-auto px-4">
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
-                to={`/products?color=${item.name.toLowerCase().replace(' ', '-')}`}
+                to={`/products?color=${item.name.toLowerCase().replace(/ /g, '-')}`}
                 className="group flex flex-col items-center"
               >
-                <div
-                  className="w-24 h-24 md:w-48 md:h-48 rounded-2xl shadow-md group-hover:scale-105 group-hover:shadow-xl transition-all duration-500"
-                  style={{ backgroundColor: item.color }}
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className="w-full aspect-square rounded-[2rem] object-cover shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500"
                 />
-                <span className="mt-3 text-[10px] md:text-xs font-bold text-secondary uppercase tracking-wider text-center group-hover:text-accent transition-colors">{item.name}</span>
+                <span className="mt-4 text-xs md:text-sm font-bold text-secondary uppercase tracking-[0.15em] text-center group-hover:text-accent transition-colors">{item.name}</span>
               </Link>
             ))}
           </div>

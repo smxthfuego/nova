@@ -54,6 +54,16 @@
                 "id": "8-1",
                 "colorName": "Matte White",
                 "image": "/productimages/b.jpeg"
+            },
+            {
+                "id": "8-2",
+                "colorName": "Emerald Green",
+                "image": "/productimages/a.jpeg"
+            },
+            {
+                "id": "8-3",
+                "colorName": "Charcoal Black",
+                "image": "/productimages/c.jpeg"
             }
         ],
         "description": "Striking white 3D wall panel with sharp, asymmetric triangular facets. Creates a dynamic focus and architectural depth for contemporary interiors.",
@@ -81,12 +91,22 @@
         "category": "3d-wall-panels",
         "priceRange": "₹₹₹",
         "image": "/productimages/c.jpeg",
-        "colorName": "Charcoal",
+        "colorName": "Charcoal Black",
         "variants": [
             {
                 "id": "9-1",
-                "colorName": "Charcoal",
+                "colorName": "Charcoal Black",
                 "image": "/productimages/c.jpeg"
+            },
+            {
+                "id": "9-2",
+                "colorName": "Matte White",
+                "image": "/productimages/b.jpeg"
+            },
+            {
+                "id": "9-3",
+                "colorName": "Emerald Green",
+                "image": "/productimages/a.jpeg"
             }
         ],
         "description": "Sophisticated dark charcoal 3D wall panel featuring staggered rectangular blocks with subtle bevels. Perfect for moody, dramatic feature walls.",

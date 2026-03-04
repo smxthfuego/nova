@@ -11,6 +11,16 @@
                 "id": "19-1",
                 "colorName": "Timber Grain",
                 "image": "/productimages/sa1.jpeg"
+            },
+            {
+                "id": "19-2",
+                "colorName": "Slate Black",
+                "image": "/productimages/sa2.jpeg"
+            },
+            {
+                "id": "19-3",
+                "colorName": "Sandstone Touch",
+                "image": "/productimages/sa3.jpeg"
             }
         ],
         "description": "Beautiful wood-grain textured self-adhesive panel. Transform your space with the warmth of timber in minutes, no professional help needed.",
@@ -44,6 +54,16 @@
                 "id": "20-1",
                 "colorName": "Slate Black",
                 "image": "/productimages/sa2.jpeg"
+            },
+            {
+                "id": "20-2",
+                "colorName": "Timber Grain",
+                "image": "/productimages/sa1.jpeg"
+            },
+            {
+                "id": "20-3",
+                "colorName": "Sandstone Touch",
+                "image": "/productimages/sa3.jpeg"
             }
         ],
         "description": "A realistic slate-textured self-adhesive panel. Achieve a modern, industrial look with ease using our premium peel-and-stick foam panels.",
@@ -66,7 +86,7 @@
         ]
     },
     {
-        "id": "21",
+        "id": "21-sa",
         "name": "Sandstone Texture Self-Stick",
         "category": "self-adhesive",
         "priceRange": "₹",
@@ -74,9 +94,19 @@
         "colorName": "Sandstone Touch",
         "variants": [
             {
-                "id": "21-1",
+                "id": "21-sa-1",
                 "colorName": "Sandstone Touch",
                 "image": "/productimages/sa3.jpeg"
+            },
+            {
+                "id": "21-sa-2",
+                "colorName": "Timber Grain",
+                "image": "/productimages/sa1.jpeg"
+            },
+            {
+                "id": "21-sa-3",
+                "colorName": "Slate Black",
+                "image": "/productimages/sa2.jpeg"
             }
         ],
         "description": "Soft sandstone finish self-adhesive panel. Provides a natural stone aesthetic with a soft-touch feel and excellent impact resistance.",
