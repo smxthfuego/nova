@@ -28,14 +28,12 @@ const HERO_SLIDES = [
 
 // Color palette for Select by Color section
 const COLOR_PALETTE = [
-  { name: 'Emerald Green', image: '/productimages/a.jpeg' },
-  { name: 'Wood Texture', image: '/productimages/d1.jpeg' },
-  { name: 'Classic White', image: '/productimages/d3.jpeg' },
-  { name: 'Timber Grain', image: '/productimages/sa1.jpeg' },
-  { name: 'Slate Black', image: '/productimages/sa2.jpeg' },
-  { name: 'Sandstone Touch', image: '/productimages/sa3.jpeg' },
-  { name: 'Charcoal Black', image: '/productimages/c.jpeg' },
-  { name: 'Matte White', image: '/productimages/b.jpeg' },
+  { name: 'Antique Series', color: '#8E7618' },
+  { name: 'Gold Series', color: '#D4AF37' },
+  { name: 'White Matt', color: '#F5F5F5' },
+  { name: 'Pastal Series', color: '#FFD1DC' },
+  { name: 'Brass Series', color: '#B5A642' },
+  { name: 'Wooden Series', color: '#824E2E' },
 ];
 
 const Home = () => {
@@ -165,11 +163,13 @@ const Home = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
 
-              <div className="absolute top-4 right-4 z-20">
-                <span className="bg-[#E53935]/90 backdrop-blur-md text-white text-[8px] md:text-[10px] font-bold px-3 py-1.5 rounded-full shadow-lg uppercase tracking-wider block transform transition-transform border border-white/20">
-                  Class A Fire Rated
-                </span>
-              </div>
+              {cat.id !== '3d-wall-panels' && (
+                <div className="absolute top-4 right-4 z-20">
+                  <span className="bg-[#E53935]/90 backdrop-blur-md text-white text-[7px] md:text-[9px] font-bold px-2.5 py-1 rounded-full shadow-lg uppercase tracking-wider block transform transition-transform border border-white/20">
+                    Class A Fire Rated
+                  </span>
+                </div>
+              )}
 
               <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 text-center transform transition-transform duration-500">
                 <h3 className="text-sm md:text-lg font-bold text-white mb-2 tracking-[0.1em] uppercase drop-shadow-lg">
@@ -568,19 +568,18 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-4 gap-6 md:gap-12 max-w-4xl mx-auto px-4">
+          <div className="grid grid-cols-3 sm:grid-cols-6 gap-6 md:gap-10 max-w-5xl mx-auto px-4">
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
                 to={`/products?color=${item.name.toLowerCase().replace(/ /g, '-')}`}
                 className="group flex flex-col items-center"
               >
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="w-full aspect-square rounded-[2rem] object-cover shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500"
+                <div
+                  style={{ backgroundColor: item.color }}
+                  className={`w-full aspect-square rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border ${item.name === 'White Matt' ? 'border-gray-200' : 'border-transparent'}`}
                 />
-                <span className="mt-4 text-xs md:text-sm font-bold text-secondary uppercase tracking-[0.15em] text-center group-hover:text-accent transition-colors">{item.name}</span>
+                <span className="mt-4 text-[10px] md:text-xs font-bold text-secondary uppercase tracking-[0.15em] text-center group-hover:text-accent transition-colors leading-tight">{item.name}</span>
               </Link>
             ))}
           </div>

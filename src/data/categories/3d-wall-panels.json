@@ -10,17 +10,142 @@
             {
                 "id": "7-1",
                 "colorName": "Emerald Green",
-                "image": "/productimages/a.jpeg"
+                "image": "/productimages/a.jpeg",
+                "images": [
+                    "/productimages/a.jpeg",
+                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "7-2",
                 "colorName": "Matte White",
-                "image": "/productimages/b.jpeg"
+                "image": "/productimages/b.jpeg",
+                "images": [
+                    "/productimages/b.jpeg",
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "7-3",
                 "colorName": "Charcoal Black",
-                "image": "/productimages/c.jpeg"
+                "image": "/productimages/c.jpeg",
+                "images": [
+                    "/productimages/c.jpeg",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-4",
+                "colorName": "Silver Ash",
+                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-5",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg",
+                "images": [
+                    "/productimages/dc2.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc3.jpeg"
+                ]
+            },
+            {
+                "id": "7-6",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg",
+                "images": [
+                    "/productimages/dc3.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc2.jpeg"
+                ]
+            },
+            {
+                "id": "7-7",
+                "colorName": "Golden Oak",
+                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-8",
+                "colorName": "Champagne Metallic",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-9",
+                "colorName": "Copper Bronze",
+                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-10",
+                "colorName": "Deep Walnut",
+                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-11",
+                "colorName": "Rustic Teak",
+                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-12",
+                "colorName": "Stone Grey",
+                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-13",
+                "colorName": "Antique Brass",
+                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "7-14",
+                "colorName": "Mocha Brown",
+                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
+                ]
             }
         ],
         "description": "Geometric 3D wall panel featuring a grid of varying beveled squares in a calming green finish. Creates captivating light and shadow effects.",
@@ -53,17 +178,142 @@
             {
                 "id": "8-1",
                 "colorName": "Matte White",
-                "image": "/productimages/b.jpeg"
+                "image": "/productimages/b.jpeg",
+                "images": [
+                    "/productimages/b.jpeg",
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "8-2",
                 "colorName": "Emerald Green",
-                "image": "/productimages/a.jpeg"
+                "image": "/productimages/a.jpeg",
+                "images": [
+                    "/productimages/a.jpeg",
+                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "8-3",
                 "colorName": "Charcoal Black",
-                "image": "/productimages/c.jpeg"
+                "image": "/productimages/c.jpeg",
+                "images": [
+                    "/productimages/c.jpeg",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-4",
+                "colorName": "Silver Ash",
+                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-5",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg",
+                "images": [
+                    "/productimages/dc2.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc3.jpeg"
+                ]
+            },
+            {
+                "id": "8-6",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg",
+                "images": [
+                    "/productimages/dc3.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc2.jpeg"
+                ]
+            },
+            {
+                "id": "8-7",
+                "colorName": "Golden Oak",
+                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-8",
+                "colorName": "Champagne Metallic",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-9",
+                "colorName": "Copper Bronze",
+                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-10",
+                "colorName": "Deep Walnut",
+                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-11",
+                "colorName": "Rustic Teak",
+                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-12",
+                "colorName": "Stone Grey",
+                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-13",
+                "colorName": "Antique Brass",
+                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "8-14",
+                "colorName": "Mocha Brown",
+                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
+                ]
             }
         ],
         "description": "Striking white 3D wall panel with sharp, asymmetric triangular facets. Creates a dynamic focus and architectural depth for contemporary interiors.",
@@ -96,17 +346,142 @@
             {
                 "id": "9-1",
                 "colorName": "Charcoal Black",
-                "image": "/productimages/c.jpeg"
+                "image": "/productimages/c.jpeg",
+                "images": [
+                    "/productimages/c.jpeg",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "9-2",
-                "colorName": "Matte White",
-                "image": "/productimages/b.jpeg"
+                "colorName": "Emerald Green",
+                "image": "/productimages/a.jpeg",
+                "images": [
+                    "/productimages/a.jpeg",
+                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
                 "id": "9-3",
-                "colorName": "Emerald Green",
-                "image": "/productimages/a.jpeg"
+                "colorName": "Matte White",
+                "image": "/productimages/b.jpeg",
+                "images": [
+                    "/productimages/b.jpeg",
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-4",
+                "colorName": "Silver Ash",
+                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-5",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg",
+                "images": [
+                    "/productimages/dc2.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc3.jpeg"
+                ]
+            },
+            {
+                "id": "9-6",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg",
+                "images": [
+                    "/productimages/dc3.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc2.jpeg"
+                ]
+            },
+            {
+                "id": "9-7",
+                "colorName": "Golden Oak",
+                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-8",
+                "colorName": "Champagne Metallic",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-9",
+                "colorName": "Copper Bronze",
+                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-10",
+                "colorName": "Deep Walnut",
+                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-11",
+                "colorName": "Rustic Teak",
+                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-12",
+                "colorName": "Stone Grey",
+                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-13",
+                "colorName": "Antique Brass",
+                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "9-14",
+                "colorName": "Mocha Brown",
+                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
+                ]
             }
         ],
         "description": "Sophisticated dark charcoal 3D wall panel featuring staggered rectangular blocks with subtle bevels. Perfect for moody, dramatic feature walls.",

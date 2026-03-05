@@ -1,131 +1,170 @@
 [
     {
-        "id": "16",
-        "name": "Horizon Linear Panel",
+        "id": "10",
+        "name": "Marble Texture Large Panel",
         "category": "large-format",
         "priceRange": "₹₹₹₹",
-        "image": "/productimages/ww1.jpeg",
-        "colorName": "Matte White",
+        "image": "/productimages/sa1.jpeg",
+        "colorName": "Emerald Green",
         "variants": [
             {
-                "id": "16-1",
+                "id": "10-1",
+                "colorName": "Emerald Green",
+                "image": "/productimages/sa1.jpeg",
+                "images": [
+                    "/productimages/sa1.jpeg",
+                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-2",
                 "colorName": "Matte White",
-                "image": "/productimages/ww1.jpeg"
+                "image": "/productimages/sa2.jpeg",
+                "images": [
+                    "/productimages/sa2.jpeg",
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
-                "id": "16-2",
-                "colorName": "Chalk Sand",
-                "image": "/productimages/ww2.jpeg"
+                "id": "10-3",
+                "colorName": "Charcoal Black",
+                "image": "/productimages/sa3.jpeg",
+                "images": [
+                    "/productimages/sa3.jpeg",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+                ]
             },
             {
-                "id": "16-3",
-                "colorName": "Concrete Grey",
-                "image": "/productimages/ww3.jpeg"
+                "id": "10-4",
+                "colorName": "Silver Ash",
+                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-5",
+                "colorName": "Ivory Cream",
+                "image": "/productimages/dc2.jpeg",
+                "images": [
+                    "/productimages/dc2.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc3.jpeg"
+                ]
+            },
+            {
+                "id": "10-6",
+                "colorName": "Pearl Linen",
+                "image": "/productimages/dc3.jpeg",
+                "images": [
+                    "/productimages/dc3.jpeg",
+                    "/productimages/dc1.jpeg",
+                    "/productimages/dc2.jpeg"
+                ]
+            },
+            {
+                "id": "10-7",
+                "colorName": "Golden Oak",
+                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-8",
+                "colorName": "Champagne Metallic",
+                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-9",
+                "colorName": "Copper Bronze",
+                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-10",
+                "colorName": "Deep Walnut",
+                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-11",
+                "colorName": "Rustic Teak",
+                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-12",
+                "colorName": "Stone Grey",
+                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-13",
+                "colorName": "Antique Brass",
+                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
+                ]
+            },
+            {
+                "id": "10-14",
+                "colorName": "Mocha Brown",
+                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                "images": [
+                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
+                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
+                ]
             }
         ],
-        "description": "A grand 20x40 inch panel featuring sleek linear textures. Designed for seamless, high-impact coverage in expansive commercial or residential spaces.",
+        "description": "Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.",
         "features": [
-            "Grand Scale",
-            "Minimal Seams",
-            "High Impact"
+            "Industrial Strength",
+            "Acoustic Insulation",
+            "High Definition Print"
         ],
         "specs": {
-            "size": "20in x 40in",
-            "thickness": "2.0mm",
-            "material": "Reinforced PVC",
-            "finish": "Matte White",
-            "weight": "650g/panel"
+            "size": "20x40 Inch",
+            "thickness": "15mm",
+            "material": "Sintered Stone",
+            "finish": "Glossy Marble",
+            "weight": "8.5kg/panel"
         },
         "applications": [
             "Hotel Lobby",
-            "Airport Lounge",
-            "Modern Office"
-        ]
-    },
-    {
-        "id": "17",
-        "name": "Cascade Wave Panel",
-        "category": "large-format",
-        "priceRange": "₹₹₹₹",
-        "image": "/productimages/ww2.jpeg",
-        "colorName": "Chalk Sand",
-        "variants": [
-            {
-                "id": "17-1",
-                "colorName": "Chalk Sand",
-                "image": "/productimages/ww2.jpeg"
-            },
-            {
-                "id": "17-2",
-                "colorName": "Matte White",
-                "image": "/productimages/ww1.jpeg"
-            },
-            {
-                "id": "17-3",
-                "colorName": "Concrete Grey",
-                "image": "/productimages/ww3.jpeg"
-            }
-        ],
-        "description": "A large-format panel with a cascading wave pattern. Creates a sense of movement and architectural elegance across large wall surfaces.",
-        "features": [
-            "Seamless Look",
-            "Durable",
-            "Architectural Depth"
-        ],
-        "specs": {
-            "size": "20in x 40in",
-            "thickness": "2.0mm",
-            "material": "Reinforced PVC",
-            "finish": "Matte White",
-            "weight": "680g/panel"
-        },
-        "applications": [
-            "Boutique Mall",
-            "Corporate Lobby",
-            "Luxury Residence"
-        ]
-    },
-    {
-        "id": "18",
-        "name": "Zenith Geometric Panel",
-        "category": "large-format",
-        "priceRange": "₹₹₹₹",
-        "image": "/productimages/ww3.jpeg",
-        "colorName": "Concrete Grey",
-        "variants": [
-            {
-                "id": "18-1",
-                "colorName": "Concrete Grey",
-                "image": "/productimages/ww3.jpeg"
-            },
-            {
-                "id": "18-2",
-                "colorName": "Matte White",
-                "image": "/productimages/ww1.jpeg"
-            },
-            {
-                "id": "18-3",
-                "colorName": "Chalk Sand",
-                "image": "/productimages/ww2.jpeg"
-            }
-        ],
-        "description": "A sophisticated 20x40 inch panel with refined geometric details. Perfect for creating a bold, contemporary statement with minimal installation effort.",
-        "features": [
-            "Commercial Grade",
-            "Paintable",
-            "Impact Resistant"
-        ],
-        "specs": {
-            "size": "20in x 40in",
-            "thickness": "2.0mm",
-            "material": "Reinforced PVC",
-            "finish": "Matte White",
-            "weight": "700g/panel"
-        },
-        "applications": [
-            "Theater Lobby",
-            "Exhibition Hall",
-            "Executive Suite"
+            "Corporate HQ",
+            "Luxury Villa"
         ]
     }
 ]

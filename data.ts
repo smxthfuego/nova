@@ -45,7 +45,7 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'charcoal-louvers',
-    title: 'WPC & Charcoal Louvers',
+    title: 'Accessories',
     description: 'Structural louvered panels designed for superior depth, acoustic precision, and architectural elegance in modern interiors.',
     image: '/categoriesimg/wallartdecor.png',
   },

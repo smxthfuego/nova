@@ -25,6 +25,7 @@ const ProductDetail = () => {
   const product = PRODUCTS.find(p => p.slug === slug);
   const [activeImage, setActiveImage] = useState('');
   const [activeColorName, setActiveColorName] = useState('');
+  const [activeVariantImages, setActiveVariantImages] = useState<string[]>([]);
   const [calcWidth, setCalcWidth] = useState('');
   const [calcHeight, setCalcHeight] = useState('');
 
@@ -38,6 +39,9 @@ const ProductDetail = () => {
     if (product) {
       setActiveImage(product.image);
       setActiveColorName(product.colorName || 'Default');
+      // Set initial variant images
+      const initialVariant = product.variants?.find(v => v.image === product.image);
+      setActiveVariantImages(initialVariant?.images || []);
     }
   }, [product]);
 
@@ -113,10 +117,10 @@ const ProductDetail = () => {
         <div className="relative z-10 max-w-[1600px] mx-auto w-full grid grid-cols-1 lg:grid-cols-2">
 
           {/* ── LEFT: Image & Thumbnails ── */}
-          <div className="px-6 lg:px-20 py-12 lg:py-16 flex flex-col justify-center items-center lg:min-h-[calc(100vh-88px)]">
+          <div className="px-6 lg:px-20 py-6 lg:py-8 flex flex-col justify-center items-center lg:min-h-[calc(100vh-120px)]">
 
             {/* Main Image - Reduced size to fit swatches without scrolling */}
-            <div className="w-full max-w-[480px] aspect-square rounded-[32px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] mb-8 group cursor-zoom-in relative bg-white border border-gray-100/50">
+            <div className="w-full max-w-[420px] aspect-square rounded-[32px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={activeImage}
@@ -131,20 +135,17 @@ const ProductDetail = () => {
               </AnimatePresence>
             </div>
 
-            {/* Colour Swatches — flex-wrap center to support 14+ without scroll */}
-            {galleryImages.length > 1 && (
-              <div className="flex flex-wrap justify-center gap-3 w-full max-w-[600px]">
-                {galleryImages.map((variant) => (
+            {/* Sub-images for the active variant */}
+            {activeVariantImages.length > 0 && (
+              <div className="flex justify-center gap-3 mt-4">
+                {[activeImage, ...activeVariantImages.filter(img => img !== activeImage)].slice(0, 4).map((img, idx) => (
                   <button
-                    key={variant.id}
-                    onClick={() => { setActiveImage(variant.image); setActiveColorName(variant.colorName); }}
-                    title={variant.colorName}
-                    className={`relative flex-shrink-0 w-14 h-14 rounded-[16px] overflow-hidden transition-all duration-300 border-[3px] shadow-sm ${activeImage === variant.image
-                      ? 'border-primary/20 scale-105 opacity-100'
-                      : 'border-transparent hover:border-primary/10 opacity-70 hover:opacity-100 hover:scale-105'
+                    key={idx}
+                    onClick={() => setActiveImage(img)}
+                    className={`w-16 h-16 rounded-2xl overflow-hidden border-2 transition-all ${activeImage === img ? 'border-primary shadow-md scale-105' : 'border-gray-100 opacity-60 hover:opacity-100'
                       }`}
                   >
-                    <img src={variant.image} alt={variant.colorName} className="w-full h-full object-contain bg-white" />
+                    <img src={img} alt={`${product.name} view ${idx + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
@@ -152,24 +153,24 @@ const ProductDetail = () => {
           </div>
 
           {/* ── RIGHT: Product Info ── */}
-          <div className="px-6 lg:px-24 py-12 lg:py-16 flex flex-col justify-center bg-white lg:min-h-[calc(100vh-88px)]">
+          <div className="px-6 lg:px-24 py-6 lg:py-8 flex flex-col justify-center bg-white lg:min-h-[calc(100vh-120px)]">
             <div className="w-full max-w-[500px]">
 
               {/* Category Pill */}
-              <div className="mb-8">
-                <span className="inline-flex items-center px-4 py-2 bg-[#F0F7F9] text-accent text-[9px] font-bold uppercase tracking-[0.2em] rounded-full">
+              <div className="mb-4">
+                <span className="inline-flex items-center px-4 py-2 bg-[#F0F7F9] text-accent text-[8px] font-bold uppercase tracking-[0.2em] rounded-full">
                   {product.category.replace(/-/g, ' ')}
                 </span>
               </div>
 
               {/* Title */}
-              <h1 className="text-4xl lg:text-5xl 2xl:text-[56px] text-primary leading-[1.1] mb-6 tracking-tight">
+              <h1 className="text-3xl lg:text-4xl 2xl:text-[42px] text-primary leading-[1.1] mb-3 tracking-tight">
                 {product.name}
               </h1>
 
               {/* Color Name Badge (Optional indicator) */}
               {galleryImages.length > 1 && (
-                <div className="mb-6">
+                <div className="mb-3">
                   <span className="inline-flex items-center gap-2 text-primary font-medium text-sm">
                     <span className="w-2.5 h-2.5 rounded-full bg-accent" />
                     {activeColorName}
@@ -178,37 +179,77 @@ const ProductDetail = () => {
               )}
 
               {/* Description w/ Left Border */}
-              <div className="border-l-[3px] border-gray-200 pl-6 mb-12">
-                <p className="text-secondary text-base leading-relaxed font-normal">
+              <div className="border-l-[3px] border-gray-200 pl-4 mb-5">
+                <p className="text-secondary text-sm leading-relaxed font-normal">
                   {product.description}
                 </p>
               </div>
 
+              {/* Colour Swatches (Moved here) */}
+              {galleryImages.length > 1 && (
+                <div className="mb-6">
+                  <div className="grid grid-cols-7 gap-1.5 sm:gap-2 w-full">
+                    {galleryImages.map((variant) => (
+                      <button
+                        key={variant.id}
+                        onClick={() => {
+                          setActiveImage(variant.image);
+                          setActiveColorName(variant.colorName);
+                          setActiveVariantImages(variant.images || []);
+                        }}
+                        title={variant.colorName}
+                        className={`relative w-full aspect-square rounded-[8px] overflow-hidden transition-all duration-300 border-[2px] shadow-sm ${activeColorName === variant.colorName
+                          ? 'border-primary/30 scale-105 opacity-100'
+                          : 'border-transparent hover:border-primary/10 opacity-70 hover:opacity-100 hover:scale-105'
+                          }`}
+                      >
+                        <img src={variant.image} alt={variant.colorName} className="w-full h-full object-contain bg-white" />
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* Specs Grid */}
-              <div className="grid grid-cols-2 gap-x-8 gap-y-6 mb-12">
+              <div className="grid grid-cols-2 gap-x-6 gap-y-3 mb-6">
                 {[
                   { label: 'Material', value: product.specs.material },
                   { label: 'Finish', value: product.specs.finish },
                   { label: 'Size', value: product.specs.size },
+                  { label: 'Pattern Size', value: product.specs.patternSize },
                   { label: 'Deep', value: product.specs.thickness },
-                ].map((spec, i) => (
-                  <div key={spec.label} className="border-b border-gray-100 pb-3">
-                    <p className="text-[9px] font-bold uppercase tracking-[0.2em] text-secondary/50 mb-1.5">
+                ].filter(s => s.value).map((spec, i) => (
+                  <div key={spec.label} className="border-b border-gray-100 pb-2">
+                    <p className="text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/50 mb-1">
                       {spec.label}
                     </p>
-                    <p className="text-[15px] font-semibold text-primary">{spec.value}</p>
+                    <p className="text-[13px] font-semibold text-primary">{spec.value}</p>
                   </div>
                 ))}
               </div>
 
+              {/* Applications Section */}
+              {product.applications && product.applications.length > 0 && (
+                <div className="mb-6">
+                  <p className="text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/50 mb-2">Ideal For</p>
+                  <div className="flex flex-wrap gap-2">
+                    {product.applications.map((app) => (
+                      <span key={app} className="px-3 py-1 bg-gray-50 text-secondary text-[10px] font-medium rounded-full border border-gray-100">
+                        {app}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {/* CTA Buttons */}
-              <div className="space-y-4">
+              <div className="space-y-3">
                 {/* WhatsApp CTA (Pill shape) */}
                 <a
                   href={`https://wa.me/916352711793?text=Enquiry%20for%20${encodeURIComponent(product.name)}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group relative inline-flex items-center justify-center gap-3 w-fit bg-[#25D366] hover:bg-[#128C7E] text-white px-12 py-4 rounded-full font-bold text-[12px] uppercase tracking-[0.1em] transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-[#25D366]/20 overflow-hidden"
+                  className="group relative inline-flex items-center justify-center gap-3 w-fit bg-[#25D366] hover:bg-[#128C7E] text-white px-10 py-3.5 rounded-full font-bold text-[11px] uppercase tracking-[0.1em] transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-[#25D366]/20 overflow-hidden"
                 >
                   <div className="absolute inset-0 -translate-x-[120%] group-hover:translate-x-[120%] transition-transform duration-700 ease-in-out bg-gradient-to-r from-transparent via-white/30 to-transparent skew-x-[-20deg] w-full h-full z-10 pointer-events-none" />
                   <svg viewBox="0 0 24 24" className="h-[20px] w-[20px] fill-current relative z-20 flex-shrink-0" xmlns="http://www.w3.org/2000/svg">

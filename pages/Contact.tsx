@@ -80,8 +80,7 @@ const Contact = () => {
                     <div>
                       <h3 className="font-medium text-primary mb-1">The Office</h3>
                       <p className="text-secondary text-sm leading-relaxed">
-                        "Bansi" Shiv Srushti Park-1, <br />
-                        Pedak Road, Rajkot-360003
+                        217 Amar Arcade 1 Manhar plot Opp.Rajkot Peoples co op bank Rajkot-360002
                       </p>
                     </div>
                   </div>

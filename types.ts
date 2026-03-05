@@ -2,6 +2,7 @@ export interface ProductVariant {
   id: string;
   colorName: string;
   image: string;
+  images?: string[];
 }
 
 export interface Product {
@@ -17,6 +18,7 @@ export interface Product {
   features: string[];
   specs: {
     size: string;
+    patternSize?: string;
     thickness: string;
     material: string;
     finish: string;
