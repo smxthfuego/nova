@@ -28,12 +28,12 @@ const About = () => {
   ];
 
   const milestones = [
-    { year: "2019", event: "Established with a vision for architectural excellence" },
-    { year: "2021", event: "Commissioned 50,000 sq. ft. state-of-the-art facility" },
-    { year: "2022", event: "Launched premium 3D wall panel collections" },
-    { year: "2023", event: "Introduced advanced self-adhesive product lines" },
-    { year: "2024", event: "Achieved AAMA Class A Fire Rating certification" },
-    { year: "2025", event: "India's leading pioneer in luxury architectural surfaces" },
+    { year: "2019", event: "Company established with a vision for architectural excellence" },
+    { year: "2020", event: "Started exporting to USA, Canada, and Singapore" },
+    { year: "2022", event: "Launched 20×20 inch Self-Adhesive Wall Panels" },
+    { year: "2023", event: "Launched 3D Wall Panels" },
+    { year: "2024", event: "Launched 20×40 inch Self-Adhesive Wall Panels" },
+    { year: "2025", event: "Launched Pastel Colors and Mirror Panels" },
   ];
 
   return (
