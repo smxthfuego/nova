@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Layout } from '../components/Layout';
 import { Section, SectionHeader, Button } from '../components/UI';
 import { Download, PlayCircle, FileText, Layers, Square } from 'lucide-react';
+import WhatsAppButton from '../components/WhatsAppButton';
 
 // Installation steps for Self-Adhesive Panels
 const SELF_ADHESIVE_STEPS = [
@@ -215,7 +216,13 @@ const Installation = () => {
             <p className="text-lg text-secondary mb-8 leading-relaxed">
               We have a network of certified installers across the country who can help execute your project to perfection.
             </p>
-            <Button variant="primary" className="py-3 px-8">Find an Installer</Button>
+            <div className="flex justify-center">
+              <WhatsAppButton 
+                message="Hello Nova Decorative! 🏢 I need professional help with installing your premium panels. ✨ Kindly guide me on finding a certified installer. 🛠️"
+                label="Get Professional Help"
+                withArrow
+              />
+            </div>
           </div>
         </div>
       </section>

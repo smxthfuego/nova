@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { Section, SectionHeader, Button } from '../components/UI';
+import WhatsAppButton from '../components/WhatsAppButton';
 import { CATEGORIES, PRODUCTS, TESTIMONIALS } from '../data';
 import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight, Feather, Users } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -10,34 +11,55 @@ import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
 // Hero slider images
 const HERO_SLIDES = [
   {
-    image: 'https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=2700&auto=format&fit=crop',
-    title: 'Design That Transforms Spaces',
+    image: '/A.webp',
+    title: 'Decorative Ceiling Tiles',
     subtitle: 'Where architectural precision meets timeless elegance.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2700&auto=format&fit=crop',
-    title: 'Premium Ceiling Solutions',
-    subtitle: 'Elevate your interiors with our decorative ceiling tiles.',
+    image: '/B.webp',
+    title: 'Acrylic Self Adhesive 3D Wall Panels',
+    subtitle: 'Elevate your interiors with our acrylic self adhesive 3D wall panels.',
   },
   {
-    image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=2700&auto=format&fit=crop',
-    title: '3D Wall Panel Excellence',
+    image: '/C.webp',
+    title: 'Acrylic 3D Wall Panels',
     subtitle: 'Create stunning feature walls that demand attention.',
+  },
+  {
+    image: '/D.webp',
+    title: '20x40 Inches Wall Panels',
+    subtitle: 'Crafting sophisticated environments with premium materials.',
   },
 ];
 
 // Color palette for Select by Color section
 const COLOR_PALETTE = [
-  { name: 'Antique Series', color: '#8E7618' },
-  { name: 'Gold Series', color: '#D4AF37' },
-  { name: 'White Matt', color: '#F5F5F5' },
-  { name: 'Pastal Series', color: '#FFD1DC' },
-  { name: 'Brass Series', color: '#B5A642' },
-  { name: 'Wooden Series', color: '#824E2E' },
+  { name: 'Antique Series', color: '#8E7618', image: '/colours/antique.webp' },
+  { name: 'Gold Series', color: '#D4AF37', image: '/colours/gold.webp' },
+  { name: 'White Matt', color: '#F5F5F5', image: '/colours/white.webp' },
+  { name: 'Pastel Series', color: '#FFD1DC', image: '/colours/pastel.webp' },
+  { name: 'Brass Series', color: '#B5A642', image: '/colours/brass.webp' },
+  { name: 'Wooden Series', color: '#824E2E', image: '/colours/wooden.webp' },
+];
+
+// YouTube Shorts data
+const YT_SHORTS = [
+  { id: 'Sboe5gUf-X8', title: 'Nova Decorative Ceiling Tiles' },
+  { id: 'PwXOiS2PaK4', title: 'Self Adhesive 3D Wall Panels' },
+  { id: 'tv6-k5e_1lQ', title: 'Acrylic 3D Wall Panels' },
+  { id: 'VVdCJlqp6go', title: '20x40 Inch Wall Panels' },
 ];
 
 const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [activeVideo, setActiveVideo] = useState<string | null>(null);
+
+  // Close modal on ESC key
+  useEffect(() => {
+    const handleKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setActiveVideo(null); };
+    window.addEventListener('keydown', handleKey);
+    return () => window.removeEventListener('keydown', handleKey);
+  }, []);
 
   // Auto-advance slider
   useEffect(() => {
@@ -60,7 +82,7 @@ const Home = () => {
             key={index}
             className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
           >
-            <div className="absolute inset-0 bg-black/60 z-10"></div>
+            <div className="absolute inset-0 bg-black/50 z-10"></div>
             <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div>
             <img
               src={slide.image}
@@ -575,11 +597,18 @@ const Home = () => {
                 to={`/products?color=${item.name.toLowerCase().replace(/ /g, '-')}`}
                 className="group flex flex-col items-center"
               >
-                <div
-                  style={{ backgroundColor: item.color }}
-                  className={`w-full aspect-square rounded-full shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border ${item.name === 'White Matt' ? 'border-gray-200' : 'border-transparent'}`}
-                />
-                <span className="mt-4 text-[10px] md:text-xs font-bold text-secondary uppercase tracking-[0.15em] text-center group-hover:text-accent transition-colors leading-tight">{item.name}</span>
+                <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border border-gray-100">
+                  <img 
+                    src={item.image} 
+                    alt={item.name} 
+                    className="w-full h-full object-cover"
+                  />
+                  {/* Subtle overlay */}
+                  <div className="absolute inset-0 bg-primary/5 group-hover:bg-transparent transition-colors duration-500" />
+                </div>
+                <span className="mt-4 text-[10px] md:text-xs font-bold text-secondary uppercase tracking-[0.15em] text-center group-hover:text-accent transition-colors leading-tight">
+                  {item.name}
+                </span>
               </Link>
             ))}
           </div>
@@ -598,31 +627,88 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto">
-            {[1, 2, 3, 4].map((_, idx) => (
-              <div key={idx} className="relative aspect-[9/16] rounded-xl overflow-hidden bg-gray-200 group cursor-pointer shadow-md hover:-translate-y-1 transition-transform duration-500">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-5xl mx-auto px-4 md:px-0">
+            {YT_SHORTS.map((short) => (
+              <button
+                key={short.id}
+                onClick={() => setActiveVideo(short.id)}
+                className="relative aspect-[9/16] rounded-2xl overflow-hidden bg-gray-900 group cursor-pointer shadow-md hover:-translate-y-2 hover:shadow-xl transition-all duration-500 w-full text-left"
+                aria-label={`Play ${short.title}`}
+              >
+                {/* Real YouTube thumbnail */}
                 <img
-                  src={`https://picsum.photos/id/${30 + idx}/400/700`}
-                  alt="YouTube Short"
+                  src={`https://img.youtube.com/vi/${short.id}/hqdefault.jpg`}
+                  alt={short.title}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  onError={(e) => { (e.currentTarget as HTMLImageElement).src = `https://img.youtube.com/vi/${short.id}/0.jpg`; }}
                 />
-                <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors"></div>
+                {/* Dark gradient overlay */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent group-hover:from-black/50 transition-all duration-500" />
+                {/* YouTube Shorts branding badge */}
+                <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1">
+                  <svg viewBox="0 0 24 24" className="w-3 h-3 fill-red-500" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z"/><polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="white"/></svg>
+                  <span className="text-white text-[9px] font-bold tracking-wide">Shorts</span>
+                </div>
+                {/* Play button */}
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-red-600 transition-colors duration-300 shadow-lg border border-white/30">
-                    <Play className="w-5 h-5 text-white fill-white ml-0.5" />
+                  <div className="w-14 h-14 bg-white/15 backdrop-blur-md rounded-full flex items-center justify-center group-hover:bg-red-600 group-hover:scale-110 transition-all duration-300 shadow-xl border border-white/30">
+                    <Play className="w-6 h-6 text-white fill-white ml-0.5" />
                   </div>
                 </div>
-              </div>
+                {/* Title at bottom */}
+                <div className="absolute bottom-0 left-0 right-0 p-3">
+                  <p className="text-white text-[10px] md:text-xs font-semibold leading-tight line-clamp-2 drop-shadow-md">{short.title}</p>
+                </div>
+              </button>
             ))}
           </div>
 
           <div className="text-center mt-8">
-            <a href="#" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-primary hover:text-accent text-xs font-bold uppercase tracking-widest transition-colors border-b border-gray-200 pb-1 hover:border-accent">
+            <a href="https://www.youtube.com/@novadecorative/shorts" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-primary hover:text-accent text-xs font-bold uppercase tracking-widest transition-colors border-b border-gray-200 pb-1 hover:border-accent">
               View All on YouTube <ArrowRight size={14} />
             </a>
           </div>
         </div>
       </section>
+
+      {/* YouTube Video Modal */}
+      {activeVideo && (
+        <div
+          className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-6"
+          onClick={() => setActiveVideo(null)}
+          role="dialog"
+          aria-modal="true"
+          aria-label="YouTube Shorts Player"
+        >
+          {/* Backdrop */}
+          <div className="absolute inset-0 bg-black/85 backdrop-blur-sm" />
+          {/* Modal content */}
+          <div
+            className="relative z-10 w-full max-w-[320px] sm:max-w-[380px]"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close button */}
+            <button
+              onClick={() => setActiveVideo(null)}
+              className="absolute -top-10 right-0 text-white/80 hover:text-white transition-colors flex items-center gap-1.5 text-xs font-bold uppercase tracking-widest"
+              aria-label="Close video"
+            >
+              <span>Close</span>
+              <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+            </button>
+            {/* 9:16 Shorts iframe */}
+            <div className="relative aspect-[9/16] w-full rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+              <iframe
+                src={`https://www.youtube.com/embed/${activeVideo}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
+                title="YouTube Short"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="absolute inset-0 w-full h-full"
+              />
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Download Brochure */}
       <section className="py-16 md:py-24 bg-white border-t border-gray-100">
@@ -790,7 +876,7 @@ const Home = () => {
                       <Shield className="w-4 h-4" />
                     </div>
                     <div>
-                      <h4 className="text-white font-bold text-xs tracking-wide uppercase">Premium Quality</h4>
+                      <h4 className="text-white font-bold text-xs tracking-wide uppercase">Fire 'A'  Rated</h4>
                     </div>
                   </div>
                 </div>
@@ -837,8 +923,8 @@ const Home = () => {
             <p className="text-base md:text-lg text-secondary mb-8 leading-relaxed max-w-xl mx-auto">
               Download our comprehensive catalogue or get in touch with our team for a personalized quote.
             </p>
-            <div className="flex flex-col sm:flex-row justify-center space-y-3 sm:space-y-0 sm:space-x-4">
-              <Link to="/contact"><Button className="py-3 px-6">Enquire Now</Button></Link>
+            <div className="flex flex-col sm:flex-row justify-center items-center space-y-3 sm:space-y-0 sm:space-x-4">
+              <WhatsAppButton withArrow />
               <a href="/catalog.pdf" download><Button variant="secondary" className="py-3 px-6">Download Brochure</Button></a>
             </div>
           </div>
