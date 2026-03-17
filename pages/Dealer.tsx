@@ -145,7 +145,7 @@ const Dealer = () => {
                   <div className="space-y-6">
                     <label className="text-sm font-semibold text-[#2C3E50] ml-1 block">Products of Interest</label>
                     <div className="grid grid-cols-2 sm:grid-cols-3 gap-6 bg-gray-50/50 p-6 rounded-3xl border border-gray-100/50">
-                      {['Self-Adhesive Panels', 'Ceiling Tiles', '3D Wall Panels', 'WPC Louvers', 'PVC Laminates', 'Full Collection'].map((item) => (
+                      {['Self-Adhesive Panels', 'Ceiling Tiles', '3D Wall Panels', 'Jharukha Series', 'Mirror Series', 'Full Collection'].map((item) => (
                         <div key={item} className="flex items-center group cursor-pointer">
                           <div className="relative flex items-center">
                             <input

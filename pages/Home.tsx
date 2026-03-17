@@ -17,17 +17,17 @@ const HERO_SLIDES = [
   },
   {
     image: '/B.webp',
-    title: 'Acrylic Self Adhesive 3D Wall Panels',
-    subtitle: 'Elevate your interiors with our acrylic self adhesive 3D wall panels.',
+    title: '20x20 Inch Self Adhesive Wall Panels',
+    subtitle: 'Elevate your interiors with our 20x20 inch self adhesive wall panels.',
   },
   {
     image: '/C.webp',
-    title: 'Acrylic 3D Wall Panels',
+    title: '3D Wall Panels',
     subtitle: 'Create stunning feature walls that demand attention.',
   },
   {
     image: '/D.webp',
-    title: '20x40 Inches Wall Panels',
+    title: '20x40 Inch Self Adhesive Wall Panels',
     subtitle: 'Crafting sophisticated environments with premium materials.',
   },
 ];
@@ -35,11 +35,11 @@ const HERO_SLIDES = [
 // Color palette for Select by Color section
 const COLOR_PALETTE = [
   { name: 'Antique Series', color: '#8E7618', image: '/colours/antique.webp' },
-  { name: 'Gold Series', color: '#D4AF37', image: '/colours/gold.webp' },
-  { name: 'White Matt', color: '#F5F5F5', image: '/colours/white.webp' },
-  { name: 'Pastel Series', color: '#FFD1DC', image: '/colours/pastel.webp' },
-  { name: 'Brass Series', color: '#B5A642', image: '/colours/brass.webp' },
-  { name: 'Wooden Series', color: '#824E2E', image: '/colours/wooden.webp' },
+  { name: 'Metallic Series', color: '#D4AF37', image: '/colours/gold.webp' },
+  { name: 'Pearl White Series', color: '#F5F5F5', image: '/colours/white.webp' },
+  { name: 'Multicolor Series', color: '#824E2E', image: '/colours/wooden.webp' },
+  { name: 'Patels Series', color: '#FFD1DC', image: '/colours/pastel.webp' },
+  { name: 'Artistic Series', color: '#B5A642', image: '/colours/brass.webp' },
 ];
 
 // YouTube Shorts data
@@ -307,11 +307,15 @@ const Home = () => {
             </motion.div>
           </div>
 
-          {/* Editorial Staggered Grid - Desktop */}
-          <div className="hidden md:grid grid-cols-4 gap-6 lg:gap-10 items-start pb-4">
+          {/* Editorial Grid - Desktop */}
+          <div className="hidden md:grid grid-cols-4 gap-6 lg:gap-10 items-center pb-4">
             {PRODUCTS.slice(0, 4).map((product, idx) => {
-              // Reduced vertical rhythm for compaction
-              const offsets = ['md:mt-0', 'md:mt-12', 'md:mt-6', 'md:mt-16'];
+              const customTitles = [
+                "ceiling tiles",
+                "3d wall panels",
+                "self adhesive 3d wall panels",
+                "Jarokha"
+              ];
               return (
                 <motion.div
                   key={product.id}
@@ -319,38 +323,23 @@ const Home = () => {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-50px" }}
                   transition={{ duration: 1.5, delay: idx * 0.15, ease: [0.23, 1, 0.32, 1] }}
-                  className={`group cursor-pointer ${offsets[idx]}`}
+                  className="group cursor-pointer"
                 >
-                  <Link to={`/products/${product.slug}`} className="block relative">
-                    <div className="relative aspect-[3/4] overflow-hidden rounded-[2rem] luxury-shadow bg-white">
-                      {/* Interactive Ambient Glow */}
-                      <div className="luxury-glow" />
-
-                      {/* Image Layer */}
-                      <div className="absolute inset-0 z-0 overflow-hidden">
-                        <img
-                          src={product.image}
-                          alt={product.name}
-                          className="w-full h-full object-cover transform scale-[1.05] transition-transform duration-[2.5s] ease-[0.23, 1, 0.32, 1] group-hover:scale-110"
-                        />
-                        {/* Cinematic Light Falloff Overlay */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-primary/60 via-primary/10 to-transparent opacity-70 group-hover:opacity-50 transition-opacity duration-1000"></div>
-                        <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-primary/20 to-transparent opacity-40"></div>
-                      </div>
-
-                      {/* Refined Content Overlay */}
-                      <div className="absolute inset-0 z-10 p-6 lg:p-8 flex flex-col justify-end">
-                        <div className="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-1000 ease-[0.23, 1, 0.32, 1]">
-                          <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-200 mb-3">
-                            <span className="inline-block px-2.5 py-0.5 bg-white/10 backdrop-blur-md border border-white/20 rounded-full text-[7px] font-bold uppercase tracking-[0.25em] text-white/90">
-                              {product.category.replace('-', ' ')}
-                            </span>
-                          </div>
-                          <h3 className="text-xl lg:text-2xl font-light text-white leading-tight tracking-tight drop-shadow-md">
-                            {product.name}
-                          </h3>
-                          <div className="w-0 group-hover:w-8 h-[1px] bg-accent/60 mt-3 transition-all duration-1000 delay-300"></div>
-                        </div>
+                  <Link to={`/products/${product.slug}`} className="block">
+                    <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F8F8F8] border border-gray-100 luxury-shadow mb-5 flex items-center justify-center">
+                      <img
+                        src={product.image}
+                        alt={product.name}
+                        className="w-full h-full object-contain p-4 transform transition-transform duration-700 ease-out group-hover:scale-105"
+                      />
+                    </div>
+                    
+                    <div className="px-1 text-center">
+                      <h3 className="text-base lg:text-lg font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
+                        {customTitles[idx]}
+                      </h3>
+                      <div className="mt-4 flex justify-center">
+                        <div className="w-8 h-[1px] bg-accent/30 group-hover:w-16 group-hover:bg-accent transition-all duration-700"></div>
                       </div>
                     </div>
                   </Link>
@@ -362,36 +351,39 @@ const Home = () => {
           {/* Swipable Luxury Panels - Mobile */}
           <div className="md:hidden">
             <div className="luxury-scroll -mx-6 px-6 gap-4 pb-12">
-              {PRODUCTS.slice(0, 4).map((product, idx) => (
-                <motion.div
-                  key={product.id}
-                  initial={{ opacity: 0, scale: 0.98, x: 20 }}
-                  whileInView={{ opacity: 1, scale: 1, x: 0 }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 1, delay: idx * 0.1 }}
-                  className="luxury-scroll-item w-[75%] group"
-                >
-                  <Link to={`/products/${product.slug}`} className="block">
-                    <div className="relative aspect-[3/4] overflow-hidden rounded-[1.5rem] luxury-shadow bg-white">
-                      <img
-                        src={product.image}
-                        alt={product.name}
-                        className="w-full h-full object-cover"
-                      />
-                      <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-primary/10 to-transparent opacity-80"></div>
-
-                      <div className="absolute inset-0 p-6 flex flex-col justify-end">
-                        <span className="text-[8px] font-bold uppercase tracking-[0.3em] text-white/60 mb-2">
-                          {product.category.replace('-', ' ')}
-                        </span>
-                        <h3 className="text-xl font-light text-white leading-tight">
-                          {product.name}
+              {PRODUCTS.slice(0, 4).map((product, idx) => {
+                const customTitles = [
+                  "ceiling tiles",
+                  "3d wall panels",
+                  "self adhesive 3d wall panels",
+                  "Jarokha"
+                ];
+                return (
+                  <motion.div
+                    key={product.id}
+                    initial={{ opacity: 0, scale: 0.98, x: 20 }}
+                    whileInView={{ opacity: 1, scale: 1, x: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 1, delay: idx * 0.1 }}
+                    className="luxury-scroll-item w-[75%] group"
+                  >
+                    <Link to={`/products/${product.slug}`} className="block">
+                      <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F8F8F8] border border-gray-100 luxury-shadow mb-4 flex items-center justify-center">
+                        <img
+                          src={product.image}
+                          alt={product.name}
+                          className="w-full h-full object-contain p-4"
+                        />
+                      </div>
+                      <div className="px-1 text-center">
+                        <h3 className="text-sm font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
+                          {customTitles[idx]}
                         </h3>
                       </div>
-                    </div>
-                  </Link>
-                </motion.div>
-              ))}
+                    </Link>
+                  </motion.div>
+                );
+              })}
             </div>
           </div>
         </div>
