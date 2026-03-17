@@ -20,12 +20,11 @@ const Navbar = () => {
 
     return (
         <nav className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-4 px-4">
-            <div className={`transition-all duration-300 rounded-full ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg' : 'bg-white shadow-md'} px-6 py-2 flex items-center justify-between w-full max-w-5xl`}>
-                <div className="flex flex-col items-center justify-center">
-                    <Link to="/" className="flex items-center">
-                        <img src="/logo.png" alt="Nova Decorative Industries" className="h-8 md:h-9 w-auto" />
+            <div className={`transition-all duration-300 rounded-full ${scrolled ? 'bg-white/95 backdrop-blur-md shadow-lg py-2' : 'bg-white shadow-md py-3'} px-8 flex items-center justify-between w-full max-w-6xl`}>
+                <div className="flex items-center">
+                    <Link to="/" className="flex items-center mr-6">
+                        <img src="/logo.png" alt="Nova Decorative Industries" className="h-9 md:h-11 lg:h-12 w-auto" />
                     </Link>
-
                 </div>
 
                 {/* Desktop Menu */}
