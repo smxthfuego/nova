@@ -25,7 +25,7 @@ const BLOG_POSTS = [
     },
     {
         id: 3,
-        title: 'DIY Installation Tips for Self-Adhesive Panels',
+        title: 'DIY Installation Tips for 20x20 Inch Self Adhesive Wall Panels',
         excerpt: 'Master the art of installing self-adhesive wall panels with our expert tips. Avoid common mistakes and achieve professional results.',
         image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop',
         category: 'Installation',

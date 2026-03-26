@@ -1,170 +1,3622 @@
 [
-    {
-        "id": "11",
-        "name": "Peel & Stick Brick Panel",
-        "category": "self-adhesive",
-        "priceRange": "",
-        "image": "/productimages/sa1.jpeg",
-        "colorName": "Emerald Green",
-        "variants": [
-            {
-                "id": "11-1",
-                "colorName": "Emerald Green",
-                "image": "/productimages/sa1.jpeg",
-                "images": [
-                    "/productimages/sa1.jpeg",
-                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-2",
-                "colorName": "Matte White",
-                "image": "/productimages/sa2.jpeg",
-                "images": [
-                    "/productimages/sa2.jpeg",
-                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-3",
-                "colorName": "Charcoal Black",
-                "image": "/productimages/sa3.jpeg",
-                "images": [
-                    "/productimages/sa3.jpeg",
-                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-4",
-                "colorName": "Silver Ash",
-                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-5",
-                "colorName": "Ivory Cream",
-                "image": "/productimages/dc2.jpeg",
-                "images": [
-                    "/productimages/dc2.jpeg",
-                    "/productimages/dc1.jpeg",
-                    "/productimages/dc3.jpeg"
-                ]
-            },
-            {
-                "id": "11-6",
-                "colorName": "Pearl Linen",
-                "image": "/productimages/dc3.jpeg",
-                "images": [
-                    "/productimages/dc3.jpeg",
-                    "/productimages/dc1.jpeg",
-                    "/productimages/dc2.jpeg"
-                ]
-            },
-            {
-                "id": "11-7",
-                "colorName": "Golden Oak",
-                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-8",
-                "colorName": "Champagne Metallic",
-                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-9",
-                "colorName": "Copper Bronze",
-                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-10",
-                "colorName": "Deep Walnut",
-                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-11",
-                "colorName": "Rustic Teak",
-                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-12",
-                "colorName": "Stone Grey",
-                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-13",
-                "colorName": "Antique Brass",
-                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "11-14",
-                "colorName": "Mocha Brown",
-                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
-                ]
-            }
-        ],
-        "description": "DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.",
-        "features": [
-            "Self-Adhesive",
-            "Waterproof",
-            "Easy Trim"
+  {
+    "id": "SAWP-101",
+    "name": "101 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/101/101 Antique Gold.webp",
+    "colorName": "Antique Gold",
+    "variants": [
+      {
+        "id": "SAWP-101-1",
+        "colorName": "Antique Gold",
+        "image": "/productimages/SAWP/101/101 Antique Gold.webp",
+        "images": [
+          "/productimages/SAWP/101/101 Antique Gold.webp"
         ],
         "specs": {
-            "size": "70cm x 77cm",
-            "thickness": "4.5mm",
-            "material": "XPE Foam",
-            "finish": "Brick Texture",
-            "weight": "0.15kg/tile"
-        },
-        "applications": [
-            "Home Renovation",
-            "Retail Interior",
-            "Temporary Decor"
-        ]
-    }
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-2",
+        "colorName": "White",
+        "image": "/productimages/SAWP/101/101 White.webp",
+        "images": [
+          "/productimages/SAWP/101/101 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-3",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/101/101 almnd sand.webp",
+        "images": [
+          "/productimages/SAWP/101/101 almnd sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-4",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/101/101 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/101/101 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-5",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/101/101 mint crush.webp",
+        "images": [
+          "/productimages/SAWP/101/101 mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-6",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/101/101 moccasin.webp",
+        "images": [
+          "/productimages/SAWP/101/101 moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-7",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/101/101 steel.webp",
+        "images": [
+          "/productimages/SAWP/101/101 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-8",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/101/101 velour gray New.webp",
+        "images": [
+          "/productimages/SAWP/101/101 velour gray New.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-101-9",
+        "colorName": "Velour Gray",
+        "image": "/productimages/SAWP/101/101 velour gray.webp",
+        "images": [
+          "/productimages/SAWP/101/101 velour gray.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (101). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-102",
+    "name": "102 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/102/102 Almond Sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-102-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/102/102 Almond Sand new.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Almond Sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/102/102 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/102/102 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/102/102 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/102/102 Steel.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/102/102 Velour Gray new.webp",
+        "images": [
+          "/productimages/SAWP/102/102 Velour Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-102-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/102/102 White.webp",
+        "images": [
+          "/productimages/SAWP/102/102 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (102). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-103",
+    "name": "103 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/103/103 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "SAWP-103-1",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/103/103 Almond Sand.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Almond Sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/103/103 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/103/103 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/103/103 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/103/103 Steel.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/103/103 Velour Gray new.webp",
+        "images": [
+          "/productimages/SAWP/103/103 Velour Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-103-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/103/103 White.webp",
+        "images": [
+          "/productimages/SAWP/103/103 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (103). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-104",
+    "name": "104 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/104/104 Almond sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-104-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/104/104 Almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/104/104 Almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-2",
+        "colorName": "White",
+        "image": "/productimages/SAWP/104/104 White.webp",
+        "images": [
+          "/productimages/SAWP/104/104 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-3",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/104/104 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/104/104 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-4",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/104/104 mint crush.webp",
+        "images": [
+          "/productimages/SAWP/104/104 mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-5",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/104/104 moccasin.webp",
+        "images": [
+          "/productimages/SAWP/104/104 moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-6",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/104/104 steel.webp",
+        "images": [
+          "/productimages/SAWP/104/104 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-104-7",
+        "colorName": "Velour Gray",
+        "image": "/productimages/SAWP/104/104 velour gray neew.webp",
+        "images": [
+          "/productimages/SAWP/104/104 velour gray neew.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (104). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-105",
+    "name": "105 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/105/105 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "SAWP-105-1",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/105/105 Almond Sand.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Almond Sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/105/105 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/105/105 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/105/105 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/105/105 Steel.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/105/105 Velour Gray New.webp",
+        "images": [
+          "/productimages/SAWP/105/105 Velour Gray New.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-105-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/105/105 White.webp",
+        "images": [
+          "/productimages/SAWP/105/105 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (105). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-106",
+    "name": "106 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/106/106 Almond Sand Mirror.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "SAWP-106-1",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/106/106 Almond Sand Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Almond Sand Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-2",
+        "colorName": "Antique Gold",
+        "image": "/productimages/SAWP/106/106 Antique Gold With Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Antique Gold With Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-3",
+        "colorName": "Metallic Gold Gold Mirror",
+        "image": "/productimages/SAWP/106/106 Metallic Gold Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Metallic Gold Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/106/106 Moccasin Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Moccasin Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/106/106 Steel Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Steel Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-6",
+        "colorName": "Walnut Wood Mirror",
+        "image": "/productimages/SAWP/106/106 Walnut Wood Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 Walnut Wood Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/106/106 White  Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 White  Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-8",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/106/106 chutney Green Mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 chutney Green Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-9",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/106/106 mint crush mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 mint crush mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-10",
+        "colorName": "Velour Gray",
+        "image": "/productimages/SAWP/106/106 velour gray mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/106 velour gray mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-11",
+        "colorName": "Luxurious Marble Gold Marble",
+        "image": "/productimages/SAWP/106/Luxurious Marble Gold Marble.webp",
+        "images": [
+          "/productimages/SAWP/106/Luxurious Marble Gold Marble.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-106-12",
+        "colorName": "Rustic paina mirror",
+        "image": "/productimages/SAWP/106/Rustic paina mirror.webp",
+        "images": [
+          "/productimages/SAWP/106/Rustic paina mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (106). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-107",
+    "name": "107 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/107/107 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "SAWP-107-1",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/107/107 Almond Sand.webp",
+        "images": [
+          "/productimages/SAWP/107/107 Almond Sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/107/107 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/107/107 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-3",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/107/107 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/107/107 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-4",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/107/107 Steel.webp",
+        "images": [
+          "/productimages/SAWP/107/107 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-5",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/107/107 Velour Gray NEW.webp",
+        "images": [
+          "/productimages/SAWP/107/107 Velour Gray NEW.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-6",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/107/107 mint crush.webp",
+        "images": [
+          "/productimages/SAWP/107/107 mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-107-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/107/107 white.webp",
+        "images": [
+          "/productimages/SAWP/107/107 white.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (107). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-108",
+    "name": "108 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/108/108 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "SAWP-108-1",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/108/108 Almond Sand.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Almond Sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/108/108 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/108/108 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/108/108 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/108/108 Steel.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/108/108 Velour Gray new.webp",
+        "images": [
+          "/productimages/SAWP/108/108 Velour Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-108-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/108/108 White.webp",
+        "images": [
+          "/productimages/SAWP/108/108 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (108). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-109",
+    "name": "109 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/109/109 ANTIQE GOLD Mirror.webp",
+    "colorName": "ANTIQE GOLD Mirror",
+    "variants": [
+      {
+        "id": "SAWP-109-1",
+        "colorName": "ANTIQE GOLD Mirror",
+        "image": "/productimages/SAWP/109/109 ANTIQE GOLD Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 ANTIQE GOLD Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-2",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/109/109 Almond Sand gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 Almond Sand gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-3",
+        "colorName": "Chatney Green gold mirror",
+        "image": "/productimages/SAWP/109/109 Chatney Green gold mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 Chatney Green gold mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-4",
+        "colorName": "Luxurious Marble mirror",
+        "image": "/productimages/SAWP/109/109 Luxurious Marble mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 Luxurious Marble mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-5",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/109/109 Moccasin Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 Moccasin Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-6",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/109/109 Steel Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 Steel Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/109/109 White Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 White Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-8",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/109/109 mint crush Gold Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 mint crush Gold Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-9",
+        "colorName": "rustic patina Mirror",
+        "image": "/productimages/SAWP/109/109 rustic patina Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 rustic patina Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-10",
+        "colorName": "walnut wood Mirror",
+        "image": "/productimages/SAWP/109/109 walnut wood Mirror.webp",
+        "images": [
+          "/productimages/SAWP/109/109 walnut wood Mirror.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-109-11",
+        "colorName": "New design gold",
+        "image": "/productimages/SAWP/109/New design gold.webp",
+        "images": [
+          "/productimages/SAWP/109/New design gold.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (109). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-110",
+    "name": "110 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/110/110 Mint Crush.webp",
+    "colorName": "Mint Crush",
+    "variants": [
+      {
+        "id": "SAWP-110-1",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/110/110 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/110/110 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-2",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/110/110 almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/110/110 almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-3",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/110/110 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/110/110 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/110/110 moccasin.webp",
+        "images": [
+          "/productimages/SAWP/110/110 moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/110/110 steel.webp",
+        "images": [
+          "/productimages/SAWP/110/110 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/110/110 velour gray new.webp",
+        "images": [
+          "/productimages/SAWP/110/110 velour gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-110-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/110/110 white.webp",
+        "images": [
+          "/productimages/SAWP/110/110 white.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (110). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-111",
+    "name": "111 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/111/111 almond sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-111-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/111/111 almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/111/111 almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/111/111 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/111/111 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/111/111 mint crush.webp",
+        "images": [
+          "/productimages/SAWP/111/111 mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/111/111 moccasin.webp",
+        "images": [
+          "/productimages/SAWP/111/111 moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/111/111 steel.webp",
+        "images": [
+          "/productimages/SAWP/111/111 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/111/111 velour gray new.webp",
+        "images": [
+          "/productimages/SAWP/111/111 velour gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-111-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/111/111 white.webp",
+        "images": [
+          "/productimages/SAWP/111/111 white.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (111). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-112",
+    "name": "112 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/112/112 Moccasin.webp",
+    "colorName": "Moccasin",
+    "variants": [
+      {
+        "id": "SAWP-112-1",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/112/112 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/112/112 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-2",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/112/112 Velour Gray NEW.webp",
+        "images": [
+          "/productimages/SAWP/112/112 Velour Gray NEW.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-3",
+        "colorName": "White",
+        "image": "/productimages/SAWP/112/112 White.webp",
+        "images": [
+          "/productimages/SAWP/112/112 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-4",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/112/112 almond Sand.webp",
+        "images": [
+          "/productimages/SAWP/112/112 almond Sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-5",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/112/112 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/112/112 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-6",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/112/112 mint crush.webp",
+        "images": [
+          "/productimages/SAWP/112/112 mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-112-7",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/112/112 steel.webp",
+        "images": [
+          "/productimages/SAWP/112/112 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (112). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-113",
+    "name": "113 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/113/113 Almond Sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-113-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/113/113 Almond Sand new.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Almond Sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/113/113 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/113/113 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-4",
+        "colorName": "Moaccsin",
+        "image": "/productimages/SAWP/113/113 Moaccsin.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Moaccsin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/113/113 Steel.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-6",
+        "colorName": "Velor Gray new",
+        "image": "/productimages/SAWP/113/113 Velor Gray new.webp",
+        "images": [
+          "/productimages/SAWP/113/113 Velor Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-113-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/113/113 White.webp",
+        "images": [
+          "/productimages/SAWP/113/113 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (113). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-114",
+    "name": "114 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/114/114 Chutney green.webp",
+    "colorName": "Chutney Green",
+    "variants": [
+      {
+        "id": "SAWP-114-1",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/114/114 Chutney green.webp",
+        "images": [
+          "/productimages/SAWP/114/114 Chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-2",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/114/114 Mint crush.webp",
+        "images": [
+          "/productimages/SAWP/114/114 Mint crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-3",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/114/114 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/114/114 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-4",
+        "colorName": "White",
+        "image": "/productimages/SAWP/114/114 White.webp",
+        "images": [
+          "/productimages/SAWP/114/114 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-5",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/114/114 almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/114/114 almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-6",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/114/114 steel.webp",
+        "images": [
+          "/productimages/SAWP/114/114 steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-114-7",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/114/114 velour gray new.webp",
+        "images": [
+          "/productimages/SAWP/114/114 velour gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (114). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-115",
+    "name": "115 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/115/115 Chutney Green.webp",
+    "colorName": "Chutney Green",
+    "variants": [
+      {
+        "id": "SAWP-115-1",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/115/115 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/115/115 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-2",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/115/115 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/115/115 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-3",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/115/115 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/115/115 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-4",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/115/115 Steel.webp",
+        "images": [
+          "/productimages/SAWP/115/115 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-5",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/115/115 Velour gray new.webp",
+        "images": [
+          "/productimages/SAWP/115/115 Velour gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-6",
+        "colorName": "White",
+        "image": "/productimages/SAWP/115/115 White.webp",
+        "images": [
+          "/productimages/SAWP/115/115 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-7",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/115/115 almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/115/115 almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-115-8",
+        "colorName": "Almond Sand",
+        "image": "/productimages/SAWP/115/115 almond sand.webp",
+        "images": [
+          "/productimages/SAWP/115/115 almond sand.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (115). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-116",
+    "name": "116 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/116/116 Almond sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-116-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/116/116 Almond sand new.webp",
+        "images": [
+          "/productimages/SAWP/116/116 Almond sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-2",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/116/116 Steel.webp",
+        "images": [
+          "/productimages/SAWP/116/116 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-3",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/116/116 Velour Gray new.webp",
+        "images": [
+          "/productimages/SAWP/116/116 Velour Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-4",
+        "colorName": "White",
+        "image": "/productimages/SAWP/116/116 White.webp",
+        "images": [
+          "/productimages/SAWP/116/116 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-5",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/116/116 chutney green.webp",
+        "images": [
+          "/productimages/SAWP/116/116 chutney green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-6",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/116/116 moccasin.webp",
+        "images": [
+          "/productimages/SAWP/116/116 moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-116-7",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/116/N116 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/116/N116 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (116). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "SAWP-117",
+    "name": "117 Self-Adhesive Wall Panel",
+    "category": "self-adhesive",
+    "priceRange": "₹₹₹",
+    "image": "/productimages/SAWP/117/117 Almond Sand new.webp",
+    "colorName": "Almond Sand (New)",
+    "variants": [
+      {
+        "id": "SAWP-117-1",
+        "colorName": "Almond Sand (New)",
+        "image": "/productimages/SAWP/117/117 Almond Sand new.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Almond Sand new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/SAWP/117/117 Chutney Green.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Chutney Green.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/SAWP/117/117 Mint Crush.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Mint Crush.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/SAWP/117/117 Moccasin.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Moccasin.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-5",
+        "colorName": "Steel",
+        "image": "/productimages/SAWP/117/117 Steel.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Steel.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-6",
+        "colorName": "Velour Gray (New)",
+        "image": "/productimages/SAWP/117/117 Velour Gray new.webp",
+        "images": [
+          "/productimages/SAWP/117/117 Velour Gray new.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      },
+      {
+        "id": "SAWP-117-7",
+        "colorName": "White",
+        "image": "/productimages/SAWP/117/117 White.webp",
+        "images": [
+          "/productimages/SAWP/117/117 White.webp"
+        ],
+        "specs": {
+          "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+          ],
+          "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+          ],
+          "size": "20x20 Inch",
+          "thickness": "0.40mm",
+          "material": "PVC",
+          "finish": "Matte Finish"
+        }
+      }
+    ],
+    "description": "Premium 20x20 inch self-adhesive wall panel (117). Easy peel-and-stick installation for elegant home renovations.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20 Inch",
+      "thickness": "0.40mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "200g/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  }
 ]

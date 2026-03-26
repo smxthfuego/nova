@@ -112,6 +112,16 @@ const ProductDetail = () => {
 
       {/* ── HERO: Split Layout ── */}
       <section className="relative w-full border-b border-gray-100">
+        {/* ── BACK BUTTON (Absolute positioned) ── */}
+        <Link
+          to={`/products?category=${product.category}`}
+          state={{ scrollToTop: true }}
+          className="absolute top-6 left-6 lg:left-20 z-20 inline-flex items-center gap-2 text-sm font-medium text-secondary/70 hover:text-primary transition-colors duration-200 group"
+        >
+          <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform duration-200" />
+          <span>Back to Products</span>
+        </Link>
+        
         {/* Split Background (Now consistent white) */}
         <div className="absolute inset-y-0 left-0 w-1/2 bg-white z-0 hidden lg:block" />
 
@@ -157,11 +167,13 @@ const ProductDetail = () => {
           <div className="px-6 lg:px-24 py-6 lg:py-8 flex flex-col justify-center bg-white lg:min-h-[calc(100vh-120px)]">
             <div className="w-full max-w-[500px]">
 
-              {/* Category Pill */}
-              <div className="mb-4">
+              {/* Category Pill & Counter */}
+              <div className="mb-4 flex items-center justify-between">
                 <span className="inline-flex items-center px-4 py-2 bg-[#F0F7F9] text-accent text-[8px] font-bold uppercase tracking-[0.2em] rounded-full">
                   {product.category.replace(/-/g, ' ')}
                 </span>
+                
+
               </div>
 
               {/* Title */}

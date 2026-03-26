@@ -56,11 +56,11 @@ const Navbar = () => {
 
                 {/* CTA */}
                 <div className="hidden lg:flex items-center space-x-3">
-                    <a 
-                      href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing" 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="px-4 py-1 bg-red-600 text-white text-[9px] font-bold tracking-wider hover:bg-red-700 transition-all duration-300 rounded-lg text-center leading-tight flex flex-col justify-center"
+                    <a
+                        href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-4 py-1 bg-red-600 text-white text-[9px] font-bold tracking-wider hover:bg-red-700 transition-all duration-300 rounded-lg text-center leading-tight flex flex-col justify-center"
                     >
                         <span>Fire 'A' Rated</span>
                         <span>certificate</span>
@@ -95,11 +95,11 @@ const Navbar = () => {
                         <Link to="/about" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/about' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>About Us</Link>
                         <Link to="/dealers" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/dealers' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Become a Dealer</Link>
                         <Link to="/contact" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/contact' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Contact</Link>
-                        <a 
-                          href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing" 
-                          target="_blank" 
-                          rel="noopener noreferrer"
-                          className="w-full text-center px-6 py-3 bg-red-600 text-white text-[10px] font-bold tracking-widest uppercase rounded-full leading-tight flex flex-col justify-center"
+                        <a
+                            href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="w-full text-center px-6 py-3 bg-red-600 text-white text-[10px] font-bold tracking-widest uppercase rounded-full leading-tight flex flex-col justify-center"
                         >
                             <span>Fire 'A' Rated</span>
                             <span>certificate</span>

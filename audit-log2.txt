@@ -1,0 +1,20 @@
+--- 1. Reading Excel Data ---
+Found 62 distinct product codes in Excel.
+
+--- 2. Reading Image Folders ---
+Found 63 product folders containing 778 images total.
+
+--- 3. Reading Generated JSON ---
+Found 61 products in JSON with 323 total variants and 400 gallery images mapped.
+
+--- 4. Discrepancy Analysis ---
+
+❌ Products in Excel but NO image folder exists: N139
+
+⚠️ Products with image folders but NOT specifically listed as main Title in Excel: N106, nf01
+
+❌ Folders skipped entirely during JSON generation: N106, nf01
+
+Total Images in folders: 778
+Total Images mapped in JSON: 400
+⚠️ 378 images were NOT mapped to a variant gallery. This usually means a side-view could not be perfectly matched to a main view prefix.

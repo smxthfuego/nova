@@ -4,7 +4,7 @@ import { Section, SectionHeader, Button } from '../components/UI';
 import { Download, PlayCircle, FileText, Layers, Square } from 'lucide-react';
 import WhatsAppButton from '../components/WhatsAppButton';
 
-// Installation steps for Self-Adhesive Panels
+// Installation steps for 20x20 Inch Self Adhesive Wall Panels
 const SELF_ADHESIVE_STEPS = [
   {
     id: 1,
@@ -126,7 +126,7 @@ const Installation = () => {
               }`}
           >
             <Square className="w-5 h-5" />
-            Self-Adhesive Panels
+            20x20 Inch Self Adhesive Wall Panels
           </button>
           <button
             onClick={() => setActiveTab('ceiling-tiles')}
@@ -148,7 +148,7 @@ const Installation = () => {
           <div className="bg-gray-50/50 rounded-2xl p-6 md:p-8">
             <SectionHeader
               title="Step-by-Step Process"
-              subtitle={activeTab === 'self-adhesive' ? 'For Self-Adhesive Wall Panels' : 'For Decorative Ceiling Tiles and Wall Panels'}
+              subtitle={activeTab === 'self-adhesive' ? 'For 20x20 Inch Self Adhesive Wall Panels' : 'For Decorative Ceiling Tiles and Wall Panels'}
               compact
             />
             <div className="space-y-4 mt-6">

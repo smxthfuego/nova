@@ -1,17 +1,32 @@
 import React, { useState, useMemo } from 'react';
-import { useLocation, Link } from 'react-router-dom';
+import { useSearchParams, Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { PRODUCTS, CATEGORIES } from '../data';
-import { Filter, ArrowRight, Search } from 'lucide-react';
+import { Filter, ArrowRight, Search, ChevronLeft, ChevronRight } from 'lucide-react';
+
+const PRODUCTS_PER_PAGE = 12;
 
 const ProductList = () => {
-  const location = useLocation();
-  const searchParams = new URLSearchParams(location.search);
-  const initialCategory = searchParams.get('category') || 'all';
-
-  const [selectedCategory, setSelectedCategory] = useState(initialCategory);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedCategory = searchParams.get('category') || 'all';
   const [searchQuery, setSearchQuery] = useState('');
   const [showFilters, setShowFilters] = useState(false);
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const setSelectedCategory = (cat: string) => {
+    const newParams = new URLSearchParams(searchParams);
+    if (cat === 'all') {
+      newParams.delete('category');
+    } else {
+      newParams.set('category', cat);
+    }
+    setSearchParams(newParams);
+  };
+
+  // Reset page when category or search changes
+  React.useEffect(() => {
+    setCurrentPage(1);
+  }, [selectedCategory, searchQuery]);
 
   // Derived state for filtering
   const filteredProducts = useMemo(() => {
@@ -33,6 +48,31 @@ const ProductList = () => {
 
     return result;
   }, [selectedCategory, searchQuery]);
+
+  const totalVariantCount = useMemo(() => {
+    const uniqueImages = new Set<string>();
+    filteredProducts.forEach(p => {
+      if (p.variants) {
+        p.variants.forEach(v => {
+          if (v.image) uniqueImages.add(v.image);
+          if (v.images) v.images.forEach(img => uniqueImages.add(img));
+        });
+      } else if (p.image) {
+        uniqueImages.add(p.image);
+      }
+    });
+    return uniqueImages.size;
+  }, [filteredProducts]);
+
+  const totalPages = Math.ceil(filteredProducts.length / PRODUCTS_PER_PAGE);
+  const paginatedProducts = useMemo(() => {
+    const startIndex = (currentPage - 1) * PRODUCTS_PER_PAGE;
+    return filteredProducts.slice(startIndex, startIndex + PRODUCTS_PER_PAGE);
+  }, [filteredProducts, currentPage]);
+
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
 
   return (
     <Layout>
@@ -105,7 +145,7 @@ const ProductList = () => {
                     >
                       All Products
                     </button>
-                    {CATEGORIES.map(cat => (
+                    {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
                       <button
                         key={cat.id}
                         onClick={() => setSelectedCategory(cat.id)}
@@ -138,46 +178,94 @@ const ProductList = () => {
               </div>
             </aside>
 
-            {/* Product Grid */}
+            {/* Product Grid Area */}
             <div className="flex-grow">
+              {/* Result Summary */}
+              <div className="mb-6 flex items-center justify-between border-b border-gray-100 pb-4">
+                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary/60">
+                  Showing {totalVariantCount} Options across {filteredProducts.length} {filteredProducts.length === 1 ? 'Product' : 'Products'}
+                </span>
+
+                {selectedCategory !== 'all' && (
+                  <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-accent/80 px-3 py-1 bg-accent/5 rounded-full">
+                    {CATEGORIES.find(c => c.id === selectedCategory)?.title}
+                  </span>
+                )}
+              </div>
+
               {filteredProducts.length > 0 ? (
-                <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-                  {filteredProducts.map(product => (
-                    <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
-                      <Link to={`/products/${product.slug}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
-                        <img
-                          src={product.image}
-                          alt={product.name}
-                          className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                        />
-                        {/* Glassmorphism Overlay */}
-                        <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                          <div className="px-5 py-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
-                            <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View</span>
+                <>
+                  <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+                    {paginatedProducts.map(product => (
+                      <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                        <Link to={`/products/${product.slug}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
+                          <img
+                            src={product.image}
+                            alt={product.name}
+                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                          />
+                          {/* Glassmorphism Overlay */}
+                          <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div className="px-5 py-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                              <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View</span>
+                            </div>
+                          </div>
+                        </Link>
+
+                        <div className="px-3 pb-2 pt-4 flex flex-col flex-grow">
+                          <div className="mb-4">
+                            <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
+                            <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
+                          </div>
+
+                          <div className="mt-auto">
+                            <a
+                              href={`https://wa.me/15551234567?text=I am interested in ${product.name}`}
+                              target="_blank"
+                              rel="noreferrer"
+                              className="block w-full py-3 bg-gray-50 border border-transparent rounded-xl text-center text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all duration-300 group-hover:border-primary/10"
+                            >
+                              Enquire
+                            </a>
                           </div>
                         </div>
-                      </Link>
-
-                      <div className="px-3 pb-2 pt-4 flex flex-col flex-grow">
-                        <div className="mb-4">
-                          <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
-                          <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
-                        </div>
-
-                        <div className="mt-auto">
-                          <a
-                            href={`https://wa.me/15551234567?text=I am interested in ${product.name}`}
-                            target="_blank"
-                            rel="noreferrer"
-                            className="block w-full py-3 bg-gray-50 border border-transparent rounded-xl text-center text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all duration-300 group-hover:border-primary/10"
-                          >
-                            Enquire
-                          </a>
-                        </div>
                       </div>
+                    ))}
+                  </div>
+
+                  {/* Pagination Controls */}
+                  {totalPages > 1 && (
+                    <div className="mt-12 flex items-center justify-center gap-2">
+                      <button
+                        onClick={() => { setCurrentPage(prev => Math.max(1, prev - 1)); scrollToTop(); }}
+                        disabled={currentPage === 1}
+                        className="p-2 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
+                      >
+                        <ChevronLeft size={20} />
+                      </button>
+
+                      <div className="flex items-center gap-1">
+                        {[...Array(totalPages)].map((_, i) => (
+                          <button
+                            key={i + 1}
+                            onClick={() => { setCurrentPage(i + 1); scrollToTop(); }}
+                            className={`w-10 h-10 rounded-lg text-sm font-medium transition-all ${currentPage === i + 1 ? 'bg-primary text-white shadow-lg' : 'hover:bg-gray-50 text-secondary border border-gray-200'}`}
+                          >
+                            {i + 1}
+                          </button>
+                        ))}
+                      </div>
+
+                      <button
+                        onClick={() => { setCurrentPage(prev => Math.min(totalPages, prev + 1)); scrollToTop(); }}
+                        disabled={currentPage === totalPages}
+                        className="p-2 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
+                      >
+                        <ChevronRight size={20} />
+                      </button>
                     </div>
-                  ))}
-                </div>
+                  )}
+                </>
               ) : (
                 <div className="text-center py-16 text-secondary bg-white border border-gray-100 rounded-xl">
                   <p className="text-base">{searchQuery ? `No products match "${searchQuery}"` : "No products found in this category."}</p>

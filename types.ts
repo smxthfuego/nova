@@ -32,6 +32,8 @@ export interface Category {
   title: string;
   description: string;
   image: string;
+  hideFromSidebar?: boolean;
+  hideFromHome?: boolean;
 }
 
 export interface Testimonial {

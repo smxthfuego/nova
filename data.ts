@@ -6,12 +6,20 @@ export const CATEGORIES: Category[] = [
     title: 'Decorative Ceiling Tiles',
     description: 'Transform overhead spaces with our premium PVC and mineral fiber ceiling tiles. Acoustic precision meets aesthetic brilliance.',
     image: '/categoriesimg/DecorativeCeiling.png',
+    hideFromSidebar: true,
+  },
+  {
+    id: '2x2-ceiling-tiles',
+    title: '2x2 Ceiling Tiles',
+    description: 'Modern, high-precision 2x2 foot ceiling tiles designed for professional grid systems and contemporary residential interiors.',
+    image: '/categoriesimg/2x2-ceiling-tiles.png',
   },
   {
     id: 'wall-panels',
     title: 'Decorative Wall Panels',
     description: 'Elegant wall panels that add texture and depth to any room. Perfect for accent walls and feature areas.',
     image: '/categoriesimg/DecorativeWall.png',
+    hideFromSidebar: true,
   },
   {
     id: '3d-wall-panels',
@@ -21,7 +29,7 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'self-adhesive',
-    title: 'Self-Adhesive Panels',
+    title: '20x20 Inch Self Adhesive Wall Panels',
     description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.',
     image: '/categoriesimg/Self-adhesive3DWallPAnels.png',
   },
@@ -48,6 +56,7 @@ export const CATEGORIES: Category[] = [
     title: 'Accessories',
     description: 'Structural louvered panels designed for superior depth, acoustic precision, and architectural elegance in modern interiors.',
     image: '/categoriesimg/wallartdecor.png',
+    hideFromHome: true,
   },
 ];
 
@@ -59,6 +68,7 @@ import selfAdhesive from './src/data/categories/self-adhesive.json';
 import jharukha from './src/data/categories/jharukha.json';
 import ganeshDecor from './src/data/categories/ganesh-decor.json';
 import charcoalLouvers from './src/data/categories/fire-rated-ribbon.json';
+import ceilingTiles2x2 from './src/data/categories/2x2-ceiling-tiles.json';
 
 const createSlug = (name: string) => name.toLowerCase().replace(/ /g, '-').replace(/[^\w-]+/g, '');
 
@@ -70,7 +80,8 @@ export const PRODUCTS: Product[] = [
   ...selfAdhesive,
   ...jharukha,
   ...ganeshDecor,
-  ...charcoalLouvers
+  ...charcoalLouvers,
+  ...ceilingTiles2x2
 ].map((p: any) => ({
   ...p,
   slug: createSlug(p.name)
@@ -154,25 +165,354 @@ export const PROJECTS: Project[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: 1,
-    name: 'Ar. Rajesh Malhotra',
-    role: 'Principal Architect',
-    company: 'Design Studio 9',
-    text: 'Nova Decorative products are a game-changer for our projects. The precision and finish are unmatched in the market.',
+    name: 'Rohit Mehta',
+    role: 'Interior Designer',
+    company: 'Mumbai',
+    text: 'I used their ceiling tiles for a residential project and the finish came out really premium. Installation was smooth and hassle-free. My client was very happy with the final look.'
   },
   {
     id: 2,
-    name: 'Sarah Jenkins',
-    role: 'Interior Designer',
-    company: 'Freelance',
-    text: 'My clients love the 3D wall panels. They add such a premium feel without the massive cost of custom millwork.',
+    name: 'Jessica Williams',
+    role: 'Homeowner',
+    company: 'USA',
+    text: 'I ordered the 3D wall panels for my living room makeover. They were super easy to install and instantly upgraded the space. Really impressed with the quality.'
   },
   {
     id: 3,
-    name: 'Vikram Singh',
-    role: 'Procurement Manager',
-    company: 'BuildCon Group',
-    text: 'Reliable supply chain and consistent quality. Nova is our go-to partner for all large-scale commercial fit-outs.',
+    name: 'Amit Patel',
+    role: 'Architect',
+    company: 'Ahmedabad',
+    text: 'These panels are a great solution for quick renovations. The self-adhesive feature saves a lot of time on site. Definitely a reliable product for modern interiors.'
   },
+  {
+    id: 4,
+    name: 'Sarah Khan',
+    role: 'Event Planner',
+    company: 'Dubai',
+    text: 'We used their panels for a wedding backdrop and the result was stunning. It gave a luxurious and elegant feel to the entire setup. Will definitely order again.'
+  },
+  {
+    id: 5,
+    name: 'Neha Shah',
+    role: 'Homeowner',
+    company: 'Rajkot',
+    text: 'Installed ceiling tiles in my drawing room and it looks amazing now. The design is very elegant and easy to maintain. Worth every rupee.'
+  },
+  {
+    id: 6,
+    name: 'Daniel Lee',
+    role: 'Restaurant Owner',
+    company: 'Singapore',
+    text: 'We installed 3D wall panels in our restaurant and customers keep complimenting the interiors. The texture adds a unique character. Great product overall.'
+  },
+  {
+    id: 7,
+    name: 'Karan Verma',
+    role: 'Contractor',
+    company: 'Delhi',
+    text: 'Very easy to handle and install. My team completed the work much faster than usual. Good quality and strong adhesive.'
+  },
+  {
+    id: 8,
+    name: 'Priya Nair',
+    role: 'Interior Stylist',
+    company: 'Bangalore',
+    text: 'I love the variety of designs they offer. It fits well with both modern and classic themes. Clients always appreciate the finish.'
+  },
+  {
+    id: 9,
+    name: 'Mohammed Ali',
+    role: 'Event Company Owner',
+    company: 'UAE',
+    text: 'Perfect for event setups as it is lightweight and reusable. We used it for multiple functions and it performed really well. Good investment for our business.'
+  },
+  {
+    id: 10,
+    name: 'Emily Johnson',
+    role: 'Home Decor Enthusiast',
+    company: 'Australia',
+    text: 'The panels completely transformed my wall into a feature element. Installation was simple and the quality feels durable. Highly recommended.'
+  },
+  {
+    id: 11,
+    name: 'Vikram Joshi',
+    role: 'Architect',
+    company: 'Pune',
+    text: 'Used these panels in a commercial office project. The outcome was very professional and modern. Easy to recommend to clients.'
+  },
+  {
+    id: 12,
+    name: 'Jason Brown',
+    role: 'Builder',
+    company: 'USA',
+    text: 'Great product for quick interior upgrades. No need for heavy construction work. Saves both time and cost.'
+  },
+  {
+    id: 13,
+    name: 'Rakesh Singh',
+    role: 'Temple Committee Member',
+    company: 'Varanasi',
+    text: 'We used these panels for temple decoration and the finish looks divine. Everyone appreciated the elegant design. Very satisfied.'
+  },
+  {
+    id: 14,
+    name: 'Anita Desai',
+    role: 'Homeowner',
+    company: 'Surat',
+    text: 'Very good quality and nice designs. My living room now looks completely different. Installation was very easy.'
+  },
+  {
+    id: 15,
+    name: 'Farhan Sheikh',
+    role: 'Event Decorator',
+    company: 'Mumbai',
+    text: 'Jharukha design was a highlight in our wedding decor. It gave a royal and traditional touch. Clients were extremely happy.'
+  },
+  {
+    id: 16,
+    name: 'Chris Evans',
+    role: 'Interior Contractor',
+    company: 'UK',
+    text: 'Panels are lightweight but strong. Installation was quick and clean. Perfect for modern projects.'
+  },
+  {
+    id: 17,
+    name: 'Pooja Gupta',
+    role: 'Homeowner',
+    company: 'Delhi',
+    text: 'Loved the 3D effect on my wall. It looks stylish and unique. Very easy to clean as well.'
+  },
+  {
+    id: 18,
+    name: 'Ahmed Hassan',
+    role: 'Hotel Owner',
+    company: 'Dubai',
+    text: 'We used these panels in hotel interiors and the feedback has been excellent. Looks premium and durable. Good value for money.'
+  },
+  {
+    id: 19,
+    name: 'Nikhil Shah',
+    role: 'Architect',
+    company: 'Rajkot',
+    text: 'Great option for feature walls. The detailing is neat and precise. Works well in both homes and offices.'
+  },
+  {
+    id: 20,
+    name: 'Sophia Chen',
+    role: 'Cafe Owner',
+    company: 'Malaysia',
+    text: 'Installed panels in my café and customers love clicking photos there. It adds a great aesthetic vibe. Totally satisfied.'
+  },
+  {
+    id: 21,
+    name: 'Manoj Kumar',
+    role: 'Contractor',
+    company: 'Jaipur',
+    text: 'Self-adhesive feature is very useful. Saves labor cost and time. Quality is also very good.'
+  },
+  {
+    id: 22,
+    name: 'Olivia Martin',
+    role: 'Homeowner',
+    company: 'USA',
+    text: 'I was looking for an easy DIY solution and these panels were perfect. The result exceeded my expectations. Looks amazing.'
+  },
+  {
+    id: 23,
+    name: 'Harsh Patel',
+    role: 'Interior Designer',
+    company: 'Ahmedabad',
+    text: 'Used for multiple residential projects. Always consistent quality and finishing. Reliable supplier.'
+  },
+  {
+    id: 24,
+    name: 'Zaid Khan',
+    role: 'Event Planner',
+    company: 'Abu Dhabi',
+    text: 'We use these panels regularly for events. Easy to install and gives a luxury look. Clients are always impressed.'
+  },
+  {
+    id: 25,
+    name: 'Kavita Sharma',
+    role: 'Homeowner',
+    company: 'Chandigarh',
+    text: 'Very stylish and modern designs. My bedroom wall looks beautiful now. Highly recommended.'
+  },
+  {
+    id: 26,
+    name: 'Ryan Taylor',
+    role: 'Architect',
+    company: 'Australia',
+    text: 'Good material quality and easy to work with. Perfect for quick renovation projects. Will use again.'
+  },
+  {
+    id: 27,
+    name: 'Deepak Yadav',
+    role: 'Builder',
+    company: 'Lucknow',
+    text: 'Panels are easy to cut and install. Good flexibility for custom designs. Value for money product.'
+  },
+  {
+    id: 28,
+    name: 'Meera Iyer',
+    role: 'Interior Designer',
+    company: 'Chennai',
+    text: 'Love the textures and patterns. It adds depth to the space. Clients are very satisfied.'
+  },
+  {
+    id: 29,
+    name: 'Omar Khalid',
+    role: 'Event Company',
+    company: 'UAE',
+    text: 'Used for stage backdrop and it looked fantastic. Easy setup and removal. Great for rental use.'
+  },
+  {
+    id: 30,
+    name: 'Sneha Patel',
+    role: 'Homeowner',
+    company: 'Rajkot',
+    text: 'Very easy installation and nice finish. My home looks more premium now. Happy with the purchase.'
+  },
+  {
+    id: 31,
+    name: 'David Wilson',
+    role: 'Office Owner',
+    company: 'USA',
+    text: 'Installed in office reception area. Creates a strong first impression. Good quality panels.'
+  },
+  {
+    id: 32,
+    name: 'Rahul Jain',
+    role: 'Architect',
+    company: 'Indore',
+    text: 'Perfect solution for modern interiors. Quick installation and clean finish. Highly recommend.'
+  },
+  {
+    id: 33,
+    name: 'Fatima Noor',
+    role: 'Homeowner',
+    company: 'Dubai',
+    text: 'Beautiful designs and strong adhesive. The wall looks very elegant. Great product.'
+  },
+  {
+    id: 34,
+    name: 'Arjun Kapoor',
+    role: 'Event Planner',
+    company: 'Delhi',
+    text: 'We used it for multiple events and it always delivers great results. Easy to manage and transport.'
+  },
+  {
+    id: 35,
+    name: 'Lisa Wong',
+    role: 'Retail Store Owner',
+    company: 'Singapore',
+    text: 'Installed panels in my store and it attracts customers instantly. Very stylish look.'
+  },
+  {
+    id: 36,
+    name: 'Suresh Patel',
+    role: 'Temple Contractor',
+    company: 'Gujarat',
+    text: 'Used in temple interior work. The finish is very premium and peaceful. Good quality material.'
+  },
+  {
+    id: 37,
+    name: 'Kevin Scott',
+    role: 'Builder',
+    company: 'UK',
+    text: 'Panels are durable and easy to maintain. Good for both homes and commercial spaces.'
+  },
+  {
+    id: 38,
+    name: 'Ritu Sharma',
+    role: 'Homeowner',
+    company: 'Delhi',
+    text: 'My drawing room looks completely transformed. Guests always ask about it. Very happy.'
+  },
+  {
+    id: 39,
+    name: 'Hassan Raza',
+    role: 'Architect',
+    company: 'UAE',
+    text: 'Great for feature walls and ceiling designs. Quality meets international standards.'
+  },
+  {
+    id: 40,
+    name: 'Anjali Mehta',
+    role: 'Interior Designer',
+    company: 'Mumbai',
+    text: 'Excellent finishing and design options. Easy to work with. Clients love the results.'
+  },
+  {
+    id: 41,
+    name: 'Tom Anderson',
+    role: 'Cafe Owner',
+    company: 'Australia',
+    text: 'Used panels for café interior and it looks amazing. Customers love the ambience.'
+  },
+  {
+    id: 42,
+    name: 'Prakash Solanki',
+    role: 'Contractor',
+    company: 'Ahmedabad',
+    text: 'Quick installation and good adhesive strength. Saves time on site. Recommended.'
+  },
+  {
+    id: 43,
+    name: 'Nisha Verma',
+    role: 'Homeowner',
+    company: 'Pune',
+    text: 'Very beautiful and modern design. Easy to maintain. Worth buying.'
+  },
+  {
+    id: 44,
+    name: 'Mohit Agarwal',
+    role: 'Event Decorator',
+    company: 'Jaipur',
+    text: 'Perfect for wedding backdrops. Gives a luxury feel. Clients are always satisfied.'
+  },
+  {
+    id: 45,
+    name: 'Daniel Kim',
+    role: 'Interior Designer',
+    company: 'Malaysia',
+    text: 'Used in multiple projects. Quality is consistent and reliable. Good supplier.'
+  },
+  {
+    id: 46,
+    name: 'Jayesh Patel',
+    role: 'Builder',
+    company: 'Rajkot',
+    text: 'Strong material and easy installation. Good for bulk projects. Will order again.'
+  },
+  {
+    id: 47,
+    name: 'Emma Roberts',
+    role: 'Homeowner',
+    company: 'USA',
+    text: 'Panels look exactly as shown. Easy to install and very stylish. Love the result.'
+  },
+  {
+    id: 48,
+    name: 'Imran Sheikh',
+    role: 'Event Planner',
+    company: 'Mumbai',
+    text: 'Reusable and easy to transport. Very practical for events. Great investment.'
+  },
+  {
+    id: 49,
+    name: 'Ketan Shah',
+    role: 'Architect',
+    company: 'Surat',
+    text: 'Clean finish and modern design. Works perfectly for contemporary interiors.'
+  },
+  {
+    id: 50,
+    name: 'Aarav Desai',
+    role: 'Homeowner',
+    company: 'Ahmedabad',
+    text: 'Very satisfied with the product quality and service. Easy installation and great look. Highly recommended.'
+  }
 ];
 
 export const INSTALLATION_STEPS = [

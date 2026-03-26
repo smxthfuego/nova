@@ -176,7 +176,7 @@ const Home = () => {
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-7xl mx-auto px-4 md:px-8">
-          {CATEGORIES.map(cat => (
+          {CATEGORIES.filter(cat => !cat.hideFromHome).map(cat => (
             <Link key={cat.id} to={`/products?category=${cat.id}`} className="group block relative overflow-hidden rounded-2xl md:rounded-[2.5rem] hover:rounded-[1rem] md:hover:rounded-[1.5rem] aspect-[3/4] shadow-md hover:shadow-2xl transition-all duration-700 hover:-translate-y-2">
               <img
                 src={cat.image}
@@ -888,22 +888,30 @@ const Home = () => {
             <p className="text-sm md:text-base leading-relaxed text-secondary">See what our customers have to say about us.</p>
           </div>
 
-          <div className="flex justify-center gap-6 mt-10 [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] max-h-[600px] overflow-hidden">
-            <TestimonialsColumn
-              testimonials={[...TESTIMONIALS, ...TESTIMONIALS]}
-              duration={25}
-            />
-            <TestimonialsColumn
-              testimonials={[...TESTIMONIALS.reverse(), ...TESTIMONIALS]}
-              className="hidden md:block"
-              duration={30}
-            />
-            <TestimonialsColumn
-              testimonials={[...TESTIMONIALS, ...TESTIMONIALS.reverse()]}
-              className="hidden lg:block"
-              duration={28}
-            />
-          </div>
+          {(() => {
+            const col1 = [...TESTIMONIALS];
+            const col2 = [...TESTIMONIALS].slice(15).concat([...TESTIMONIALS].slice(0, 15));
+            const col3 = [...TESTIMONIALS].slice(30).concat([...TESTIMONIALS].slice(0, 30));
+
+            return (
+              <div className="flex justify-center gap-6 mt-10 [mask-image:linear-gradient(to_bottom,transparent,black_10%,black_90%,transparent)] max-h-[600px] overflow-hidden">
+                <TestimonialsColumn
+                  testimonials={[...col1, ...col1]}
+                  duration={400}
+                />
+                <TestimonialsColumn
+                  testimonials={[...col2, ...col2]}
+                  className="hidden md:block"
+                  duration={480}
+                />
+                <TestimonialsColumn
+                  testimonials={[...col3, ...col3]}
+                  className="hidden lg:block"
+                  duration={450}
+                />
+              </div>
+            );
+          })()}
         </div>
       </section>
 

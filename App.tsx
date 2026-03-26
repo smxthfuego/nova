@@ -35,7 +35,7 @@ const RedirectOldHashRoutes = () => {
 
 const App: React.FC = () => {
   return (
-    <Router>
+    <Router future={{ v7_startTransition: true }}>
       <RedirectOldHashRoutes />
       <ScrollToTop />
       <Routes>

@@ -1,170 +1,1474 @@
 [
     {
-        "id": "10",
-        "name": "Marble Texture Large Panel",
+        "id": "601",
+        "name": "20x40 Self Adhesive Panel 601",
         "category": "large-format",
-        "priceRange": "₹₹₹₹",
-        "image": "/productimages/sa1.jpeg",
-        "colorName": "Emerald Green",
+        "priceRange": "",
+        "image": "/productimages/20x40/601/601 White.webp",
+        "colorName": "White",
         "variants": [
             {
-                "id": "10-1",
-                "colorName": "Emerald Green",
-                "image": "/productimages/sa1.jpeg",
+                "id": "601-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/601/601 White.webp",
                 "images": [
-                    "/productimages/sa1.jpeg",
-                    "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 White.webp"
                 ]
             },
             {
-                "id": "10-2",
-                "colorName": "Matte White",
-                "image": "/productimages/sa2.jpeg",
+                "id": "601-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/601/601 Moccasin.webp",
                 "images": [
-                    "/productimages/sa2.jpeg",
-                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 Moccasin.webp"
                 ]
             },
             {
-                "id": "10-3",
-                "colorName": "Charcoal Black",
-                "image": "/productimages/sa3.jpeg",
+                "id": "601-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/601/601 Chutney Green.webp",
                 "images": [
-                    "/productimages/sa3.jpeg",
-                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 Chutney Green.webp"
                 ]
             },
             {
-                "id": "10-4",
-                "colorName": "Silver Ash",
-                "image": "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
+                "id": "601-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/601/601 Steel.webp",
                 "images": [
-                    "https://images.unsplash.com/photo-1618220179428-22790b46a0eb?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1616137466211-f939a420be84?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 Steel.webp"
                 ]
             },
             {
-                "id": "10-5",
-                "colorName": "Ivory Cream",
-                "image": "/productimages/dc2.jpeg",
+                "id": "601-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/601/601 Mint Crush.webp",
                 "images": [
-                    "/productimages/dc2.jpeg",
-                    "/productimages/dc1.jpeg",
-                    "/productimages/dc3.jpeg"
+                    "/productimages/20x40/601/601 Mint Crush.webp"
                 ]
             },
             {
-                "id": "10-6",
-                "colorName": "Pearl Linen",
-                "image": "/productimages/dc3.jpeg",
+                "id": "601-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/601/601 Almond Sand.webp",
                 "images": [
-                    "/productimages/dc3.jpeg",
-                    "/productimages/dc1.jpeg",
-                    "/productimages/dc2.jpeg"
+                    "/productimages/20x40/601/601 Almond Sand.webp"
                 ]
             },
             {
-                "id": "10-7",
-                "colorName": "Golden Oak",
-                "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
+                "id": "601-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/601/601 Velor Gray.webp",
                 "images": [
-                    "https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1503174971373-b1f69850bbd4?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 Velor Gray.webp"
                 ]
             },
             {
-                "id": "10-8",
-                "colorName": "Champagne Metallic",
-                "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
+                "id": "601-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/601/601 Antique Gold.webp",
                 "images": [
-                    "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-9",
-                "colorName": "Copper Bronze",
-                "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1566665797739-1674de7a421a?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1564501049412-61c2a3083791?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1596701062351-8c2c14d1fdd0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-10",
-                "colorName": "Deep Walnut",
-                "image": "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1590490360182-f33efe29a795?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-11",
-                "colorName": "Rustic Teak",
-                "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-12",
-                "colorName": "Stone Grey",
-                "image": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1497215842964-222b430dc094?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-13",
-                "colorName": "Antique Brass",
-                "image": "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop"
-                ]
-            },
-            {
-                "id": "10-14",
-                "colorName": "Mocha Brown",
-                "image": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                "images": [
-                    "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=600&auto=format&fit=crop",
-                    "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?q=80&w=600&auto=format&fit=crop"
+                    "/productimages/20x40/601/601 Antique Gold.webp"
                 ]
             }
         ],
-        "description": "Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.",
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
         "features": [
-            "Industrial Strength",
-            "Acoustic Insulation",
-            "High Definition Print"
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
         ],
         "specs": {
             "size": "20x40 Inch",
-            "thickness": "15mm",
-            "material": "Sintered Stone",
-            "finish": "Glossy Marble",
-            "weight": "8.5kg/panel"
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
         },
         "applications": [
-            "Hotel Lobby",
-            "Corporate HQ",
-            "Luxury Villa"
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "602",
+        "name": "20x40 Self Adhesive Panel 602",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/602/602 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "602-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/602/602 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/602/602 White Gold.webp"
+                ]
+            },
+            {
+                "id": "602-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/602/602 Moocasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Moocasin Silver.webp"
+                ]
+            },
+            {
+                "id": "602-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/602/602 Chutney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Chutney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "602-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/602/602 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "602-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/602/602 Mint Crush Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Mint Crush Silver.webp"
+                ]
+            },
+            {
+                "id": "602-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/602/602 Almond Sand Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Almond Sand Silver.webp"
+                ]
+            },
+            {
+                "id": "602-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/602/602 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "602-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/602/602 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/602/602 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "603",
+        "name": "20x40 Self Adhesive Panel 603",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/603/603 White.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "603-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/603/603 White.webp",
+                "images": [
+                    "/productimages/20x40/603/603 White.webp"
+                ]
+            },
+            {
+                "id": "603-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/603/603 Moccasin.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Moccasin.webp"
+                ]
+            },
+            {
+                "id": "603-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/603/603 Chutney Green.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Chutney Green.webp"
+                ]
+            },
+            {
+                "id": "603-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/603/603 Steel.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Steel.webp"
+                ]
+            },
+            {
+                "id": "603-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/603/603 Mint Crush.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Mint Crush.webp"
+                ]
+            },
+            {
+                "id": "603-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/603/603 Almmond Sand.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Almmond Sand.webp"
+                ]
+            },
+            {
+                "id": "603-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/603/603 Velour Gray.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Velour Gray.webp"
+                ]
+            },
+            {
+                "id": "603-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/603/603 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/603/603 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "604",
+        "name": "20x40 Self Adhesive Panel 604",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/604/604 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "604-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/604/604 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/604/604 White Gold.webp"
+                ]
+            },
+            {
+                "id": "604-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/604/604 Moocasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Moocasin Silver.webp"
+                ]
+            },
+            {
+                "id": "604-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/604/604 Chtuney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Chtuney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "604-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/604/604 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "604-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/604/604 Mint Crush Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Mint Crush Silver.webp"
+                ]
+            },
+            {
+                "id": "604-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/604/604 Almond Sand Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Almond Sand Silver.webp"
+                ]
+            },
+            {
+                "id": "604-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/604/604 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "604-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/604/604 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/604/604 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "605",
+        "name": "20x40 Self Adhesive Panel 605",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/605/605 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "605-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/605/605 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/605/605 White Gold.webp"
+                ]
+            },
+            {
+                "id": "605-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/605/605 Moccasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Moccasin Silver.webp"
+                ]
+            },
+            {
+                "id": "605-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/605/605 Chutney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Chutney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "605-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/605/605 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "605-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/605/605 Mint Crush Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Mint Crush Silver.webp"
+                ]
+            },
+            {
+                "id": "605-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/605/605 Almond Sand Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Almond Sand Silver.webp"
+                ]
+            },
+            {
+                "id": "605-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/605/605 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "605-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/605/605 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/605/605 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "606",
+        "name": "20x40 Self Adhesive Panel 606",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/606/606 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "606-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/606/606 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/606/606 White Gold.webp"
+                ]
+            },
+            {
+                "id": "606-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/606/606 Moccasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Moccasin Silver.webp"
+                ]
+            },
+            {
+                "id": "606-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/606/606 Chutney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Chutney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "606-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/606/606 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "606-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/606/606 Mint cush Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Mint cush Silver.webp"
+                ]
+            },
+            {
+                "id": "606-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/606/606 Almond sand Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Almond sand Silver.webp"
+                ]
+            },
+            {
+                "id": "606-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/606/606 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "606-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/606/606 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/606/606 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "607",
+        "name": "20x40 Self Adhesive Panel 607",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/607/607 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "607-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/607/607 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/607/607 White Gold.webp"
+                ]
+            },
+            {
+                "id": "607-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/607/607 Moccsin Silver.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Moccsin Silver.webp"
+                ]
+            },
+            {
+                "id": "607-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/607/607 Chutney Green.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Chutney Green.webp"
+                ]
+            },
+            {
+                "id": "607-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/607/607 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "607-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/607/607 Mint Crush Silver.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Mint Crush Silver.webp"
+                ]
+            },
+            {
+                "id": "607-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/607/607 Alomand Silver.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Alomand Silver.webp"
+                ]
+            },
+            {
+                "id": "607-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/607/607 Velor gray silver.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Velor gray silver.webp"
+                ]
+            },
+            {
+                "id": "607-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/607/607 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/607/607 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "608",
+        "name": "20x40 Self Adhesive Panel 608",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/608/608 White.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "608-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/608/608 White.webp",
+                "images": [
+                    "/productimages/20x40/608/608 White.webp"
+                ]
+            },
+            {
+                "id": "608-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/608/608 Moccasin.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Moccasin.webp"
+                ]
+            },
+            {
+                "id": "608-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/608/608 Chatny Green.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Chatny Green.webp"
+                ]
+            },
+            {
+                "id": "608-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/608/608 Steel.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Steel.webp"
+                ]
+            },
+            {
+                "id": "608-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/608/608 Mint Crush.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Mint Crush.webp"
+                ]
+            },
+            {
+                "id": "608-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/608/608 Almond Sand.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Almond Sand.webp"
+                ]
+            },
+            {
+                "id": "608-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/608/608 Velour Gray.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Velour Gray.webp"
+                ]
+            },
+            {
+                "id": "608-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/608/608 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/608/608 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "609",
+        "name": "20x40 Self Adhesive Panel 609",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/609/609 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "609-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/609/609 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/609/609 White Gold.webp"
+                ]
+            },
+            {
+                "id": "609-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/609/609 Moccasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Moccasin Silver.webp"
+                ]
+            },
+            {
+                "id": "609-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/609/609 Chutney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Chutney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "609-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/609/609 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "609-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/609/609 Mint Crush Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Mint Crush Silver.webp"
+                ]
+            },
+            {
+                "id": "609-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/609/609 Almond Sand Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Almond Sand Silver.webp"
+                ]
+            },
+            {
+                "id": "609-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/609/609 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "609-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/609/609 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/609/609 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "610",
+        "name": "20x40 Self Adhesive Panel 610",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/610/610 White Gold.webp",
+        "colorName": "White Gold",
+        "variants": [
+            {
+                "id": "610-1",
+                "colorName": "White Gold",
+                "image": "/productimages/20x40/610/610 White Gold.webp",
+                "images": [
+                    "/productimages/20x40/610/610 White Gold.webp"
+                ]
+            },
+            {
+                "id": "610-2",
+                "colorName": "Moccasin Silver",
+                "image": "/productimages/20x40/610/610 Moccasin Silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Moccasin Silver.webp"
+                ]
+            },
+            {
+                "id": "610-3",
+                "colorName": "Chutney Green Silver",
+                "image": "/productimages/20x40/610/610 Chutney Green Silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Chutney Green Silver.webp"
+                ]
+            },
+            {
+                "id": "610-4",
+                "colorName": "Steel Silver",
+                "image": "/productimages/20x40/610/610 Steel Silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Steel Silver.webp"
+                ]
+            },
+            {
+                "id": "610-5",
+                "colorName": "Mint Crush Silver",
+                "image": "/productimages/20x40/610/610 Mint Crush silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Mint Crush silver.webp"
+                ]
+            },
+            {
+                "id": "610-6",
+                "colorName": "Almond Sand Silver",
+                "image": "/productimages/20x40/610/610 Almond Silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Almond Silver.webp"
+                ]
+            },
+            {
+                "id": "610-7",
+                "colorName": "Velour Gray Silver",
+                "image": "/productimages/20x40/610/610 Velour Gray Silver.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Velour Gray Silver.webp"
+                ]
+            },
+            {
+                "id": "610-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/610/610 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/610/610 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "611",
+        "name": "20x40 Self Adhesive Panel 611",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/611/611 White.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "611-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/611/611 White.webp",
+                "images": [
+                    "/productimages/20x40/611/611 White.webp"
+                ]
+            },
+            {
+                "id": "611-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/611/611 Moccasin.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Moccasin.webp"
+                ]
+            },
+            {
+                "id": "611-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/611/611 Chatany Green.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Chatany Green.webp"
+                ]
+            },
+            {
+                "id": "611-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/611/611 Steel.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Steel.webp"
+                ]
+            },
+            {
+                "id": "611-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/611/611 mint crush.webp",
+                "images": [
+                    "/productimages/20x40/611/611 mint crush.webp"
+                ]
+            },
+            {
+                "id": "611-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/611/611 Almond sand.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Almond sand.webp"
+                ]
+            },
+            {
+                "id": "611-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/611/611 Velour gray.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Velour gray.webp"
+                ]
+            },
+            {
+                "id": "611-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/611/611 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/611/611 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "612",
+        "name": "20x40 Self Adhesive Panel 612",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/612/612 white mirror.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "612-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/612/612 white mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612 white mirror.webp"
+                ]
+            },
+            {
+                "id": "612-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/612/612 Moccasin gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612 Moccasin gold mirror.webp"
+                ]
+            },
+            {
+                "id": "612-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/612/612 Chutney Green gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612 Chutney Green gold mirror.webp"
+                ]
+            },
+            {
+                "id": "612-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/612/612 steel Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612 steel Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "612-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/612/604 Mint Crush Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/604 Mint Crush Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "612-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/612/612 almond sand Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612 almond sand Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "612-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/612/612  velour gray gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/612/612  velour gray gold mirror.webp"
+                ]
+            },
+            {
+                "id": "612-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/612/612 Antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/612/612 Antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "613",
+        "name": "20x40 Self Adhesive Panel 613",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/613/613 White Gold mirror.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "613-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/613/613 White Gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 White Gold mirror.webp"
+                ]
+            },
+            {
+                "id": "613-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/613/613 Moccasin Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Moccasin Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "613-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/613/613 Chtuney Green Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Chtuney Green Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "613-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/613/613 Steel gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Steel gold mirror.webp"
+                ]
+            },
+            {
+                "id": "613-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/613/613 Mint Crush Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Mint Crush Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "613-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/613/613 Almond Sand Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Almond Sand Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "613-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/613/613 Velour Gray Gold mirror.webp",
+                "images": [
+                    "/productimages/20x40/613/613 Velour Gray Gold mirror.webp"
+                ]
+            },
+            {
+                "id": "613-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/613/613 antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/613/613 antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "614",
+        "name": "20x40 Self Adhesive Panel 614",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/614/White mirror.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "614-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/614/White mirror.webp",
+                "images": [
+                    "/productimages/20x40/614/White mirror.webp"
+                ]
+            },
+            {
+                "id": "614-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/614/Moccsiin Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/614/Moccsiin Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "614-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/614/Chatney Green.webp",
+                "images": [
+                    "/productimages/20x40/614/Chatney Green.webp"
+                ]
+            },
+            {
+                "id": "614-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/614/Steel Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/614/Steel Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "614-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/614/Mint Crush.webp",
+                "images": [
+                    "/productimages/20x40/614/Mint Crush.webp"
+                ]
+            },
+            {
+                "id": "614-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/614/Almond Sand Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/614/Almond Sand Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "614-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/614/Velour Gray Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/614/Velour Gray Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "614-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/614/614 antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/614/614 antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "615",
+        "name": "20x40 Self Adhesive Panel 615",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/615/615 White Gold Mirror.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "615-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/615/615 White Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 White Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/615/615 Moccasin Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 Moccasin Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/615/615 Chatney Green Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 Chatney Green Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/615/615 Steel Gold Mirror .webp",
+                "images": [
+                    "/productimages/20x40/615/615 Steel Gold Mirror .webp"
+                ]
+            },
+            {
+                "id": "615-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/615/615 Mint Crush Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 Mint Crush Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/615/615 Almond Sand Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 Almond Sand Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/615/615 Velour Gray Gold Mirror.webp",
+                "images": [
+                    "/productimages/20x40/615/615 Velour Gray Gold Mirror.webp"
+                ]
+            },
+            {
+                "id": "615-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/615/615 antique Gold.webp",
+                "images": [
+                    "/productimages/20x40/615/615 antique Gold.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
+        ]
+    },
+    {
+        "id": "616",
+        "name": "20x40 Self Adhesive Panel 616",
+        "category": "large-format",
+        "priceRange": "",
+        "image": "/productimages/20x40/616/616 White.webp",
+        "colorName": "White",
+        "variants": [
+            {
+                "id": "616-1",
+                "colorName": "White",
+                "image": "/productimages/20x40/616/616 White.webp",
+                "images": [
+                    "/productimages/20x40/616/616 White.webp"
+                ]
+            },
+            {
+                "id": "616-2",
+                "colorName": "Moccasin",
+                "image": "/productimages/20x40/616/616 Moccasin.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Moccasin.webp"
+                ]
+            },
+            {
+                "id": "616-3",
+                "colorName": "Chutney Green",
+                "image": "/productimages/20x40/616/616 Chatney Green.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Chatney Green.webp"
+                ]
+            },
+            {
+                "id": "616-4",
+                "colorName": "Steel",
+                "image": "/productimages/20x40/616/616 Steel.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Steel.webp"
+                ]
+            },
+            {
+                "id": "616-5",
+                "colorName": "Mint Crush",
+                "image": "/productimages/20x40/616/616 Mint Crush.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Mint Crush.webp"
+                ]
+            },
+            {
+                "id": "616-6",
+                "colorName": "Almond Sand",
+                "image": "/productimages/20x40/616/616 Almond Sand.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Almond Sand.webp"
+                ]
+            },
+            {
+                "id": "616-7",
+                "colorName": "Velour Gray",
+                "image": "/productimages/20x40/616/616 Velour Gray.webp",
+                "images": [
+                    "/productimages/20x40/616/616 Velour Gray.webp"
+                ]
+            },
+            {
+                "id": "616-8",
+                "colorName": "Antique Gold",
+                "image": "/productimages/20x40/616/616.webp",
+                "images": [
+                    "/productimages/20x40/616/616.webp"
+                ]
+            }
+        ],
+        "description": "Grand scale self-adhesive panels for expansive feature walls. Peel, stick, and transform your space with premium 20x40 inch panels in stunning matte finishes.",
+        "features": [
+            "Lightweight",
+            "Moisture Proof",
+            "Easy Installation"
+        ],
+        "specs": {
+            "size": "20x40 Inch",
+            "thickness": "0.40mm",
+            "material": "PVC",
+            "finish": "Matte Finish",
+            "weight": "0.3kg/panel"
+        },
+        "applications": [
+            "Banquet Hall",
+            "Royal Bedroom",
+            "Living Area"
         ]
     }
 ]
