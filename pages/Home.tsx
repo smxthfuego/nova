@@ -88,8 +88,8 @@ const Home = () => {
             key={index}
             className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
           >
-            <div className="absolute inset-0 bg-black/50 z-10"></div>
-            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-black/60 z-10"></div>
+            <div className="absolute inset-0 bg-black/20 z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/50 z-10"></div>
             <img
               src={slide.image}
               alt={slide.title}
@@ -144,26 +144,27 @@ const Home = () => {
               </p>
             </div>
 
-            {/* CTAs */}
-            <div className="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6 w-full sm:w-auto">
-              <Link to="/products" className="group">
-                <div className="relative px-8 py-4 bg-accent overflow-hidden rounded-full transition-all duration-300 hover:shadow-[0_0_40px_rgba(75,153,173,0.6)] hover:scale-105">
-                  <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-                  <span className="relative flex items-center justify-center font-bold tracking-[0.15em] text-xs uppercase text-white">
-                    Explore Collections <ArrowRight size={16} className="ml-2 transition-transform group-hover:translate-x-1" />
-                  </span>
-                </div>
-              </Link>
-
-              <Link to="/dealers" className="group">
-                <div className="relative px-8 py-4 bg-transparent border border-white/30 overflow-hidden rounded-full transition-all duration-300 hover:bg-white hover:text-primary hover:border-white hover:scale-105 backdrop-blur-sm">
-                  <span className="relative flex items-center justify-center font-bold tracking-[0.15em] text-xs uppercase text-white group-hover:text-primary transition-colors">
-                    Become A Dealer
-                  </span>
-                </div>
-              </Link>
-            </div>
           </div>
+        </div>
+
+        {/* CTAs - Realigned to Bottom Right */}
+        <div className="absolute bottom-8 right-8 z-30 flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+          <Link to="/products" className="group">
+            <div className="relative px-6 py-3 bg-accent overflow-hidden rounded-full transition-all duration-300 hover:shadow-[0_0_30px_rgba(75,153,173,0.5)] hover:scale-105">
+              <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+              <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white">
+                Explore Collections <ArrowRight size={14} className="ml-2 transition-transform group-hover:translate-x-1" />
+              </span>
+            </div>
+          </Link>
+
+          <Link to="/dealers" className="group">
+            <div className="relative px-6 py-3 bg-transparent border border-white/40 overflow-hidden rounded-full transition-all duration-300 hover:bg-white hover:text-primary hover:border-white hover:scale-105 backdrop-blur-md">
+              <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white group-hover:text-primary transition-colors">
+                Dealer network
+              </span>
+            </div>
+          </Link>
         </div>
 
         {/* Scroll Indicator */}
@@ -315,13 +316,35 @@ const Home = () => {
 
           {/* Editorial Grid - Desktop */}
           <div className="hidden md:grid grid-cols-4 gap-6 lg:gap-10 items-center pb-4">
-            {PRODUCTS.slice(0, 4).map((product, idx) => {
-              const customTitles = [
-                "ceiling tiles",
-                "3d wall panels",
-                "self adhesive 3d wall panels",
-                "Jarokha"
+            {(() => {
+              const categoriesToFeature = [
+                '2x2-ceiling-tiles',
+                '3d-wall-panels',
+                'self-adhesive',
+                'jharukha'
               ];
+              
+              return categoriesToFeature.map((catId, idx) => {
+                const category = CATEGORIES.find(c => c.id === catId);
+                const categoryProducts = PRODUCTS.filter(p => p.category === catId);
+                // Use the category ID and date to pick a pseudo-random product that doesn't change every reload
+                const prodIndex = (catId.length + new Date().getDate()) % (categoryProducts.length || 1);
+                const product = categoryProducts[prodIndex] || categoryProducts[0];
+                
+                if (!product) return null;
+
+                const validVariants = (product.variants || []).filter(v => {
+                  const isMockup = v.colorName?.toLowerCase().includes('mockup') || 
+                                  v.colorName === '' || 
+                                  v.colorName === '400' || 
+                                  v.colorName?.toLowerCase() === product.id.toLowerCase();
+                  return !isMockup;
+                });
+
+                const varietyIndex = product.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % (validVariants.length || 1);
+                const defaultVariant = validVariants[varietyIndex] || validVariants[0];
+                const displayImage = defaultVariant?.image || product.image;
+
               return (
                 <motion.div
                   key={product.id}
@@ -334,15 +357,15 @@ const Home = () => {
                   <Link to={`/products/${product.slug}`} className="block">
                     <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F8F8F8] border border-gray-100 luxury-shadow mb-5 flex items-center justify-center">
                       <img
-                        src={product.image}
+                        src={displayImage}
                         alt={product.name}
                         className="w-full h-full object-contain p-4 transform transition-transform duration-700 ease-out group-hover:scale-105"
                       />
                     </div>
-                    
+
                     <div className="px-1 text-center">
-                      <h3 className="text-base lg:text-lg font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
-                        {customTitles[idx]}
+                      <h3 className="text-sm lg:text-base font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
+                        {category?.title}
                       </h3>
                       <div className="mt-4 flex justify-center">
                         <div className="w-8 h-[1px] bg-accent/30 group-hover:w-16 group-hover:bg-accent transition-all duration-700"></div>
@@ -351,45 +374,68 @@ const Home = () => {
                   </Link>
                 </motion.div>
               );
-            })}
+              }).filter(Boolean);
+            })()}
           </div>
 
           {/* Swipable Luxury Panels - Mobile */}
           <div className="md:hidden">
             <div className="luxury-scroll -mx-6 px-6 gap-4 pb-12">
-              {PRODUCTS.slice(0, 4).map((product, idx) => {
-                const customTitles = [
-                  "ceiling tiles",
-                  "3d wall panels",
-                  "self adhesive 3d wall panels",
-                  "Jarokha"
+              {(() => {
+                const categoriesToFeature = [
+                  '2x2-ceiling-tiles',
+                  '3d-wall-panels',
+                  'self-adhesive',
+                  'jharukha'
                 ];
-                return (
-                  <motion.div
-                    key={product.id}
-                    initial={{ opacity: 0, scale: 0.98, x: 20 }}
-                    whileInView={{ opacity: 1, scale: 1, x: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 1, delay: idx * 0.1 }}
-                    className="luxury-scroll-item w-[75%] group"
-                  >
-                    <Link to={`/products/${product.slug}`} className="block">
-                      <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F8F8F8] border border-gray-100 luxury-shadow mb-4 flex items-center justify-center">
-                        <img
-                          src={product.image}
-                          alt={product.name}
-                          className="w-full h-full object-contain p-4"
-                        />
-                      </div>
-                      <div className="px-1 text-center">
-                        <h3 className="text-sm font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
-                          {customTitles[idx]}
-                        </h3>
-                      </div>
-                    </Link>
-                  </motion.div>
-                );
-              })}
+                
+                return categoriesToFeature.map((catId, idx) => {
+                  const category = CATEGORIES.find(c => c.id === catId);
+                  const categoryProducts = PRODUCTS.filter(p => p.category === catId);
+                  const prodIndex = (catId.length + new Date().getDate()) % (categoryProducts.length || 1);
+                  const product = categoryProducts[prodIndex] || categoryProducts[0];
+                  
+                  if (!product) return null;
+
+                  const validVariants = (product.variants || []).filter(v => {
+                    const isMockup = v.colorName?.toLowerCase().includes('mockup') || 
+                                    v.colorName === '' || 
+                                    v.colorName === '400' || 
+                                    v.colorName?.toLowerCase() === product.id.toLowerCase();
+                    return !isMockup;
+                  });
+
+                  const varietyIndex = product.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % (validVariants.length || 1);
+                  const defaultVariant = validVariants[varietyIndex] || validVariants[0];
+                  const displayImage = defaultVariant?.image || product.image;
+
+                  return (
+                    <motion.div
+                      key={product.id}
+                      initial={{ opacity: 0, scale: 0.98, x: 20 }}
+                      whileInView={{ opacity: 1, scale: 1, x: 0 }}
+                      viewport={{ once: true }}
+                      transition={{ duration: 1, delay: idx * 0.1 }}
+                      className="luxury-scroll-item w-[75%] group"
+                    >
+                      <Link to={`/products/${product.slug}`} className="block">
+                        <div className="relative aspect-square overflow-hidden rounded-2xl bg-[#F8F8F8] border border-gray-100 luxury-shadow mb-4 flex items-center justify-center">
+                          <img
+                            src={displayImage}
+                            alt={product.name}
+                            className="w-full h-full object-contain p-4"
+                          />
+                        </div>
+                        <div className="px-1 text-center">
+                          <h3 className="text-[10px] font-bold text-primary uppercase tracking-[0.2em] group-hover:text-accent transition-colors duration-500">
+                            {category?.title}
+                          </h3>
+                        </div>
+                      </Link>
+                    </motion.div>
+                  );
+                }).filter(Boolean);
+              })()}
             </div>
           </div>
         </div>
@@ -414,8 +460,8 @@ const Home = () => {
               { name: 'Film Sets', image: '/FilmSets.webp' },
               { name: 'Events', image: '/Events.webp' }
             ].map((app, idx) => (
-              <Link 
-                key={idx} 
+              <Link
+                key={idx}
                 to={`/products?apps=${encodeURIComponent(app.name)}`}
                 className="bg-white border border-gray-100 p-2 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-500 rounded-3xl group shadow-sm overflow-hidden"
               >
@@ -601,9 +647,9 @@ const Home = () => {
                 className="group flex flex-col items-center w-24 md:w-36"
               >
                 <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border border-gray-100">
-                  <img 
-                    src={item.image} 
-                    alt={item.name} 
+                  <img
+                    src={item.image}
+                    alt={item.name}
                     className="w-full h-full object-cover"
                   />
                   {/* Subtle overlay */}
@@ -649,7 +695,7 @@ const Home = () => {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent group-hover:from-black/50 transition-all duration-500" />
                 {/* YouTube Shorts branding badge */}
                 <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1">
-                  <svg viewBox="0 0 24 24" className="w-3 h-3 fill-red-500" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z"/><polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="white"/></svg>
+                  <svg viewBox="0 0 24 24" className="w-3 h-3 fill-red-500" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z" /><polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="white" /></svg>
                   <span className="text-white text-[9px] font-bold tracking-wide">Shorts</span>
                 </div>
                 {/* Play button */}
@@ -697,7 +743,7 @@ const Home = () => {
               aria-label="Close video"
             >
               <span>Close</span>
-              <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
             </button>
             {/* 9:16 Shorts iframe */}
             <div className="relative aspect-[9/16] w-full rounded-2xl overflow-hidden shadow-2xl border border-white/10">

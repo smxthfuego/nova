@@ -15,11 +15,16 @@ export const CATEGORIES: Category[] = [
     image: '/categoriesimg/DecorativeWall.png',
   },
   {
-    id: 'wall-panels',
-    title: 'Decorative Wall Panels',
-    description: 'Elegant wall panels that add texture and depth to any room. Perfect for accent walls and feature areas.',
-    image: '/categoriesimg/DecorativeWall.png',
-    hideFromSidebar: true,
+    id: 'self-adhesive',
+    title: 'Self Adhesive 3D Wall Panels',
+    description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.',
+    image: '/categoriesimg/Self-adhesive3DWallPAnels.png',
+  },
+  {
+    id: 'large-format',
+    title: '20x40 Inch Self Adhesive Panels',
+    description: 'Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.',
+    image: '/categoriesimg/20x40.png',
   },
   {
     id: '3d-wall-panels',
@@ -28,20 +33,8 @@ export const CATEGORIES: Category[] = [
     image: '/categoriesimg/3DWallPanels.png',
   },
   {
-    id: 'self-adhesive',
-    title: 'Self Adhesive 3D Wall Panels',
-    description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.',
-    image: '/categoriesimg/Self-adhesive3DWallPAnels.png',
-  },
-  {
-    id: 'large-format',
-    title: '20x40 Inch Panels',
-    description: 'Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.',
-    image: '/categoriesimg/20x40.png',
-  },
-  {
     id: 'jharukha',
-    title: 'Jharukha Panels',
+    title: 'Jharokha Panels',
     description: 'Traditional Indian jharukha-inspired decorative panels. Bring heritage elegance to modern spaces.',
     image: '/categoriesimg/jharukhapanels.png',
   },
@@ -56,7 +49,6 @@ export const CATEGORIES: Category[] = [
     title: 'Accessories',
     description: 'Structural louvered panels designed for superior depth, acoustic precision, and architectural elegance in modern interiors.',
     image: '/categoriesimg/wallartdecor.png',
-    hideFromHome: true,
   },
 ];
 
