@@ -9,6 +9,7 @@ import Contact from './pages/Contact';
 import Projects from './pages/Projects';
 import Installation from './pages/Installation';
 import Blog from './pages/Blog';
+import BlogDetail from './pages/BlogDetail';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -35,7 +36,7 @@ const RedirectOldHashRoutes = () => {
 
 const App: React.FC = () => {
   return (
-    <Router future={{ v7_startTransition: true }}>
+    <Router>
       <RedirectOldHashRoutes />
       <ScrollToTop />
       <Routes>
@@ -48,6 +49,7 @@ const App: React.FC = () => {
         <Route path="/projects" element={<Projects />} />
         <Route path="/installation" element={<Installation />} />
         <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogDetail />} />
       </Routes>
     </Router>
   );

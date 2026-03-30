@@ -7,6 +7,7 @@ import { CATEGORIES, PRODUCTS, TESTIMONIALS } from '../data';
 import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight, Feather, Users } from 'lucide-react';
 import { motion } from 'motion/react';
 import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
+import { Helmet } from 'react-helmet-async';
 
 // Hero slider images
 const HERO_SLIDES = [
@@ -74,6 +75,12 @@ const Home = () => {
 
   return (
     <Layout>
+      <Helmet>
+        <title>Nova Decorative | India's Leading 3D Wall Panels & Ceiling Tiles Manufacturer</title>
+        <meta name="description" content="Elevate your interiors with Nova Decorative. Premium 3D wall panels, 20x20 self-adhesive panels, and designer ceiling tiles. High-quality architectural surfaces for home and office." />
+        <meta name="keywords" content="nova decorative, 3d wall panels india, self adhesive wall panels, decorative ceiling tiles, charcoal louvers, interior design india, wall decor store" />
+        <link rel="canonical" href="https://nova-decorative.com/" />
+      </Helmet>
       {/* Hero Section with Slider - Full Viewport */}
       <section className="snap-section-hero relative bg-primary overflow-hidden h-screen flex items-center justify-center">
         {/* Slider Images */}

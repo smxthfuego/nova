@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, useLocation } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { PRODUCTS } from '../data';
@@ -19,10 +19,15 @@ import {
   ArrowRight,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Helmet } from 'react-helmet-async';
 import WhatsAppButton from '../components/WhatsAppButton';
 
 const ProductDetail = () => {
   const { slug } = useParams<{ slug: string }>();
+  const location = useLocation();
+  const searchParams = new URLSearchParams(location.search);
+  const initialColor = searchParams.get('color');
+
   const product = PRODUCTS.find(p => p.slug === slug);
   const [activeImage, setActiveImage] = useState('');
   const [activeColorName, setActiveColorName] = useState('');
@@ -30,21 +35,25 @@ const ProductDetail = () => {
   const [calcWidth, setCalcWidth] = useState('');
   const [calcHeight, setCalcHeight] = useState('');
 
-  useEffect(() => {
-    if (product) {
-      document.title = `${product.name} | Nova Decorative - Premium Interior Panels`;
-    }
-  }, [product]);
 
   useEffect(() => {
     if (product) {
-      setActiveImage(product.image);
-      setActiveColorName(product.colorName || 'Default');
-      // Set initial variant images
-      const initialVariant = product.variants?.find(v => v.image === product.image);
-      setActiveVariantImages(initialVariant?.images || []);
+      const variantToSet = initialColor 
+        ? product.variants?.find(v => v.colorName === initialColor)
+        : null;
+
+      if (variantToSet) {
+        setActiveImage(variantToSet.image);
+        setActiveColorName(variantToSet.colorName);
+        setActiveVariantImages(variantToSet.images || []);
+      } else {
+        setActiveImage(product.image);
+        setActiveColorName(product.colorName || 'Default');
+        const initialVariant = product.variants?.find(v => v.image === product.image);
+        setActiveVariantImages(initialVariant?.images || []);
+      }
     }
-  }, [product]);
+  }, [product, initialColor]);
 
   if (!product) {
     return (
@@ -107,20 +116,24 @@ const ProductDetail = () => {
 
   return (
     <div className="min-h-screen w-full bg-white flex flex-col">
+      <Helmet>
+        <title>{`${product.name}${activeColorName !== 'Default' ? ` - ${activeColorName}` : ''} | Nova Decorative`}</title>
+        <meta name="description" content={`Premium ${product.name} in ${activeColorName} color. ${product.description.substring(0, 150)}... Perfect for luxury interiors.`} />
+        <meta name="keywords" content={`${product.name}, ${activeColorName}, wall panels, luxury decor, interior design`} />
+      </Helmet>
       <Navbar />
       <div className="h-[70px] lg:h-[88px] w-full flex-shrink-0" />
 
       {/* ── HERO: Split Layout ── */}
       <section className="relative w-full border-b border-gray-100">
         {/* ── BACK BUTTON (Absolute positioned) ── */}
-        <Link
-          to={`/products?category=${product.category}`}
-          state={{ scrollToTop: true }}
+        <button
+          onClick={() => window.history.back()}
           className="absolute top-6 left-6 lg:left-20 z-20 inline-flex items-center gap-2 text-sm font-medium text-secondary/70 hover:text-primary transition-colors duration-200 group"
         >
           <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform duration-200" />
           <span>Back to Products</span>
-        </Link>
+        </button>
         
         {/* Split Background (Now consistent white) */}
         <div className="absolute inset-y-0 left-0 w-1/2 bg-white z-0 hidden lg:block" />

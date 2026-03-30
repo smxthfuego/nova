@@ -3,65 +3,8 @@ import { Layout } from '../components/Layout';
 import { Calendar, Clock, ArrowRight, Search, X } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
-// Sample blog posts data
-const BLOG_POSTS = [
-    {
-        id: 1,
-        title: '5 Trending Ceiling Tile Designs for Modern Homes',
-        excerpt: 'Discover the latest trends in ceiling tile designs that are transforming contemporary living spaces. From geometric patterns to minimalist aesthetics.',
-        image: 'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=800&auto=format&fit=crop',
-        category: 'Design Trends',
-        date: '2026-01-15',
-        readTime: '5 min read',
-    },
-    {
-        id: 2,
-        title: 'How to Choose the Right 3D Wall Panels for Your Space',
-        excerpt: 'A comprehensive guide to selecting 3D wall panels that complement your interior design style, room size, and lighting conditions.',
-        image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop',
-        category: 'Buying Guide',
-        date: '2026-01-10',
-        readTime: '7 min read',
-    },
-    {
-        id: 3,
-        title: 'DIY Installation Tips for 20x20 Inch Self Adhesive Wall Panels',
-        excerpt: 'Master the art of installing self-adhesive wall panels with our expert tips. Avoid common mistakes and achieve professional results.',
-        image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop',
-        category: 'Installation',
-        date: '2026-01-05',
-        readTime: '6 min read',
-    },
-    {
-        id: 4,
-        title: 'Commercial Spaces: Transforming Office Interiors',
-        excerpt: 'Explore how decorative panels can enhance productivity and aesthetics in commercial environments. Case studies from leading businesses.',
-        image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=800&auto=format&fit=crop',
-        category: 'Commercial',
-        date: '2025-12-28',
-        readTime: '8 min read',
-    },
-    {
-        id: 5,
-        title: 'Sustainability in Decorative Materials',
-        excerpt: 'Learn about eco-friendly materials and sustainable manufacturing practices in the decorative surfaces industry.',
-        image: 'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?q=80&w=800&auto=format&fit=crop',
-        category: 'Sustainability',
-        date: '2025-12-20',
-        readTime: '4 min read',
-    },
-    {
-        id: 6,
-        title: 'Photobooth Backdrops: Creating Stunning Setups',
-        excerpt: 'How decorative panels are revolutionizing photobooth designs for events, weddings, and commercial photography.',
-        image: 'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=800&auto=format&fit=crop',
-        category: 'Creative Ideas',
-        date: '2025-12-15',
-        readTime: '5 min read',
-    },
-];
-
-const CATEGORIES = ['All', 'Design Trends', 'Buying Guide', 'Installation', 'Commercial', 'Sustainability', 'Creative Ideas'];
+import { BLOG_POSTS, BLOG_CATEGORIES as CATEGORIES } from '../src/data/blogs';
+import { useSearchParams } from 'react-router-dom';
 
 const Blog = () => {
     const [searchQuery, setSearchQuery] = useState('');
@@ -168,24 +111,28 @@ const Blog = () => {
                         {filteredPosts.map((post) => (
                             <article
                                 key={post.id}
-                                className="group bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                                className="group bg-white rounded-[3rem] overflow-hidden border border-black/5 shadow-sm hover:shadow-2xl transition-all duration-500 hover:-translate-y-2 flex flex-col"
                             >
-                                <div className="aspect-[16/10] overflow-hidden">
-                                    <img
-                                        src={post.image}
-                                        alt={post.title}
-                                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                                    />
-                                </div>
+                                <Link to={`/blog/${post.slug}`} className="aspect-video overflow-hidden block bg-white flex items-center justify-center p-4">
+                                    <div className="w-full h-full rounded-[2rem] overflow-hidden bg-gray-50/50 flex items-center justify-center border border-black/5 shadow-inner">
+                                        <img
+                                            src={post.image}
+                                            alt={post.title}
+                                            className="max-h-[85%] max-w-[85%] object-contain transition-transform duration-700 group-hover:scale-110"
+                                        />
+                                    </div>
+                                </Link>
                                 <div className="p-6">
                                     <div className="flex items-center gap-4 mb-4">
                                         <span className="px-3 py-1 bg-accent/10 text-accent text-[10px] font-bold uppercase tracking-wider rounded-full">
                                             {post.category}
                                         </span>
                                     </div>
-                                    <h2 className="text-lg font-medium text-primary mb-3 group-hover:text-accent transition-colors line-clamp-2">
-                                        {post.title}
-                                    </h2>
+                                    <Link to={`/blog/${post.slug}`} className="block">
+                                        <h2 className="text-lg font-medium text-primary mb-3 group-hover:text-accent transition-colors line-clamp-2">
+                                            {post.title}
+                                        </h2>
+                                    </Link>
                                     <p className="text-secondary text-sm leading-relaxed mb-4 line-clamp-3">
                                         {post.excerpt}
                                     </p>
@@ -200,9 +147,11 @@ const Blog = () => {
                                                 {post.readTime}
                                             </span>
                                         </div>
-                                        <span className="text-accent text-xs font-bold uppercase tracking-wide flex items-center gap-1 group-hover:gap-2 transition-all">
-                                            Read <ArrowRight className="w-3.5 h-3.5" />
-                                        </span>
+                                        <Link to={`/blog/${post.slug}`}>
+                                            <span className="text-accent text-xs font-bold uppercase tracking-wide flex items-center gap-1 group-hover:gap-2 transition-all cursor-pointer">
+                                                Read <ArrowRight className="w-3.5 h-3.5" />
+                                            </span>
+                                        </Link>
                                     </div>
                                 </div>
                             </article>

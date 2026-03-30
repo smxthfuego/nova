@@ -4,8 +4,8 @@
     --font-gilmer: 'Gilmer', 'Outfit', 'Inter', sans-serif !important;
 }
 
-/* Force Gilmer on everything */
-* {
+/* Force Gilmer on everything EXCEPT where specific fonts are requested */
+*:not(.font-headline):not(.font-body):not(.font-headline *):not(.font-body *) {
     font-family: 'Gilmer', sans-serif !important;
 }
 
@@ -23,22 +23,22 @@ body {
 }
 
 /* Headings: "more weight but not bold" -> Increased to 600 + subtle shadow for "meat" */
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-.text-4xl,
-.text-5xl,
-.text-6xl,
-.text-7xl,
-.text-8xl,
+h1:not(.font-headline),
+h2:not(.font-headline),
+h3:not(.font-headline),
+h4:not(.font-headline),
+h5:not(.font-headline),
+h6:not(.font-headline),
+.text-4xl:not(.font-headline),
+.text-5xl:not(.font-headline),
+.text-6xl:not(.font-headline),
+.text-7xl:not(.font-headline),
+.text-8xl:not(.font-headline),
 .hero-title,
 .product-card-title,
-.font-serif,
-.font-bold,
-.font-semibold {
+.font-serif:not(.font-headline),
+.font-bold:not(.font-headline),
+.font-semibold:not(.font-headline) {
     font-family: var(--font-gilmer) !important;
     font-weight: 900 !important;
     /* Maximum boldness */

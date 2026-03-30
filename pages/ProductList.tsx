@@ -3,18 +3,81 @@ import { useSearchParams, Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { PRODUCTS, CATEGORIES } from '../data';
 import { Filter, ArrowRight, Search, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Helmet } from 'react-helmet-async';
 
 const PRODUCTS_PER_PAGE = 12;
 
 const ProductList = () => {
   const [searchParams, setSearchParams] = useSearchParams();
   const selectedCategory = searchParams.get('category') || 'all';
-  const [searchQuery, setSearchQuery] = useState('');
+  const searchQuery = searchParams.get('q') || '';
+  const selectedColors = useMemo(() => searchParams.get('colors')?.split(',') || [], [searchParams]);
+  const selectedSizes = useMemo(() => searchParams.get('sizes')?.split(',') || [], [searchParams]);
+  const selectedApps = useMemo(() => searchParams.get('apps')?.split(',') || [], [searchParams]);
+
   const [showFilters, setShowFilters] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
 
-  const setSelectedCategory = (cat: string) => {
+  // Correctly extract unique filter options based on the available products in the current category
+  const filterCriteria = useMemo(() => {
+    const productsInCat = selectedCategory === 'all' 
+      ? PRODUCTS 
+      : PRODUCTS.filter(p => p.category === selectedCategory);
+
+    const colors = new Set<string>();
+    const sizes = new Set<string>();
+    const apps = new Set<string>();
+
+    productsInCat.forEach(p => {
+      if (p.specs?.size) sizes.add(p.specs.size);
+      if (p.applications) p.applications.forEach(a => apps.add(a));
+      if (p.variants) {
+        p.variants.forEach(v => {
+          if (v.colorName) colors.add(v.colorName);
+        });
+      } else if (p.colorName) {
+        colors.add(p.colorName);
+      }
+    });
+
+    return {
+      colors: Array.from(colors).sort(),
+      sizes: Array.from(sizes).sort(),
+      apps: Array.from(apps).sort(),
+    };
+  }, [selectedCategory]);
+
+  const updateFilters = (key: string, values: string[]) => {
     const newParams = new URLSearchParams(searchParams);
+    if (values.length > 0) {
+      newParams.set(key, values.join(','));
+    } else {
+      newParams.delete(key);
+    }
+    setSearchParams(newParams);
+  };
+
+  const toggleFilter = (list: string[], key: string, item: string) => {
+    if (list.includes(item)) {
+      updateFilters(key, list.filter(i => i !== item));
+    } else {
+      updateFilters(key, [...list, item]);
+    }
+  };
+
+  const setSearchQuery = (q: string) => {
+    const newParams = new URLSearchParams(searchParams);
+    if (q) {
+      newParams.set('q', q);
+    } else {
+      newParams.delete('q');
+    }
+    setSearchParams(newParams);
+  };
+
+  const setSelectedCategory = (cat: string) => {
+    const newParams = new URLSearchParams(); // Reset all other filters when changing category majorly? 
+    // Or just change category and keep others? User said "UX is hard". Usually changing category might reset others.
     if (cat === 'all') {
       newParams.delete('category');
     } else {
@@ -23,10 +86,10 @@ const ProductList = () => {
     setSearchParams(newParams);
   };
 
-  // Reset page when category or search changes
+  // Reset page when criteria change
   React.useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedApps]);
 
   // Derived state for filtering
   const filteredProducts = useMemo(() => {
@@ -46,14 +109,41 @@ const ProductList = () => {
       );
     }
 
+    // Filter by Colors
+    if (selectedColors.length > 0) {
+      result = result.filter(p => {
+        const productColors = p.variants 
+          ? p.variants.map(v => v.colorName) 
+          : [p.colorName];
+        return selectedColors.some(sc => productColors.includes(sc));
+      });
+    }
+
+    // Filter by Sizes
+    if (selectedSizes.length > 0) {
+      result = result.filter(p => selectedSizes.includes(p.specs?.size));
+    }
+
+    // Filter by Applications
+    if (selectedApps.length > 0) {
+      result = result.filter(p => 
+        p.applications && selectedApps.some(sa => p.applications.includes(sa))
+      );
+    }
+
     return result;
-  }, [selectedCategory, searchQuery]);
+  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedApps]);
 
   const totalVariantCount = useMemo(() => {
     const uniqueImages = new Set<string>();
     filteredProducts.forEach(p => {
       if (p.variants) {
-        p.variants.forEach(v => {
+        // If color filter is active, only count variants that match selected colors
+        const variantsToCount = selectedColors.length > 0
+          ? p.variants.filter(v => selectedColors.includes(v.colorName))
+          : p.variants;
+
+        variantsToCount.forEach(v => {
           if (v.image) uniqueImages.add(v.image);
           if (v.images) v.images.forEach(img => uniqueImages.add(img));
         });
@@ -62,7 +152,7 @@ const ProductList = () => {
       }
     });
     return uniqueImages.size;
-  }, [filteredProducts]);
+  }, [filteredProducts, selectedColors]);
 
   const totalPages = Math.ceil(filteredProducts.length / PRODUCTS_PER_PAGE);
   const paginatedProducts = useMemo(() => {
@@ -74,8 +164,17 @@ const ProductList = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const currentCategoryTitle = selectedCategory === 'all' 
+    ? 'All Collections' 
+    : CATEGORIES.find(c => c.id === selectedCategory)?.title || 'Products';
+
   return (
     <Layout>
+      <Helmet>
+        <title>{`${currentCategoryTitle} | Premium Decorative Wall Panels & Ceiling Tiles`}</title>
+        <meta name="description" content={`Explore our ${currentCategoryTitle.toLowerCase()} featuring luxury 3D wall panels, charcoal louvers, and self-adhesive surfaces. Perfect for premium home and office interiors.`} />
+        <meta name="keywords" content="decorative wall panels, luxury home decor, 3d wall panels india, ceiling tile designs, charcoal louvers, interior design surfaces" />
+      </Helmet>
       {/* Hero Section - Immersive Full Viewport */}
       <section className="relative h-screen min-h-[600px] w-full flex items-center justify-center overflow-hidden">
         {/* Background Image Layer */}
@@ -136,20 +235,34 @@ const ProductList = () => {
                   <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400" size={16} />
                 </div>
 
-                <div className="mb-6">
-                  <h3 className="font-bold text-xs uppercase tracking-widest mb-4 border-b border-gray-100 pb-2 text-primary">Category</h3>
-                  <div className="space-y-2">
+                {/* Clear All Header */}
+                <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
+                  <h3 className="font-bold text-[10px] uppercase tracking-[0.2em] text-secondary">Filters</h3>
+                  {(selectedColors.length > 0 || selectedSizes.length > 0 || selectedApps.length > 0 || searchQuery) && (
+                    <button 
+                      onClick={() => setSearchParams({ category: selectedCategory === 'all' ? '' : selectedCategory })}
+                      className="text-[10px] font-bold text-accent hover:underline uppercase tracking-tighter"
+                    >
+                      Reset All
+                    </button>
+                  )}
+                </div>
+
+                {/* Categories - Quick Switching */}
+                <div className="mb-8">
+                  <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">Collections</h4>
+                  <div className="flex flex-wrap gap-2">
                     <button
                       onClick={() => setSelectedCategory('all')}
-                      className={`block text-sm w-full text-left py-2 px-3 rounded-lg transition-colors ${selectedCategory === 'all' ? 'bg-gray-50 text-primary font-bold' : 'text-secondary hover:bg-gray-50'}`}
+                      className={`px-3 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider transition-all border ${selectedCategory === 'all' ? 'bg-primary text-white border-primary shadow-md' : 'text-secondary border-gray-100 hover:border-gray-200 bg-white'}`}
                     >
-                      All Products
+                      All
                     </button>
                     {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
                       <button
                         key={cat.id}
                         onClick={() => setSelectedCategory(cat.id)}
-                        className={`block text-sm w-full text-left py-2 px-3 rounded-lg transition-colors ${selectedCategory === cat.id ? 'bg-gray-50 text-primary font-bold' : 'text-secondary hover:bg-gray-50'}`}
+                        className={`px-3 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-wider transition-all border ${selectedCategory === cat.id ? 'bg-primary text-white border-primary shadow-md' : 'text-secondary border-gray-100 hover:border-gray-200 bg-white'}`}
                       >
                         {cat.title}
                       </button>
@@ -157,24 +270,65 @@ const ProductList = () => {
                   </div>
                 </div>
 
-                {/* Mock Filters for demonstration */}
-                <div>
-                  <h3 className="font-bold text-xs uppercase tracking-widest mb-4 border-b border-gray-100 pb-2 text-primary">Application</h3>
-                  <div className="space-y-2 text-sm text-secondary">
-                    <label className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
-                      <input type="checkbox" className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" />
-                      <span>Residential</span>
-                    </label>
-                    <label className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
-                      <input type="checkbox" className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" />
-                      <span>Commercial</span>
-                    </label>
-                    <label className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
-                      <input type="checkbox" className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" />
-                      <span>Hospitality</span>
-                    </label>
+                {/* Size Filters */}
+                {filterCriteria.sizes.length > 0 && (
+                  <div className="mb-8">
+                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Size</h4>
+                    <div className="space-y-1 text-sm text-secondary">
+                      {filterCriteria.sizes.map(size => (
+                        <label key={size} className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
+                          <input 
+                            type="checkbox" 
+                            checked={selectedSizes.includes(size)}
+                            onChange={() => toggleFilter(selectedSizes, 'sizes', size)}
+                            className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" 
+                          />
+                          <span className="text-xs">{size}</span>
+                        </label>
+                      ))}
+                    </div>
                   </div>
-                </div>
+                )}
+
+                {/* Application Filters */}
+                {filterCriteria.apps.length > 0 && (
+                  <div className="mb-8">
+                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Application</h4>
+                    <div className="space-y-1 text-sm text-secondary">
+                      {filterCriteria.apps.map(app => (
+                        <label key={app} className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
+                          <input 
+                            type="checkbox" 
+                            checked={selectedApps.includes(app)}
+                            onChange={() => toggleFilter(selectedApps, 'apps', app)}
+                            className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" 
+                          />
+                          <span className="text-xs">{app}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
+                {/* Color Filters */}
+                {filterCriteria.colors.length > 0 && (
+                  <div className="mb-4">
+                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Colour</h4>
+                    <div className="space-y-1 text-sm text-secondary max-h-48 overflow-y-auto pr-2 custom-scrollbar border-y border-gray-50 py-2">
+                      {filterCriteria.colors.map(color => (
+                        <label key={color} className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
+                          <input 
+                            type="checkbox" 
+                            checked={selectedColors.includes(color)}
+                            onChange={() => toggleFilter(selectedColors, 'colors', color)}
+                            className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" 
+                          />
+                          <span className="text-xs line-clamp-1">{color}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             </aside>
 
@@ -196,27 +350,44 @@ const ProductList = () => {
               {filteredProducts.length > 0 ? (
                 <>
                   <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-                    {paginatedProducts.map(product => (
-                      <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
-                        <Link to={`/products/${product.slug}`} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
-                          <img
-                            src={product.image}
-                            alt={product.name}
-                            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                          />
-                          {/* Glassmorphism Overlay */}
-                          <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
-                            <div className="px-5 py-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
-                              <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View</span>
-                            </div>
-                          </div>
-                        </Link>
+                    {paginatedProducts.map(product => {
+                      // Determine which variant/image to show based on selected colors
+                      const matchedVariant = selectedColors.length > 0 
+                        ? (product.variants?.find(v => selectedColors.includes(v.colorName)) || null)
+                        : null;
+                      
+                      const displayImage = matchedVariant?.image || product.image;
+                      const displayColor = matchedVariant?.colorName || product.colorName;
+                      const detailUrl = matchedVariant 
+                        ? `/products/${product.slug}?color=${encodeURIComponent(matchedVariant.colorName)}`
+                        : `/products/${product.slug}`;
 
-                        <div className="px-3 pb-2 pt-4 flex flex-col flex-grow">
-                          <div className="mb-4">
-                            <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
-                            <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
-                          </div>
+                      return (
+                        <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
+                          <Link to={detailUrl} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
+                            <img
+                              src={displayImage}
+                              alt={product.name}
+                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                            />
+                            {/* Glassmorphism Overlay */}
+                            <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                              <div className="px-5 py-2.5 bg-white/90 backdrop-blur-md rounded-full shadow-lg transform translate-y-4 group-hover:translate-y-0 transition-all duration-300">
+                                <span className="text-[10px] font-bold uppercase tracking-widest text-primary">View</span>
+                              </div>
+                            </div>
+                          </Link>
+
+                          <div className="px-3 pb-2 pt-4 flex flex-col flex-grow">
+                            <div className="mb-4">
+                              <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
+                              <div className="flex items-center justify-between">
+                                <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
+                                {displayColor && (
+                                  <span className="text-[9px] text-accent font-medium italic">{displayColor}</span>
+                                )}
+                              </div>
+                            </div>
 
                           <div className="mt-auto">
                             <a
@@ -228,9 +399,10 @@ const ProductList = () => {
                               Enquire
                             </a>
                           </div>
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      );
+                    })}
                   </div>
 
                   {/* Pagination Controls */}
