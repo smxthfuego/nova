@@ -63,12 +63,37 @@ const ProductDetail = () => {
     );
   }
 
-  const galleryImages = product.variants?.length
-    ? product.variants
+  const isMockupImage = (img: string, color?: string) => {
+    if (!img) return false;
+    const fileName = img.split('/').pop()?.toLowerCase() || '';
+    const colorNameLower = (color || '').toLowerCase().trim();
+    const id = product.id.toLowerCase();
+    return (
+      fileName.includes('mockup') || 
+      fileName.includes('mock up') || 
+      colorNameLower.includes('mockup') ||
+      colorNameLower === '' ||
+      colorNameLower === '400' || 
+      colorNameLower === id ||
+      fileName === `${id}.webp` ||
+      fileName === `${id}.png` ||
+      fileName === `${id}.jpg` ||
+      fileName === `${id}.jpeg`
+    );
+  };
+
+  const galleryImages = (product.variants || []).filter(v => !isMockupImage(v.image, v.colorName));
+  const mockupGalleryImages = [
+    ...(product.variants || []).filter(v => isMockupImage(v.image, v.colorName)).map(v => v.image),
+    ...(product.extraImages || [])
+  ];
+
+  const thumbnails = galleryImages.length > 0
+    ? galleryImages
     : [{ id: '1', colorName: product.colorName || 'Default', image: product.image }];
 
-  const thumbnails = galleryImages.slice(0, 3);
-  const remaining = galleryImages.length - 3;
+  const thumbnailsCount = galleryImages.length;
+  const remaining = thumbnailsCount > 3 ? thumbnailsCount - 3 : 0;
 
   const w = parseFloat(calcWidth) || 0;
   const h = parseFloat(calcHeight) || 0;
@@ -159,10 +184,14 @@ const ProductDetail = () => {
               </AnimatePresence>
             </div>
 
-            {/* Sub-images for the active variant */}
-            {activeVariantImages.length > 0 && (
-              <div className="flex justify-center gap-3 mt-4">
-                {[activeImage, ...activeVariantImages.filter(img => img !== activeImage)].slice(0, 4).map((img, idx) => (
+            {/* Sub-images for the active variant + Extra images (Mockups) */}
+            {(activeVariantImages.length > 0 || mockupGalleryImages.length > 0) && (
+              <div className="flex justify-center flex-wrap gap-3 mt-4">
+                {[
+                  activeImage, 
+                  ...activeVariantImages.filter(img => img !== activeImage),
+                  ...mockupGalleryImages.filter(img => img !== activeImage)
+                ].slice(0, 6).map((img, idx) => (
                   <button
                     key={idx}
                     onClick={() => setActiveImage(img)}
@@ -243,7 +272,7 @@ const ProductDetail = () => {
                   { label: 'Finish', value: product.specs.finish },
                   { label: 'Size', value: product.specs.size },
                   { label: 'Pattern Size', value: product.specs.patternSize },
-                  { label: 'Deep', value: product.specs.thickness },
+                  { label: 'Depth', value: product.specs.thickness },
                 ].filter(s => s.value).map((spec, i) => (
                   <div key={spec.label} className="border-b border-gray-100 pb-2">
                     <p className="text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/50 mb-1">

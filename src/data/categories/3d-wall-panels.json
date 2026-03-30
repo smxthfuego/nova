@@ -1,2194 +1,2074 @@
 [
-    {
-        "id": "701",
-        "name": "3D Wall Panel 701",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+  {
+    "id": "701",
+    "name": "3D Wall Panel 701",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/701/701 Almond Sand mirror.webp",
+    "colorName": "Almond Sand mirror",
+    "variants": [
+      {
+        "id": "701-1",
+        "colorName": "Almond Sand mirror",
         "image": "/productimages/3d wall panels/701/701 Almond Sand mirror.webp",
-        "colorName": "Almond Sand mirror",
-        "variants": [
-            {
-                "id": "701-1",
-                "colorName": "Almond Sand mirror",
-                "image": "/productimages/3d wall panels/701/701 Almond Sand mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 Almond Sand mirror.webp"
-                ]
-            },
-            {
-                "id": "701-2",
-                "colorName": "Chautney green Mirror",
-                "image": "/productimages/3d wall panels/701/701 Chautney green Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 Chautney green Mirror.webp"
-                ]
-            },
-            {
-                "id": "701-3",
-                "colorName": "Moccasin Mirror",
-                "image": "/productimages/3d wall panels/701/701 Moccasin Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 Moccasin Mirror.webp"
-                ]
-            },
-            {
-                "id": "701-4",
-                "colorName": "Steel Mirror",
-                "image": "/productimages/3d wall panels/701/701 Steel Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 Steel Mirror.webp"
-                ]
-            },
-            {
-                "id": "701-5",
-                "colorName": "Velour Gray gold Mirror",
-                "image": "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "701-6",
-                "colorName": "White Mirror",
-                "image": "/productimages/3d wall panels/701/701 White Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 White Mirror.webp"
-                ]
-            },
-            {
-                "id": "701-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/701/701 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "701-8",
-                "colorName": "mint crush Mirror",
-                "image": "/productimages/3d wall panels/701/701 mint crush Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/701/701 mint crush Mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/701/701 Almond Sand mirror.webp"
         ]
+      },
+      {
+        "id": "701-2",
+        "colorName": "Chautney green Mirror",
+        "image": "/productimages/3d wall panels/701/701 Chautney green Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 Chautney green Mirror.webp"
+        ]
+      },
+      {
+        "id": "701-3",
+        "colorName": "Moccasin Mirror",
+        "image": "/productimages/3d wall panels/701/701 Moccasin Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 Moccasin Mirror.webp"
+        ]
+      },
+      {
+        "id": "701-4",
+        "colorName": "Steel Mirror",
+        "image": "/productimages/3d wall panels/701/701 Steel Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 Steel Mirror.webp"
+        ]
+      },
+      {
+        "id": "701-5",
+        "colorName": "Velour Gray gold Mirror",
+        "image": "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "701-6",
+        "colorName": "White Mirror",
+        "image": "/productimages/3d wall panels/701/701 White Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 White Mirror.webp"
+        ]
+      },
+      {
+        "id": "701-8",
+        "colorName": "mint crush Mirror",
+        "image": "/productimages/3d wall panels/701/701 mint crush Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/701/701 mint crush Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "702",
-        "name": "3D Wall Panel 702",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/701/701 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "702",
+    "name": "3D Wall Panel 702",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/702/702 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "702-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/702/702 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "702-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/702/702 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "702-2",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/702/702 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "702-3",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/702/702 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "702-4",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/702/702 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Steel.webp"
-                ]
-            },
-            {
-                "id": "702-5",
-                "colorName": "Velour Gray new",
-                "image": "/productimages/3d wall panels/702/702 Velour Gray new.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Velour Gray new.webp"
-                ]
-            },
-            {
-                "id": "702-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/702/702 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "702-7",
-                "colorName": "White mockup",
-                "image": "/productimages/3d wall panels/702/702 White mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702 White mockup.webp"
-                ]
-            },
-            {
-                "id": "702-8",
-                "colorName": "",
-                "image": "/productimages/3d wall panels/702/702.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/702.webp"
-                ]
-            },
-            {
-                "id": "702-9",
-                "colorName": "704 Chutney Green",
-                "image": "/productimages/3d wall panels/702/704 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/702/704 Chutney Green.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/702/702 Almond Sand.webp"
         ]
-    },
-    {
-        "id": "703",
-        "name": "3D Wall Panel 703",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/703/400.webp",
-        "colorName": "400",
-        "variants": [
-            {
-                "id": "703-1",
-                "colorName": "400",
-                "image": "/productimages/3d wall panels/703/400.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/400.webp"
-                ]
-            },
-            {
-                "id": "703-2",
-                "colorName": "Almond Sand gold mirror",
-                "image": "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp"
-                ]
-            },
-            {
-                "id": "703-3",
-                "colorName": "Chutney Green gold mirror",
-                "image": "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp"
-                ]
-            },
-            {
-                "id": "703-4",
-                "colorName": "Mint Crush Mirror",
-                "image": "/productimages/3d wall panels/703/703 Mint Crush Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Mint Crush Mirror.webp"
-                ]
-            },
-            {
-                "id": "703-5",
-                "colorName": "Moccasin Gold Mirror",
-                "image": "/productimages/3d wall panels/703/703 Moccasin Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Moccasin Gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "703-6",
-                "colorName": "Steel Gold Mirror",
-                "image": "/productimages/3d wall panels/703/703 Steel Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Steel Gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "703-7",
-                "colorName": "Velour Gray Mirror",
-                "image": "/productimages/3d wall panels/703/703 Velour Gray Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 Velour Gray Mirror.webp"
-                ]
-            },
-            {
-                "id": "703-8",
-                "colorName": "White Gold Mirror",
-                "image": "/productimages/3d wall panels/703/703 White Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/703/703 White Gold Mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+      },
+      {
+        "id": "702-2",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/702/702 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702 Mint Crush.webp"
         ]
-    },
-    {
-        "id": "704",
-        "name": "3D Wall Panel 704",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/704/702 White Mockup.webp",
-        "colorName": "702 White Mockup",
-        "variants": [
-            {
-                "id": "704-1",
-                "colorName": "702 White Mockup",
-                "image": "/productimages/3d wall panels/704/702 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/702 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "704-2",
-                "colorName": "almond sand",
-                "image": "/productimages/3d wall panels/704/704 almond sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 almond sand.webp"
-                ]
-            },
-            {
-                "id": "704-3",
-                "colorName": "chutney green",
-                "image": "/productimages/3d wall panels/704/704 chutney green.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 chutney green.webp"
-                ]
-            },
-            {
-                "id": "704-4",
-                "colorName": "mint crush",
-                "image": "/productimages/3d wall panels/704/704 mint crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 mint crush.webp"
-                ]
-            },
-            {
-                "id": "704-5",
-                "colorName": "moccasin",
-                "image": "/productimages/3d wall panels/704/704 moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 moccasin.webp"
-                ]
-            },
-            {
-                "id": "704-6",
-                "colorName": "steel",
-                "image": "/productimages/3d wall panels/704/704 steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 steel.webp"
-                ]
-            },
-            {
-                "id": "704-7",
-                "colorName": "velour gray",
-                "image": "/productimages/3d wall panels/704/704 velour gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704 velour gray.webp"
-                ]
-            },
-            {
-                "id": "704-8",
-                "colorName": "",
-                "image": "/productimages/3d wall panels/704/704.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/704.webp"
-                ]
-            },
-            {
-                "id": "704-9",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/704/White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/704/White Mockup.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+      },
+      {
+        "id": "702-3",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/702/702 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702 Moccasin.webp"
         ]
-    },
-    {
-        "id": "705",
-        "name": "3D Wall Panel 705",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/705/705 White Mockup.webp",
-        "colorName": "White Mockup",
-        "variants": [
-            {
-                "id": "705-1",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/705/705 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "705-2",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/705/705 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 White.webp"
-                ]
-            },
-            {
-                "id": "705-3",
-                "colorName": "almond sand",
-                "image": "/productimages/3d wall panels/705/705 almond sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 almond sand.webp"
-                ]
-            },
-            {
-                "id": "705-4",
-                "colorName": "chutney green",
-                "image": "/productimages/3d wall panels/705/705 chutney green.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 chutney green.webp"
-                ]
-            },
-            {
-                "id": "705-5",
-                "colorName": "mint crush",
-                "image": "/productimages/3d wall panels/705/705 mint crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 mint crush.webp"
-                ]
-            },
-            {
-                "id": "705-6",
-                "colorName": "mocassin",
-                "image": "/productimages/3d wall panels/705/705 mocassin.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 mocassin.webp"
-                ]
-            },
-            {
-                "id": "705-7",
-                "colorName": "steel",
-                "image": "/productimages/3d wall panels/705/705 steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 steel.webp"
-                ]
-            },
-            {
-                "id": "705-8",
-                "colorName": "velor gray",
-                "image": "/productimages/3d wall panels/705/705 velor gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/705/705 velor gray.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+      },
+      {
+        "id": "702-4",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/702/702 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702 Steel.webp"
         ]
+      },
+      {
+        "id": "702-5",
+        "colorName": "Velour Gray new",
+        "image": "/productimages/3d wall panels/702/702 Velour Gray new.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702 Velour Gray new.webp"
+        ]
+      },
+      {
+        "id": "702-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/702/702 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "702-9",
+        "colorName": "704 Chutney Green",
+        "image": "/productimages/3d wall panels/702/704 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/702/704 Chutney Green.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "706",
-        "name": "3D Wall Panel 706",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/702/702 White mockup.webp",
+      "/productimages/3d wall panels/702/702.webp"
+    ]
+  },
+  {
+    "id": "703",
+    "name": "3D Wall Panel 703",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp",
+    "colorName": "Almond Sand gold mirror",
+    "variants": [
+      {
+        "id": "703-2",
+        "colorName": "Almond Sand gold mirror",
+        "image": "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp"
+        ]
+      },
+      {
+        "id": "703-3",
+        "colorName": "Chutney Green gold mirror",
+        "image": "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp"
+        ]
+      },
+      {
+        "id": "703-4",
+        "colorName": "Mint Crush Mirror",
+        "image": "/productimages/3d wall panels/703/703 Mint Crush Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Mint Crush Mirror.webp"
+        ]
+      },
+      {
+        "id": "703-5",
+        "colorName": "Moccasin Gold Mirror",
+        "image": "/productimages/3d wall panels/703/703 Moccasin Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Moccasin Gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "703-6",
+        "colorName": "Steel Gold Mirror",
+        "image": "/productimages/3d wall panels/703/703 Steel Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Steel Gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "703-7",
+        "colorName": "Velour Gray Mirror",
+        "image": "/productimages/3d wall panels/703/703 Velour Gray Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 Velour Gray Mirror.webp"
+        ]
+      },
+      {
+        "id": "703-8",
+        "colorName": "White Gold Mirror",
+        "image": "/productimages/3d wall panels/703/703 White Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/703/703 White Gold Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/703/400.webp"
+    ]
+  },
+  {
+    "id": "704",
+    "name": "3D Wall Panel 704",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/704/704 almond sand.webp",
+    "colorName": "almond sand",
+    "variants": [
+      {
+        "id": "704-2",
+        "colorName": "almond sand",
+        "image": "/productimages/3d wall panels/704/704 almond sand.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 almond sand.webp"
+        ]
+      },
+      {
+        "id": "704-3",
+        "colorName": "chutney green",
+        "image": "/productimages/3d wall panels/704/704 chutney green.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 chutney green.webp"
+        ]
+      },
+      {
+        "id": "704-4",
+        "colorName": "mint crush",
+        "image": "/productimages/3d wall panels/704/704 mint crush.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 mint crush.webp"
+        ]
+      },
+      {
+        "id": "704-5",
+        "colorName": "moccasin",
+        "image": "/productimages/3d wall panels/704/704 moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 moccasin.webp"
+        ]
+      },
+      {
+        "id": "704-6",
+        "colorName": "steel",
+        "image": "/productimages/3d wall panels/704/704 steel.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 steel.webp"
+        ]
+      },
+      {
+        "id": "704-7",
+        "colorName": "velour gray",
+        "image": "/productimages/3d wall panels/704/704 velour gray.webp",
+        "images": [
+          "/productimages/3d wall panels/704/704 velour gray.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/704/702 White Mockup.webp",
+      "/productimages/3d wall panels/704/White Mockup.webp",
+      "/productimages/3d wall panels/704/704.webp"
+    ]
+  },
+  {
+    "id": "705",
+    "name": "3D Wall Panel 705",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/705/705 White.webp",
+    "colorName": "White",
+    "variants": [
+      {
+        "id": "705-2",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/705/705 White.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 White.webp"
+        ]
+      },
+      {
+        "id": "705-3",
+        "colorName": "almond sand",
+        "image": "/productimages/3d wall panels/705/705 almond sand.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 almond sand.webp"
+        ]
+      },
+      {
+        "id": "705-4",
+        "colorName": "chutney green",
+        "image": "/productimages/3d wall panels/705/705 chutney green.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 chutney green.webp"
+        ]
+      },
+      {
+        "id": "705-5",
+        "colorName": "mint crush",
+        "image": "/productimages/3d wall panels/705/705 mint crush.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 mint crush.webp"
+        ]
+      },
+      {
+        "id": "705-6",
+        "colorName": "mocassin",
+        "image": "/productimages/3d wall panels/705/705 mocassin.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 mocassin.webp"
+        ]
+      },
+      {
+        "id": "705-7",
+        "colorName": "steel",
+        "image": "/productimages/3d wall panels/705/705 steel.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 steel.webp"
+        ]
+      },
+      {
+        "id": "705-8",
+        "colorName": "velor gray",
+        "image": "/productimages/3d wall panels/705/705 velor gray.webp",
+        "images": [
+          "/productimages/3d wall panels/705/705 velor gray.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/705/705 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "706",
+    "name": "3D Wall Panel 706",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
+    "colorName": "Alomnd Sand",
+    "variants": [
+      {
+        "id": "706-1",
         "colorName": "Alomnd Sand",
-        "variants": [
-            {
-                "id": "706-1",
-                "colorName": "Alomnd Sand",
-                "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Alomnd Sand.webp"
-                ]
-            },
-            {
-                "id": "706-2",
-                "colorName": "Chutney green",
-                "image": "/productimages/3d wall panels/706/706 Chutney green.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Chutney green.webp"
-                ]
-            },
-            {
-                "id": "706-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/706/706 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "706-4",
-                "colorName": "Mocassin",
-                "image": "/productimages/3d wall panels/706/706 Mocassin.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Mocassin.webp"
-                ]
-            },
-            {
-                "id": "706-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/706/706 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Steel.webp"
-                ]
-            },
-            {
-                "id": "706-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/706/706 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "706-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/706/706 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "706-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/706/706 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/706/706 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Alomnd Sand.webp"
         ]
+      },
+      {
+        "id": "706-2",
+        "colorName": "Chutney green",
+        "image": "/productimages/3d wall panels/706/706 Chutney green.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Chutney green.webp"
+        ]
+      },
+      {
+        "id": "706-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/706/706 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "706-4",
+        "colorName": "Mocassin",
+        "image": "/productimages/3d wall panels/706/706 Mocassin.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Mocassin.webp"
+        ]
+      },
+      {
+        "id": "706-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/706/706 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Steel.webp"
+        ]
+      },
+      {
+        "id": "706-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/706/706 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "706-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/706/706 White.webp",
+        "images": [
+          "/productimages/3d wall panels/706/706 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "707",
-        "name": "3D Wall Panel 707",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/706/706 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "707",
+    "name": "3D Wall Panel 707",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/707/707 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "707-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/707/707 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "707-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/707/707 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "707-2",
-                "colorName": "Chutney Green",
-                "image": "/productimages/3d wall panels/707/707 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Chutney Green.webp"
-                ]
-            },
-            {
-                "id": "707-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/707/707 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "707-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/707/707 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "707-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/707/707 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Steel.webp"
-                ]
-            },
-            {
-                "id": "707-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/707/707 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "707-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/707/707 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "707-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/707/707 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/707/707 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/707/707 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "707-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/3d wall panels/707/707 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 Chutney Green.webp"
+        ]
+      },
+      {
+        "id": "707-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/707/707 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "707-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/707/707 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "707-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/707/707 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 Steel.webp"
+        ]
+      },
+      {
+        "id": "707-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/707/707 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "707-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/707/707 White.webp",
+        "images": [
+          "/productimages/3d wall panels/707/707 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "708",
-        "name": "3D Wall Panel 708",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/707/707 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "708",
+    "name": "3D Wall Panel 708",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/708/708 Almond Sand mirror.webp",
+    "colorName": "Almond Sand mirror",
+    "variants": [
+      {
+        "id": "708-1",
+        "colorName": "Almond Sand mirror",
         "image": "/productimages/3d wall panels/708/708 Almond Sand mirror.webp",
-        "colorName": "Almond Sand mirror",
-        "variants": [
-            {
-                "id": "708-1",
-                "colorName": "Almond Sand mirror",
-                "image": "/productimages/3d wall panels/708/708 Almond Sand mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Almond Sand mirror.webp"
-                ]
-            },
-            {
-                "id": "708-2",
-                "colorName": "Chutney Green Mirror",
-                "image": "/productimages/3d wall panels/708/708 Chutney Green Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Chutney Green Mirror.webp"
-                ]
-            },
-            {
-                "id": "708-3",
-                "colorName": "Mint Crush Mirror",
-                "image": "/productimages/3d wall panels/708/708 Mint Crush Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Mint Crush Mirror.webp"
-                ]
-            },
-            {
-                "id": "708-4",
-                "colorName": "Moccasin mirror",
-                "image": "/productimages/3d wall panels/708/708 Moccasin mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Moccasin mirror.webp"
-                ]
-            },
-            {
-                "id": "708-5",
-                "colorName": "Steel mirror",
-                "image": "/productimages/3d wall panels/708/708 Steel mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Steel mirror.webp"
-                ]
-            },
-            {
-                "id": "708-6",
-                "colorName": "Velour Gray gold Mirror",
-                "image": "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "708-7",
-                "colorName": "White Mirror",
-                "image": "/productimages/3d wall panels/708/708 White Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 White Mirror.webp"
-                ]
-            },
-            {
-                "id": "708-8",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/708/708 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/708/708 White Mockup.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/708/708 Almond Sand mirror.webp"
         ]
+      },
+      {
+        "id": "708-2",
+        "colorName": "Chutney Green Mirror",
+        "image": "/productimages/3d wall panels/708/708 Chutney Green Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 Chutney Green Mirror.webp"
+        ]
+      },
+      {
+        "id": "708-3",
+        "colorName": "Mint Crush Mirror",
+        "image": "/productimages/3d wall panels/708/708 Mint Crush Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 Mint Crush Mirror.webp"
+        ]
+      },
+      {
+        "id": "708-4",
+        "colorName": "Moccasin mirror",
+        "image": "/productimages/3d wall panels/708/708 Moccasin mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 Moccasin mirror.webp"
+        ]
+      },
+      {
+        "id": "708-5",
+        "colorName": "Steel mirror",
+        "image": "/productimages/3d wall panels/708/708 Steel mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 Steel mirror.webp"
+        ]
+      },
+      {
+        "id": "708-6",
+        "colorName": "Velour Gray gold Mirror",
+        "image": "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "708-7",
+        "colorName": "White Mirror",
+        "image": "/productimages/3d wall panels/708/708 White Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/708/708 White Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "709",
-        "name": "3D Wall Panel 709",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/708/708 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "709",
+    "name": "3D Wall Panel 709",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/709/709 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "709-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/709/709 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "709-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/709/709 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "709-2",
-                "colorName": "Chuteny Green",
-                "image": "/productimages/3d wall panels/709/709 Chuteny Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Chuteny Green.webp"
-                ]
-            },
-            {
-                "id": "709-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/709/709 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "709-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/709/709 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "709-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/709/709 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Steel.webp"
-                ]
-            },
-            {
-                "id": "709-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/709/709 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "709-7",
-                "colorName": "White Mocuup",
-                "image": "/productimages/3d wall panels/709/709 White Mocuup.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 White Mocuup.webp"
-                ]
-            },
-            {
-                "id": "709-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/709/709 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/709/709 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/709/709 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "709-2",
+        "colorName": "Chuteny Green",
+        "image": "/productimages/3d wall panels/709/709 Chuteny Green.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 Chuteny Green.webp"
+        ]
+      },
+      {
+        "id": "709-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/709/709 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "709-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/709/709 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "709-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/709/709 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 Steel.webp"
+        ]
+      },
+      {
+        "id": "709-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/709/709 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "709-7",
+        "colorName": "White Mocuup",
+        "image": "/productimages/3d wall panels/709/709 White Mocuup.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 White Mocuup.webp"
+        ]
+      },
+      {
+        "id": "709-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/709/709 White.webp",
+        "images": [
+          "/productimages/3d wall panels/709/709 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "710",
-        "name": "3D Wall Panel 710",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "710",
+    "name": "3D Wall Panel 710",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/710/710 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "710-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/710/710 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "710-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/710/710 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "710-2",
-                "colorName": "Chutney Green",
-                "image": "/productimages/3d wall panels/710/710 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Chutney Green.webp"
-                ]
-            },
-            {
-                "id": "710-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/710/710 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "710-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/710/710 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "710-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/710/710 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Steel.webp"
-                ]
-            },
-            {
-                "id": "710-6",
-                "colorName": "Velour Gray new",
-                "image": "/productimages/3d wall panels/710/710 Velour Gray new.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 Velour Gray new.webp"
-                ]
-            },
-            {
-                "id": "710-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/710/710 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "710-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/710/710 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/710/710 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/710/710 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "710-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/3d wall panels/710/710 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 Chutney Green.webp"
+        ]
+      },
+      {
+        "id": "710-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/710/710 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "710-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/710/710 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "710-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/710/710 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 Steel.webp"
+        ]
+      },
+      {
+        "id": "710-6",
+        "colorName": "Velour Gray new",
+        "image": "/productimages/3d wall panels/710/710 Velour Gray new.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 Velour Gray new.webp"
+        ]
+      },
+      {
+        "id": "710-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/710/710 White.webp",
+        "images": [
+          "/productimages/3d wall panels/710/710 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "711",
-        "name": "3D Wall Panel 711",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/710/710 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "711",
+    "name": "3D Wall Panel 711",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/711/711 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "711-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/711/711 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "711-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/711/711 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "711-2",
-                "colorName": "Chutney Green",
-                "image": "/productimages/3d wall panels/711/711 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Chutney Green.webp"
-                ]
-            },
-            {
-                "id": "711-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/711/711 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "711-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/711/711 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "711-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/711/711 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Steel.webp"
-                ]
-            },
-            {
-                "id": "711-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/711/711 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "711-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/711/711 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "711-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/711/711 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/711/711 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/711/711 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "711-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/3d wall panels/711/711 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 Chutney Green.webp"
+        ]
+      },
+      {
+        "id": "711-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/711/711 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "711-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/711/711 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "711-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/711/711 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 Steel.webp"
+        ]
+      },
+      {
+        "id": "711-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/711/711 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "711-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/711/711 White.webp",
+        "images": [
+          "/productimages/3d wall panels/711/711 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "712",
-        "name": "3D Wall Panel 712",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/711/711 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "712",
+    "name": "3D Wall Panel 712",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/712/712 Almond Sand Mirror.webp",
+    "colorName": "Almond Sand Mirror",
+    "variants": [
+      {
+        "id": "712-1",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/712/712 Almond Sand Mirror.webp",
-        "colorName": "Almond Sand Mirror",
-        "variants": [
-            {
-                "id": "712-1",
-                "colorName": "Almond Sand Mirror",
-                "image": "/productimages/3d wall panels/712/712 Almond Sand Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Almond Sand Mirror.webp"
-                ]
-            },
-            {
-                "id": "712-2",
-                "colorName": "Chutney Green mirror",
-                "image": "/productimages/3d wall panels/712/712 Chutney Green mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Chutney Green mirror.webp"
-                ]
-            },
-            {
-                "id": "712-3",
-                "colorName": "Mint Crush Gold Mirror",
-                "image": "/productimages/3d wall panels/712/712 Mint Crush Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Mint Crush Gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "712-4",
-                "colorName": "Moccasin mirror",
-                "image": "/productimages/3d wall panels/712/712 Moccasin mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Moccasin mirror.webp"
-                ]
-            },
-            {
-                "id": "712-5",
-                "colorName": "Steel Gold mirror",
-                "image": "/productimages/3d wall panels/712/712 Steel Gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Steel Gold mirror.webp"
-                ]
-            },
-            {
-                "id": "712-6",
-                "colorName": "Velour Gray Gold mirror",
-                "image": "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp"
-                ]
-            },
-            {
-                "id": "712-7",
-                "colorName": "White Mirror",
-                "image": "/productimages/3d wall panels/712/712 White Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 White Mirror.webp"
-                ]
-            },
-            {
-                "id": "712-8",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/712/712 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/712/712 White Mockup.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/712/712 Almond Sand Mirror.webp"
         ]
+      },
+      {
+        "id": "712-2",
+        "colorName": "Chutney Green mirror",
+        "image": "/productimages/3d wall panels/712/712 Chutney Green mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 Chutney Green mirror.webp"
+        ]
+      },
+      {
+        "id": "712-3",
+        "colorName": "Mint Crush Gold Mirror",
+        "image": "/productimages/3d wall panels/712/712 Mint Crush Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 Mint Crush Gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "712-4",
+        "colorName": "Moccasin mirror",
+        "image": "/productimages/3d wall panels/712/712 Moccasin mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 Moccasin mirror.webp"
+        ]
+      },
+      {
+        "id": "712-5",
+        "colorName": "Steel Gold mirror",
+        "image": "/productimages/3d wall panels/712/712 Steel Gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 Steel Gold mirror.webp"
+        ]
+      },
+      {
+        "id": "712-6",
+        "colorName": "Velour Gray Gold mirror",
+        "image": "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp"
+        ]
+      },
+      {
+        "id": "712-7",
+        "colorName": "White Mirror",
+        "image": "/productimages/3d wall panels/712/712 White Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/712/712 White Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "713",
-        "name": "3D Wall Panel 713",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/712/712 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "713",
+    "name": "3D Wall Panel 713",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/713/713 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "713-1",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/713/713 Almond Sand.webp",
-        "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "713-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/713/713 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "713-2",
-                "colorName": "Chutney Green",
-                "image": "/productimages/3d wall panels/713/713 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Chutney Green.webp"
-                ]
-            },
-            {
-                "id": "713-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/713/713 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "713-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/713/713 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "713-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/713/713 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Steel.webp"
-                ]
-            },
-            {
-                "id": "713-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/713/713 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "713-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/713/713 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "713-8",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/713/713 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/713/713 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/713/713 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "713-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/3d wall panels/713/713 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 Chutney Green.webp"
+        ]
+      },
+      {
+        "id": "713-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/713/713 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "713-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/713/713 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "713-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/713/713 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 Steel.webp"
+        ]
+      },
+      {
+        "id": "713-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/713/713 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "713-8",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/713/713 White.webp",
+        "images": [
+          "/productimages/3d wall panels/713/713 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "714",
-        "name": "3D Wall Panel 714",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/713/713 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "714",
+    "name": "3D Wall Panel 714",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/714/714 Almond Sand mirror.webp",
+    "colorName": "Almond Sand mirror",
+    "variants": [
+      {
+        "id": "714-1",
+        "colorName": "Almond Sand mirror",
         "image": "/productimages/3d wall panels/714/714 Almond Sand mirror.webp",
-        "colorName": "Almond Sand mirror",
-        "variants": [
-            {
-                "id": "714-1",
-                "colorName": "Almond Sand mirror",
-                "image": "/productimages/3d wall panels/714/714 Almond Sand mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Almond Sand mirror.webp"
-                ]
-            },
-            {
-                "id": "714-2",
-                "colorName": "Chutney Green mirror",
-                "image": "/productimages/3d wall panels/714/714 Chutney Green mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Chutney Green mirror.webp"
-                ]
-            },
-            {
-                "id": "714-3",
-                "colorName": "Mint Crush mrrior",
-                "image": "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp"
-                ]
-            },
-            {
-                "id": "714-4",
-                "colorName": "Moccasin mirror",
-                "image": "/productimages/3d wall panels/714/714 Moccasin mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Moccasin mirror.webp"
-                ]
-            },
-            {
-                "id": "714-5",
-                "colorName": "Steel mirror",
-                "image": "/productimages/3d wall panels/714/714 Steel mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Steel mirror.webp"
-                ]
-            },
-            {
-                "id": "714-6",
-                "colorName": "Velour Gray GOLD  Mirror",
-                "image": "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp"
-                ]
-            },
-            {
-                "id": "714-7",
-                "colorName": "White Mockup 2",
-                "image": "/productimages/3d wall panels/714/714 White Mockup 2.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 White Mockup 2.webp"
-                ]
-            },
-            {
-                "id": "714-8",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/714/714 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "714-9",
-                "colorName": "White mirror",
-                "image": "/productimages/3d wall panels/714/714 White mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/714/714 White mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/714/714 Almond Sand mirror.webp"
         ]
+      },
+      {
+        "id": "714-2",
+        "colorName": "Chutney Green mirror",
+        "image": "/productimages/3d wall panels/714/714 Chutney Green mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 Chutney Green mirror.webp"
+        ]
+      },
+      {
+        "id": "714-3",
+        "colorName": "Mint Crush mrrior",
+        "image": "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp"
+        ]
+      },
+      {
+        "id": "714-4",
+        "colorName": "Moccasin mirror",
+        "image": "/productimages/3d wall panels/714/714 Moccasin mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 Moccasin mirror.webp"
+        ]
+      },
+      {
+        "id": "714-5",
+        "colorName": "Steel mirror",
+        "image": "/productimages/3d wall panels/714/714 Steel mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 Steel mirror.webp"
+        ]
+      },
+      {
+        "id": "714-6",
+        "colorName": "Velour Gray GOLD  Mirror",
+        "image": "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp"
+        ]
+      },
+      {
+        "id": "714-9",
+        "colorName": "White mirror",
+        "image": "/productimages/3d wall panels/714/714 White mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/714/714 White mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "715",
-        "name": "3D Wall Panel 715",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/715/715 Almond Sand.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/714/714 White Mockup 2.webp",
+      "/productimages/3d wall panels/714/714 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "715",
+    "name": "3D Wall Panel 715",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/715/715 Almond Sand.webp",
+    "colorName": "Almond Sand",
+    "variants": [
+      {
+        "id": "715-1",
         "colorName": "Almond Sand",
-        "variants": [
-            {
-                "id": "715-1",
-                "colorName": "Almond Sand",
-                "image": "/productimages/3d wall panels/715/715 Almond Sand.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Almond Sand.webp"
-                ]
-            },
-            {
-                "id": "715-2",
-                "colorName": "Chutney Green",
-                "image": "/productimages/3d wall panels/715/715 Chutney Green.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Chutney Green.webp"
-                ]
-            },
-            {
-                "id": "715-3",
-                "colorName": "Mint Crush",
-                "image": "/productimages/3d wall panels/715/715 Mint Crush.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Mint Crush.webp"
-                ]
-            },
-            {
-                "id": "715-4",
-                "colorName": "Moccasin",
-                "image": "/productimages/3d wall panels/715/715 Moccasin.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Moccasin.webp"
-                ]
-            },
-            {
-                "id": "715-5",
-                "colorName": "Steel",
-                "image": "/productimages/3d wall panels/715/715 Steel.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Steel.webp"
-                ]
-            },
-            {
-                "id": "715-6",
-                "colorName": "Velour Gray",
-                "image": "/productimages/3d wall panels/715/715 Velour Gray.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 Velour Gray.webp"
-                ]
-            },
-            {
-                "id": "715-7",
-                "colorName": "White mockup 2",
-                "image": "/productimages/3d wall panels/715/715 White mockup 2.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 White mockup 2.webp"
-                ]
-            },
-            {
-                "id": "715-8",
-                "colorName": "White mockup",
-                "image": "/productimages/3d wall panels/715/715 White mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 White mockup.webp"
-                ]
-            },
-            {
-                "id": "715-9",
-                "colorName": "White",
-                "image": "/productimages/3d wall panels/715/715 White.webp",
-                "images": [
-                    "/productimages/3d wall panels/715/715 White.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/715/715 Almond Sand.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Almond Sand.webp"
         ]
+      },
+      {
+        "id": "715-2",
+        "colorName": "Chutney Green",
+        "image": "/productimages/3d wall panels/715/715 Chutney Green.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Chutney Green.webp"
+        ]
+      },
+      {
+        "id": "715-3",
+        "colorName": "Mint Crush",
+        "image": "/productimages/3d wall panels/715/715 Mint Crush.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Mint Crush.webp"
+        ]
+      },
+      {
+        "id": "715-4",
+        "colorName": "Moccasin",
+        "image": "/productimages/3d wall panels/715/715 Moccasin.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Moccasin.webp"
+        ]
+      },
+      {
+        "id": "715-5",
+        "colorName": "Steel",
+        "image": "/productimages/3d wall panels/715/715 Steel.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Steel.webp"
+        ]
+      },
+      {
+        "id": "715-6",
+        "colorName": "Velour Gray",
+        "image": "/productimages/3d wall panels/715/715 Velour Gray.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 Velour Gray.webp"
+        ]
+      },
+      {
+        "id": "715-9",
+        "colorName": "White",
+        "image": "/productimages/3d wall panels/715/715 White.webp",
+        "images": [
+          "/productimages/3d wall panels/715/715 White.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "716",
-        "name": "3D Wall Panel 716",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/715/715 White mockup 2.webp",
+      "/productimages/3d wall panels/715/715 White mockup.webp"
+    ]
+  },
+  {
+    "id": "716",
+    "name": "3D Wall Panel 716",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
+    "colorName": "Almond Sand Gold mirror",
+    "variants": [
+      {
+        "id": "716-1",
         "colorName": "Almond Sand Gold mirror",
-        "variants": [
-            {
-                "id": "716-1",
-                "colorName": "Almond Sand Gold mirror",
-                "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp"
-                ]
-            },
-            {
-                "id": "716-2",
-                "colorName": "Chutney Green Gold mirror",
-                "image": "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp"
-                ]
-            },
-            {
-                "id": "716-3",
-                "colorName": "Mint Crush gold mirror",
-                "image": "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp"
-                ]
-            },
-            {
-                "id": "716-4",
-                "colorName": "Moccasin mirror",
-                "image": "/productimages/3d wall panels/716/716 Moccasin mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Moccasin mirror.webp"
-                ]
-            },
-            {
-                "id": "716-5",
-                "colorName": "Steel gold mirror",
-                "image": "/productimages/3d wall panels/716/716 Steel gold mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Steel gold mirror.webp"
-                ]
-            },
-            {
-                "id": "716-6",
-                "colorName": "Velour Gray Mirror new",
-                "image": "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp"
-                ]
-            },
-            {
-                "id": "716-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/716/716 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "716-8",
-                "colorName": "White mirror",
-                "image": "/productimages/3d wall panels/716/716 White mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/716/716 White mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp"
         ]
+      },
+      {
+        "id": "716-2",
+        "colorName": "Chutney Green Gold mirror",
+        "image": "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp"
+        ]
+      },
+      {
+        "id": "716-3",
+        "colorName": "Mint Crush gold mirror",
+        "image": "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp"
+        ]
+      },
+      {
+        "id": "716-4",
+        "colorName": "Moccasin mirror",
+        "image": "/productimages/3d wall panels/716/716 Moccasin mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Moccasin mirror.webp"
+        ]
+      },
+      {
+        "id": "716-5",
+        "colorName": "Steel gold mirror",
+        "image": "/productimages/3d wall panels/716/716 Steel gold mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Steel gold mirror.webp"
+        ]
+      },
+      {
+        "id": "716-6",
+        "colorName": "Velour Gray Mirror new",
+        "image": "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp"
+        ]
+      },
+      {
+        "id": "716-8",
+        "colorName": "White mirror",
+        "image": "/productimages/3d wall panels/716/716 White mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/716/716 White mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "717",
-        "name": "3D Wall Panel 717",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/716/716 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "717",
+    "name": "3D Wall Panel 717",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
+    "colorName": "Almond Sand mirror",
+    "variants": [
+      {
+        "id": "717-1",
         "colorName": "Almond Sand mirror",
-        "variants": [
-            {
-                "id": "717-1",
-                "colorName": "Almond Sand mirror",
-                "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Almond Sand mirror.webp"
-                ]
-            },
-            {
-                "id": "717-2",
-                "colorName": "Chutney Green mirror",
-                "image": "/productimages/3d wall panels/717/717 Chutney Green mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Chutney Green mirror.webp"
-                ]
-            },
-            {
-                "id": "717-3",
-                "colorName": "Mint Crush mirror",
-                "image": "/productimages/3d wall panels/717/717 Mint Crush mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Mint Crush mirror.webp"
-                ]
-            },
-            {
-                "id": "717-4",
-                "colorName": "Moccasin mirror",
-                "image": "/productimages/3d wall panels/717/717 Moccasin mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Moccasin mirror.webp"
-                ]
-            },
-            {
-                "id": "717-5",
-                "colorName": "Steel mirror",
-                "image": "/productimages/3d wall panels/717/717 Steel mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Steel mirror.webp"
-                ]
-            },
-            {
-                "id": "717-6",
-                "colorName": "Velour Gray mirror",
-                "image": "/productimages/3d wall panels/717/717 Velour Gray mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 Velour Gray mirror.webp"
-                ]
-            },
-            {
-                "id": "717-7",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/717/717 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 White Mockup.webp"
-                ]
-            },
-            {
-                "id": "717-8",
-                "colorName": "white mirror",
-                "image": "/productimages/3d wall panels/717/717 white mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/717/717 white mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Almond Sand mirror.webp"
         ]
+      },
+      {
+        "id": "717-2",
+        "colorName": "Chutney Green mirror",
+        "image": "/productimages/3d wall panels/717/717 Chutney Green mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Chutney Green mirror.webp"
+        ]
+      },
+      {
+        "id": "717-3",
+        "colorName": "Mint Crush mirror",
+        "image": "/productimages/3d wall panels/717/717 Mint Crush mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Mint Crush mirror.webp"
+        ]
+      },
+      {
+        "id": "717-4",
+        "colorName": "Moccasin mirror",
+        "image": "/productimages/3d wall panels/717/717 Moccasin mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Moccasin mirror.webp"
+        ]
+      },
+      {
+        "id": "717-5",
+        "colorName": "Steel mirror",
+        "image": "/productimages/3d wall panels/717/717 Steel mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Steel mirror.webp"
+        ]
+      },
+      {
+        "id": "717-6",
+        "colorName": "Velour Gray mirror",
+        "image": "/productimages/3d wall panels/717/717 Velour Gray mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 Velour Gray mirror.webp"
+        ]
+      },
+      {
+        "id": "717-8",
+        "colorName": "white mirror",
+        "image": "/productimages/3d wall panels/717/717 white mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/717/717 white mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "718",
-        "name": "3D Wall Panel 718",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/717/717 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "718",
+    "name": "3D Wall Panel 718",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp",
+    "colorName": "Almond Sand Mirror",
+    "variants": [
+      {
+        "id": "718-1",
         "colorName": "Almond Sand Mirror",
-        "variants": [
-            {
-                "id": "718-1",
-                "colorName": "Almond Sand Mirror",
-                "image": "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-2",
-                "colorName": "Chutney Green Mirror",
-                "image": "/productimages/3d wall panels/718/718 Chutney Green Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Chutney Green Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-3",
-                "colorName": "Mit Crush Mirror",
-                "image": "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-4",
-                "colorName": "Moccasin Mirror",
-                "image": "/productimages/3d wall panels/718/718 Moccasin Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Moccasin Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-5",
-                "colorName": "Steel Mirror",
-                "image": "/productimages/3d wall panels/718/718 Steel Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Steel Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-6",
-                "colorName": "Velour Gray GOLD Mirror",
-                "image": "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-7",
-                "colorName": "White Mirror",
-                "image": "/productimages/3d wall panels/718/718 White Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 White Mirror.webp"
-                ]
-            },
-            {
-                "id": "718-8",
-                "colorName": "White Mockup",
-                "image": "/productimages/3d wall panels/718/718 White Mockup.webp",
-                "images": [
-                    "/productimages/3d wall panels/718/718 White Mockup.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Almond Sand Mirror.webp"
         ]
+      },
+      {
+        "id": "718-2",
+        "colorName": "Chutney Green Mirror",
+        "image": "/productimages/3d wall panels/718/718 Chutney Green Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Chutney Green Mirror.webp"
+        ]
+      },
+      {
+        "id": "718-3",
+        "colorName": "Mit Crush Mirror",
+        "image": "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp"
+        ]
+      },
+      {
+        "id": "718-4",
+        "colorName": "Moccasin Mirror",
+        "image": "/productimages/3d wall panels/718/718 Moccasin Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Moccasin Mirror.webp"
+        ]
+      },
+      {
+        "id": "718-5",
+        "colorName": "Steel Mirror",
+        "image": "/productimages/3d wall panels/718/718 Steel Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Steel Mirror.webp"
+        ]
+      },
+      {
+        "id": "718-6",
+        "colorName": "Velour Gray GOLD Mirror",
+        "image": "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp"
+        ]
+      },
+      {
+        "id": "718-7",
+        "colorName": "White Mirror",
+        "image": "/productimages/3d wall panels/718/718 White Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/718/718 White Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "719",
-        "name": "3D Wall Panel 719",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ],
+    "extraImages": [
+      "/productimages/3d wall panels/718/718 White Mockup.webp"
+    ]
+  },
+  {
+    "id": "719",
+    "name": "3D Wall Panel 719",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
+    "colorName": "MINT CRUSH MIRROR",
+    "variants": [
+      {
+        "id": "719-1",
         "colorName": "MINT CRUSH MIRROR",
-        "variants": [
-            {
-                "id": "719-1",
-                "colorName": "MINT CRUSH MIRROR",
-                "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp"
-                ]
-            },
-            {
-                "id": "719-2",
-                "colorName": "Moccasin Gold",
-                "image": "/productimages/3d wall panels/719/719 Moccasin Gold.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 Moccasin Gold.webp"
-                ]
-            },
-            {
-                "id": "719-3",
-                "colorName": "Steel Gold Mirror",
-                "image": "/productimages/3d wall panels/719/719 Steel Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 Steel Gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "719-4",
-                "colorName": "Velour Gray GOLD mirror",
-                "image": "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp"
-                ]
-            },
-            {
-                "id": "719-5",
-                "colorName": "White Gold Mirror 2",
-                "image": "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp"
-                ]
-            },
-            {
-                "id": "719-6",
-                "colorName": "almond sand Gold Mirror",
-                "image": "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp"
-                ]
-            },
-            {
-                "id": "719-7",
-                "colorName": "chutney green Gold Mirror",
-                "image": "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp",
-                "images": [
-                    "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp"
         ]
+      },
+      {
+        "id": "719-2",
+        "colorName": "Moccasin Gold",
+        "image": "/productimages/3d wall panels/719/719 Moccasin Gold.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 Moccasin Gold.webp"
+        ]
+      },
+      {
+        "id": "719-3",
+        "colorName": "Steel Gold Mirror",
+        "image": "/productimages/3d wall panels/719/719 Steel Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 Steel Gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "719-4",
+        "colorName": "Velour Gray GOLD mirror",
+        "image": "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp"
+        ]
+      },
+      {
+        "id": "719-5",
+        "colorName": "White Gold Mirror 2",
+        "image": "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp"
+        ]
+      },
+      {
+        "id": "719-6",
+        "colorName": "almond sand Gold Mirror",
+        "image": "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp"
+        ]
+      },
+      {
+        "id": "719-7",
+        "colorName": "chutney green Gold Mirror",
+        "image": "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp",
+        "images": [
+          "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "720",
-        "name": "3D Wall Panel 720",
-        "category": "3d-wall-panels",
-        "priceRange": "",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "720",
+    "name": "3D Wall Panel 720",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp",
+    "colorName": "Almond Sand Mirror@300x-100",
+    "variants": [
+      {
+        "id": "720-1",
+        "colorName": "Almond Sand Mirror@300x-100",
         "image": "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp",
-        "colorName": "Almond Sand Mirror@300x-100",
-        "variants": [
-            {
-                "id": "720-1",
-                "colorName": "Almond Sand Mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-2",
-                "colorName": "Chutney Green mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-3",
-                "colorName": "Mint crush mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-4",
-                "colorName": "Moccasin Mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-5",
-                "colorName": "Steel Mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-6",
-                "colorName": "Velour Gray mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "720-7",
-                "colorName": "White Mirror@300x-100",
-                "image": "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "images": [
+          "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp"
         ]
+      },
+      {
+        "id": "720-2",
+        "colorName": "Chutney Green mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "720-3",
+        "colorName": "Mint crush mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "720-4",
+        "colorName": "Moccasin Mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "720-5",
+        "colorName": "Steel Mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "720-6",
+        "colorName": "Velour Gray mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "720-7",
+        "colorName": "White Mirror@300x-100",
+        "image": "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "721",
-        "name": "3D Wall Panel 721",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "721",
+    "name": "3D Wall Panel 721",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
+    "colorName": "Almond sand mirror@300x-100",
+    "variants": [
+      {
+        "id": "721-1",
         "colorName": "Almond sand mirror@300x-100",
-        "variants": [
-            {
-                "id": "721-1",
-                "colorName": "Almond sand mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-2",
-                "colorName": "Chutney Green Mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-3",
-                "colorName": "White mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 White mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 White mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-4",
-                "colorName": "mint crush mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-5",
-                "colorName": "moccasin mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-6",
-                "colorName": "steel mirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "721-7",
-                "colorName": "velour gray miirror@300x-100",
-                "image": "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp"
         ]
+      },
+      {
+        "id": "721-2",
+        "colorName": "Chutney Green Mirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "721-3",
+        "colorName": "White mirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 White mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 White mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "721-4",
+        "colorName": "mint crush mirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "721-5",
+        "colorName": "moccasin mirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "721-6",
+        "colorName": "steel mirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "721-7",
+        "colorName": "velour gray miirror@300x-100",
+        "image": "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "722",
-        "name": "3D Wall Panel 722",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "722",
+    "name": "3D Wall Panel 722",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
+    "colorName": "Almond Sand Mirror@300x-100",
+    "variants": [
+      {
+        "id": "722-1",
         "colorName": "Almond Sand Mirror@300x-100",
-        "variants": [
-            {
-                "id": "722-1",
-                "colorName": "Almond Sand Mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-2",
-                "colorName": "Chutney Green mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-3",
-                "colorName": "Mint Crush Mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-4",
-                "colorName": "Moccasin Mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-5",
-                "colorName": "Steel Mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-6",
-                "colorName": "Velour Gray Mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "722-7",
-                "colorName": "White mirror@300x-100",
-                "image": "/productimages/3d wall panels/722/722 White mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/722/722 White mirror@300x-100.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp"
         ]
+      },
+      {
+        "id": "722-2",
+        "colorName": "Chutney Green mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "722-3",
+        "colorName": "Mint Crush Mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "722-4",
+        "colorName": "Moccasin Mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "722-5",
+        "colorName": "Steel Mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "722-6",
+        "colorName": "Velour Gray Mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "722-7",
+        "colorName": "White mirror@300x-100",
+        "image": "/productimages/3d wall panels/722/722 White mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/722/722 White mirror@300x-100.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "723",
-        "name": "3D Wall Panel 723",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "723",
+    "name": "3D Wall Panel 723",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
+    "colorName": "Almond Sand mirror@300x-100",
+    "variants": [
+      {
+        "id": "723-1",
         "colorName": "Almond Sand mirror@300x-100",
-        "variants": [
-            {
-                "id": "723-1",
-                "colorName": "Almond Sand mirror@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-2",
-                "colorName": "Chutney Green mirror@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-3",
-                "colorName": "Mint Crush Mirror@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-4",
-                "colorName": "Moccasin Mirror@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-5",
-                "colorName": "Steel Miroor@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-6",
-                "colorName": "Velour Gray mirror@300x-100",
-                "image": "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "723-7",
-                "colorName": "white mirror gold@300x-100",
-                "image": "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp"
         ]
+      },
+      {
+        "id": "723-2",
+        "colorName": "Chutney Green mirror@300x-100",
+        "image": "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "723-3",
+        "colorName": "Mint Crush Mirror@300x-100",
+        "image": "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "723-4",
+        "colorName": "Moccasin Mirror@300x-100",
+        "image": "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "723-5",
+        "colorName": "Steel Miroor@300x-100",
+        "image": "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp"
+        ]
+      },
+      {
+        "id": "723-6",
+        "colorName": "Velour Gray mirror@300x-100",
+        "image": "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "723-7",
+        "colorName": "white mirror gold@300x-100",
+        "image": "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
     },
-    {
-        "id": "724",
-        "name": "3D Wall Panel 724",
-        "category": "3d-wall-panels",
-        "priceRange": "",
-        "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  },
+  {
+    "id": "724",
+    "name": "3D Wall Panel 724",
+    "category": "3d-wall-panels",
+    "priceRange": "",
+    "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
+    "colorName": "Steel@300x-100",
+    "variants": [
+      {
+        "id": "724-1",
         "colorName": "Steel@300x-100",
-        "variants": [
-            {
-                "id": "724-1",
-                "colorName": "Steel@300x-100",
-                "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 Steel@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-2",
-                "colorName": "almond sand mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-3",
-                "colorName": "chutney green mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-4",
-                "colorName": "mint crush mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-5",
-                "colorName": "moccasin mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-6",
-                "colorName": "velour gray mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp"
-                ]
-            },
-            {
-                "id": "724-7",
-                "colorName": "white mirror@300x-100",
-                "image": "/productimages/3d wall panels/724/724 white mirror@300x-100.webp",
-                "images": [
-                    "/productimages/3d wall panels/724/724 white mirror@300x-100.webp"
-                ]
-            }
-        ],
-        "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
-        "features": [
-            "Lightweight",
-            "Moisture Proof",
-            "Easy Installation"
-        ],
-        "specs": {
-            "size": "20x20inch",
-            "thickness": "0.90mm",
-            "material": "PVC",
-            "finish": "Matte Finish",
-            "weight": "0.2kg/panel"
-        },
-        "applications": [
-            "Banquet Hall",
-            "Royal Bedroom",
-            "Living Area"
+        "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 Steel@300x-100.webp"
         ]
-    }
+      },
+      {
+        "id": "724-2",
+        "colorName": "almond sand mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "724-3",
+        "colorName": "chutney green mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "724-4",
+        "colorName": "mint crush mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "724-5",
+        "colorName": "moccasin mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "724-6",
+        "colorName": "velour gray mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp"
+        ]
+      },
+      {
+        "id": "724-7",
+        "colorName": "white mirror@300x-100",
+        "image": "/productimages/3d wall panels/724/724 white mirror@300x-100.webp",
+        "images": [
+          "/productimages/3d wall panels/724/724 white mirror@300x-100.webp"
+        ]
+      }
+    ],
+    "description": "Architectural 3D wall panels that add depth and texture to any space. Easy glue-up installation with stunning geometric detailing in premium PVC.",
+    "features": [
+      "Lightweight",
+      "Moisture Proof",
+      "Easy Installation"
+    ],
+    "specs": {
+      "size": "20x20inch",
+      "thickness": "0.90mm",
+      "material": "PVC",
+      "finish": "Matte Finish",
+      "weight": "0.2kg/panel"
+    },
+    "applications": [
+      "Banquet Hall",
+      "Royal Bedroom",
+      "Living Area"
+    ]
+  }
 ]

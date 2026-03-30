@@ -1,18 +1,18 @@
 import { Product, Category, Testimonial, Project } from './types';
+// Data reload trigger
 
 export const CATEGORIES: Category[] = [
   {
-    id: 'ceiling-tiles',
+    id: '2x2-ceiling-tiles',
     title: 'Decorative Ceiling Tiles',
-    description: 'Transform overhead spaces with our premium PVC and mineral fiber ceiling tiles. Acoustic precision meets aesthetic brilliance.',
-    image: '/categoriesimg/DecorativeCeiling.png',
-    hideFromSidebar: true,
+    description: 'Modern, high-precision tiles designed for professional grid systems and contemporary residential interiors.',
+    image: '/categoriesimg/2x2-ceiling-tiles.png',
   },
   {
-    id: '2x2-ceiling-tiles',
-    title: '2x2 Ceiling Tiles',
-    description: 'Modern, high-precision 2x2 foot ceiling tiles designed for professional grid systems and contemporary residential interiors.',
-    image: '/categoriesimg/2x2-ceiling-tiles.png',
+    id: 'decorative-wall-panels',
+    title: 'Decorative Wall Panels',
+    description: 'Elegant, high-precision panels designed for professional installations and contemporary residential interiors.',
+    image: '/categoriesimg/DecorativeWall.png',
   },
   {
     id: 'wall-panels',
@@ -29,7 +29,7 @@ export const CATEGORIES: Category[] = [
   },
   {
     id: 'self-adhesive',
-    title: '20x20 Inch Self Adhesive Wall Panels',
+    title: 'Self Adhesive 3D Wall Panels',
     description: 'DIY-friendly luxury. Peel, stick, and transform your space in minutes with our realistic textures and durable finishes.',
     image: '/categoriesimg/Self-adhesive3DWallPAnels.png',
   },
@@ -62,7 +62,6 @@ export const CATEGORIES: Category[] = [
 
 import wallPanels3d from './src/data/categories/3d-wall-panels.json';
 import wallPanels from './src/data/categories/wall-panels.json';
-import ceilingTiles from './src/data/categories/ceiling-tiles.json';
 import largeFormat from './src/data/categories/large-format.json';
 import selfAdhesive from './src/data/categories/self-adhesive.json';
 import jharukha from './src/data/categories/jharukha.json';
@@ -75,13 +74,18 @@ const createSlug = (name: string) => name.toLowerCase().replace(/ /g, '-').repla
 export const PRODUCTS: Product[] = [
   ...wallPanels3d,
   ...wallPanels,
-  ...ceilingTiles,
   ...largeFormat,
   ...selfAdhesive,
   ...jharukha,
   ...ganeshDecor,
   ...charcoalLouvers,
-  ...ceilingTiles2x2
+  ...ceilingTiles2x2,
+  ...ceilingTiles2x2.map((p: any) => ({ 
+    ...p, 
+    id: `${p.id}-wall`, 
+    name: p.name.replace(/2x2 Ceiling Tile|Ceiling Tile|Tile/gi, 'Wall Panel'),
+    category: 'decorative-wall-panels' 
+  })),
 ].map((p: any) => ({
   ...p,
   slug: createSlug(p.name)

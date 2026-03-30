@@ -25,6 +25,7 @@ export interface Product {
     weight: string;
   };
   applications: string[];
+  extraImages?: string[];
 }
 
 export interface Category {

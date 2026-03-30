@@ -12,8 +12,9 @@ const ProductList = () => {
   const selectedCategory = searchParams.get('category') || 'all';
   const searchQuery = searchParams.get('q') || '';
   const selectedColors = useMemo(() => searchParams.get('colors')?.split(',') || [], [searchParams]);
-  const selectedSizes = useMemo(() => searchParams.get('sizes')?.split(',') || [], [searchParams]);
-  const selectedApps = useMemo(() => searchParams.get('apps')?.split(',') || [], [searchParams]);
+  const selectedSizes = useMemo(() => searchParams.get('sizes')?.split(',').filter(Boolean) || [], [searchParams]);
+  const selectedDepths = useMemo(() => searchParams.get('depths')?.split(',').filter(Boolean) || [], [searchParams]);
+  const selectedApps = useMemo(() => searchParams.get('apps')?.split(',').filter(Boolean) || [], [searchParams]);
 
   const [showFilters, setShowFilters] = useState(false);
   const [currentPage, setCurrentPage] = useState(1);
@@ -26,23 +27,38 @@ const ProductList = () => {
 
     const colors = new Set<string>();
     const sizes = new Set<string>();
+    const depths = new Set<string>();
     const apps = new Set<string>();
 
     productsInCat.forEach(p => {
       if (p.specs?.size) sizes.add(p.specs.size);
+      if (p.specs?.thickness) depths.add(p.specs.thickness);
       if (p.applications) p.applications.forEach(a => apps.add(a));
       if (p.variants) {
         p.variants.forEach(v => {
-          if (v.colorName) colors.add(v.colorName);
+          const isMockup = v.colorName?.toLowerCase().includes('mockup') || 
+                          v.colorName === '' || 
+                          v.colorName === '400' || 
+                          v.colorName?.toLowerCase() === p.id.toLowerCase() ||
+                          (v.image && v.image.split('/').pop()?.toLowerCase() === `${p.id.toLowerCase()}.webp`);
+          if (v.colorName && !isMockup) {
+            colors.add(v.colorName);
+          }
         });
       } else if (p.colorName) {
-        colors.add(p.colorName);
+        const isMockup = p.colorName.toLowerCase().includes('mockup') || 
+                        p.colorName === '' || 
+                        p.colorName === '400' || 
+                        p.colorName.toLowerCase() === p.id.toLowerCase() ||
+                        (p.image && p.image.split('/').pop()?.toLowerCase() === `${p.id.toLowerCase()}.webp`);
+        if (!isMockup) colors.add(p.colorName);
       }
     });
 
     return {
       colors: Array.from(colors).sort(),
       sizes: Array.from(sizes).sort(),
+      depths: Array.from(depths).sort(),
       apps: Array.from(apps).sort(),
     };
   }, [selectedCategory]);
@@ -89,7 +105,7 @@ const ProductList = () => {
   // Reset page when criteria change
   React.useEffect(() => {
     setCurrentPage(1);
-  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedApps]);
+  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedDepths, selectedApps]);
 
   // Derived state for filtering
   const filteredProducts = useMemo(() => {
@@ -124,6 +140,11 @@ const ProductList = () => {
       result = result.filter(p => selectedSizes.includes(p.specs?.size));
     }
 
+    // Filter by Depths
+    if (selectedDepths.length > 0) {
+      result = result.filter(p => selectedDepths.includes(p.specs?.thickness));
+    }
+
     // Filter by Applications
     if (selectedApps.length > 0) {
       result = result.filter(p => 
@@ -132,26 +153,21 @@ const ProductList = () => {
     }
 
     return result;
-  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedApps]);
+  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedDepths, selectedApps]);
 
   const totalVariantCount = useMemo(() => {
-    const uniqueImages = new Set<string>();
+    let count = 0;
     filteredProducts.forEach(p => {
       if (p.variants) {
-        // If color filter is active, only count variants that match selected colors
         const variantsToCount = selectedColors.length > 0
           ? p.variants.filter(v => selectedColors.includes(v.colorName))
           : p.variants;
-
-        variantsToCount.forEach(v => {
-          if (v.image) uniqueImages.add(v.image);
-          if (v.images) v.images.forEach(img => uniqueImages.add(img));
-        });
-      } else if (p.image) {
-        uniqueImages.add(p.image);
+        count += (variantsToCount?.length || 0);
+      } else {
+        count += 1;
       }
     });
-    return uniqueImages.size;
+    return count;
   }, [filteredProducts, selectedColors]);
 
   const totalPages = Math.ceil(filteredProducts.length / PRODUCTS_PER_PAGE);
@@ -238,7 +254,7 @@ const ProductList = () => {
                 {/* Clear All Header */}
                 <div className="flex items-center justify-between mb-6 pb-4 border-b border-gray-100">
                   <h3 className="font-bold text-[10px] uppercase tracking-[0.2em] text-secondary">Filters</h3>
-                  {(selectedColors.length > 0 || selectedSizes.length > 0 || selectedApps.length > 0 || searchQuery) && (
+                  {(selectedColors.length > 0 || selectedSizes.length > 0 || selectedDepths.length > 0 || selectedApps.length > 0 || searchQuery) && (
                     <button 
                       onClick={() => setSearchParams({ category: selectedCategory === 'all' ? '' : selectedCategory })}
                       className="text-[10px] font-bold text-accent hover:underline uppercase tracking-tighter"
@@ -310,6 +326,26 @@ const ProductList = () => {
                   </div>
                 )}
 
+                {/* Depth Filters */}
+                {filterCriteria.depths.length > 0 && (
+                  <div className="mb-8">
+                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Depth</h4>
+                    <div className="space-y-1 text-sm text-secondary">
+                      {filterCriteria.depths.map(depth => (
+                        <label key={depth} className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
+                          <input 
+                            type="checkbox" 
+                            checked={selectedDepths.includes(depth)}
+                            onChange={() => toggleFilter(selectedDepths, 'depths', depth)}
+                            className="w-4 h-4 rounded text-primary focus:ring-primary border-gray-300" 
+                          />
+                          <span className="text-xs">{depth}</span>
+                        </label>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {/* Color Filters */}
                 {filterCriteria.colors.length > 0 && (
                   <div className="mb-4">
@@ -351,13 +387,25 @@ const ProductList = () => {
                 <>
                   <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                     {paginatedProducts.map(product => {
-                      // Determine which variant/image to show based on selected colors
+                      const validVariants = (product.variants || []).filter(v => {
+                        const isMockup = v.colorName?.toLowerCase().includes('mockup') || 
+                                        v.colorName === '' || 
+                                        v.colorName === '400' || 
+                                        v.colorName?.toLowerCase() === product.id.toLowerCase() ||
+                                        (v.image && v.image.split('/').pop()?.toLowerCase() === `${product.id.toLowerCase()}.webp`);
+                        return !isMockup;
+                      });
+
                       const matchedVariant = selectedColors.length > 0 
-                        ? (product.variants?.find(v => selectedColors.includes(v.colorName)) || null)
+                        ? (validVariants.find(v => selectedColors.includes(v.colorName)) || null)
                         : null;
                       
-                      const displayImage = matchedVariant?.image || product.image;
-                      const displayColor = matchedVariant?.colorName || product.colorName;
+                      // Determination for visual variety: pick a variant based on ID hash if no color selected
+                      const varietyIndex = product.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % (validVariants.length || 1);
+                      const defaultVariant = validVariants[varietyIndex] || validVariants[0];
+
+                      const displayImage = matchedVariant?.image || defaultVariant?.image || product.image;
+                      const displayColor = matchedVariant?.colorName || defaultVariant?.colorName || product.colorName;
                       const detailUrl = matchedVariant 
                         ? `/products/${product.slug}?color=${encodeURIComponent(matchedVariant.colorName)}`
                         : `/products/${product.slug}`;

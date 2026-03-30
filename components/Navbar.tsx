@@ -39,7 +39,7 @@ const Navbar = () => {
                         <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-xl py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 border border-gray-100 mt-2 overflow-hidden">
                             <Link to="/products" className="block px-6 py-3 text-xs font-bold text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">All Products</Link>
                             <div className="h-px bg-gray-100 my-1 mx-6"></div>
-                            {CATEGORIES.map(cat => (
+                            {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
                                 <Link key={cat.id} to={`/products?category=${cat.id}`} className="block px-6 py-3 text-xs font-bold text-gray-600 hover:text-accent hover:bg-gray-50 uppercase tracking-wide">
                                     {cat.title}
                                 </Link>
@@ -83,7 +83,7 @@ const Navbar = () => {
                         <Link to="/" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Home</Link>
                         <div className="space-y-4">
                             <p className="text-xs font-black text-secondary uppercase tracking-widest">Products</p>
-                            {CATEGORIES.map(cat => (
+                            {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
                                 <Link key={cat.id} to={`/products?category=${cat.id}`} className="block text-sm font-bold pl-4 border-l-2 border-transparent hover:border-accent transition-colors text-primary">
                                     {cat.title}
                                 </Link>

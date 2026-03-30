@@ -40,7 +40,6 @@ const COLOR_PALETTE = [
   { name: 'Pearl White Series', color: '#F5F5F5', image: '/colours/white.webp' },
   { name: 'Multicolor Series', color: '#824E2E', image: '/colours/wooden.webp' },
   { name: 'Patels Series', color: '#FFD1DC', image: '/colours/pastel.webp' },
-  { name: 'Artistic Series', color: '#B5A642', image: '/colours/brass.webp' },
 ];
 
 // YouTube Shorts data
@@ -406,6 +405,7 @@ const Home = () => {
             <p className="text-base md:text-lg leading-relaxed text-secondary max-w-2xl mx-auto">Versatile solutions for every sector, tailored to your needs.</p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
+            {/* Application Areas - Immersive Gallery */}
             {[
               { name: 'Residential', image: '/residential.webp' },
               { name: 'Commercial', image: '/Commercial.webp' },
@@ -414,7 +414,11 @@ const Home = () => {
               { name: 'Film Sets', image: '/FilmSets.webp' },
               { name: 'Events', image: '/Events.webp' }
             ].map((app, idx) => (
-              <div key={idx} className="bg-white border border-gray-100 p-2 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-500 rounded-3xl group shadow-sm overflow-hidden">
+              <Link 
+                key={idx} 
+                to={`/products?apps=${encodeURIComponent(app.name)}`}
+                className="bg-white border border-gray-100 p-2 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-500 rounded-3xl group shadow-sm overflow-hidden"
+              >
                 <div className="aspect-[3/4] overflow-hidden rounded-2xl mb-3 bg-gray-50">
                   <img
                     src={app.image}
@@ -427,7 +431,7 @@ const Home = () => {
                     {app.name}
                   </span>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
         </div>
@@ -589,12 +593,12 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-3 sm:grid-cols-6 gap-6 md:gap-10 max-w-5xl mx-auto px-4">
+          <div className="flex flex-wrap justify-center gap-6 md:gap-10 max-w-5xl mx-auto px-4">
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
                 to={`/products?color=${item.name.toLowerCase().replace(/ /g, '-')}`}
-                className="group flex flex-col items-center"
+                className="group flex flex-col items-center w-24 md:w-36"
               >
                 <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border border-gray-100">
                   <img 
