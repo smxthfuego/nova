@@ -123,48 +123,53 @@ const Home = () => {
           ))}
         </div>
 
-        <div className="container relative z-20 text-center px-4 pt-10">
-          <div className="max-w-4xl mx-auto flex flex-col items-center animate-fade-in-up">
-            <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.5s_forwards]">
-              <span className="inline-block py-1.5 px-5 border border-white/20 rounded-full text-[10px] md:text-xs font-bold tracking-[0.25em] uppercase text-white/90 backdrop-blur-md bg-white/5">
-                Est. 2019 • Architectural Excellence
-              </span>
-            </div>
-
-            <h1 className="text-5xl md:text-7xl lg:text-8xl font-serif font-medium tracking-tight mb-8 leading-[1.1] text-white drop-shadow-2xl">
-              {HERO_SLIDES[currentSlide].title.split(' ').slice(0, -1).join(' ')} <br className="hidden md:block" />
-              <span className="bg-gradient-to-r from-white via-white to-white/60 bg-clip-text text-transparent">
-                {HERO_SLIDES[currentSlide].title.split(' ').slice(-1)}
-              </span>
-            </h1>
-
-            <div className="space-y-4 mb-12">
-              <p className="text-base md:text-xl text-gray-300 font-light max-w-2xl mx-auto leading-relaxed">
-                {HERO_SLIDES[currentSlide].subtitle}
-              </p>
-            </div>
-
-          </div>
-        </div>
 
         {/* CTAs - Realigned to Bottom Right */}
-        <div className="absolute bottom-8 right-8 z-30 flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
-          <Link to="/products" className="group">
-            <div className="relative px-6 py-3 bg-accent overflow-hidden rounded-full transition-all duration-300 hover:shadow-[0_0_30px_rgba(75,153,173,0.5)] hover:scale-105">
-              <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-              <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white">
-                Explore Collections <ArrowRight size={14} className="ml-2 transition-transform group-hover:translate-x-1" />
-              </span>
-            </div>
-          </Link>
+        <div className="absolute bottom-10 right-8 z-30 flex flex-col items-end">
+          <div className="max-w-[20rem] md:max-w-md mb-4 text-right transform transition-all duration-700 animate-fade-in-right">
+             <motion.h2 
+                key={currentSlide}
+                initial={{ opacity: 0 }}
+                animate={{ opacity: 1 }}
+                transition={{ duration: 0.5 }}
+                className="text-lg md:text-xl lg:text-2xl font-light text-white tracking-widest leading-tight uppercase" 
+                style={{ textWrap: 'balance' } as React.CSSProperties}
+             >
+                {HERO_SLIDES[currentSlide].title.split('').map((char, index) => (
+                  <motion.span
+                    key={index}
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    transition={{
+                      duration: 0.05,
+                      delay: index * 0.03,
+                      ease: "easeIn"
+                    }}
+                  >
+                    {char}
+                  </motion.span>
+                ))}
+             </motion.h2>
+          </div>
 
-          <Link to="/dealers" className="group">
-            <div className="relative px-6 py-3 bg-transparent border border-white/40 overflow-hidden rounded-full transition-all duration-300 hover:bg-white hover:text-primary hover:border-white hover:scale-105 backdrop-blur-md">
-              <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white group-hover:text-primary transition-colors">
-                Dealer network
-              </span>
-            </div>
-          </Link>
+          <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
+            <Link to="/products" className="group">
+              <div className="relative px-6 py-3 bg-accent overflow-hidden rounded-full transition-all duration-300 hover:shadow-[0_0_30px_rgba(75,153,173,0.5)] hover:scale-105">
+                <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+                <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white">
+                  Explore Collections <ArrowRight size={14} className="ml-2 transition-transform group-hover:translate-x-1" />
+                </span>
+              </div>
+            </Link>
+
+            <Link to="/dealers" className="group">
+              <div className="relative px-6 py-3 bg-transparent border border-white/40 overflow-hidden rounded-full transition-all duration-300 hover:bg-white hover:text-primary hover:border-white hover:scale-105 backdrop-blur-md">
+                <span className="relative flex items-center justify-center font-bold tracking-[0.1em] text-[10px] md:text-xs uppercase text-white group-hover:text-primary transition-colors">
+                  Dealer network
+                </span>
+              </div>
+            </Link>
+          </div>
         </div>
 
         {/* Scroll Indicator */}
@@ -192,7 +197,7 @@ const Home = () => {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
 
-              {cat.id !== '3d-wall-panels' && (
+              {cat.id !== '3d-wall-panels' && cat.id !== 'charcoal-louvers' && (
                 <div className="absolute top-4 right-4 z-20">
                   <span className="bg-[#E53935]/90 backdrop-blur-md text-white text-[7px] md:text-[9px] font-bold px-2.5 py-1 rounded-full shadow-lg uppercase tracking-wider block transform transition-transform border border-white/20">
                     Class A Fire Rated
