@@ -11,26 +11,10 @@ import { Helmet } from 'react-helmet-async';
 
 // Hero slider images
 const HERO_SLIDES = [
-  {
-    image: '/A.webp',
-    title: 'Decorative Ceiling Tiles',
-    subtitle: 'Where architectural precision meets timeless elegance.',
-  },
-  {
-    image: '/B.webp',
-    title: '20x20 Inch Self Adhesive Wall Panels',
-    subtitle: 'Elevate your interiors with our 20x20 inch self adhesive wall panels.',
-  },
-  {
-    image: '/C.webp',
-    title: '3D Wall Panels',
-    subtitle: 'Create stunning feature walls that demand attention.',
-  },
-  {
-    image: '/D.webp',
-    title: '20x40 Inch Self Adhesive Wall Panels',
-    subtitle: 'Crafting sophisticated environments with premium materials.',
-  },
+  { image: '/hero1.webp' },
+  { image: '/hero2.webp' },
+  { image: '/hero3.webp' },
+  { image: '/hero4.webp' },
 ];
 
 // Color palette for Select by Color section
@@ -92,7 +76,7 @@ const Home = () => {
             <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/50 z-10"></div>
             <img
               src={slide.image}
-              alt={slide.title}
+              alt="Nova Decorative"
               className="w-full h-full object-cover scale-105"
             />
           </div>
@@ -124,34 +108,8 @@ const Home = () => {
         </div>
 
 
-        {/* CTAs - Realigned to Bottom Right */}
+        {/* CTAs - Bottom Right */}
         <div className="absolute bottom-10 right-8 z-30 flex flex-col items-end">
-          <div className="max-w-[20rem] md:max-w-md mb-4 text-right transform transition-all duration-700 animate-fade-in-right">
-             <motion.h2 
-                key={currentSlide}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ duration: 0.5 }}
-                className="text-lg md:text-xl lg:text-2xl font-light text-white tracking-widest leading-tight uppercase" 
-                style={{ textWrap: 'balance' } as React.CSSProperties}
-             >
-                {HERO_SLIDES[currentSlide].title.split('').map((char, index) => (
-                  <motion.span
-                    key={index}
-                    initial={{ opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{
-                      duration: 0.05,
-                      delay: index * 0.03,
-                      ease: "easeIn"
-                    }}
-                  >
-                    {char}
-                  </motion.span>
-                ))}
-             </motion.h2>
-          </div>
-
           <div className="flex flex-col sm:flex-row space-y-3 sm:space-y-0 sm:space-x-4">
             <Link to="/products" className="group">
               <div className="relative px-6 py-3 bg-accent overflow-hidden rounded-full transition-all duration-300 hover:shadow-[0_0_30px_rgba(75,153,173,0.5)] hover:scale-105">
@@ -258,7 +216,7 @@ const Home = () => {
 
             <div className="order-1 lg:order-2 relative">
               <div className="relative aspect-[4/3] w-full bg-gray-100 overflow-hidden rounded-2xl shadow-lg">
-                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000&auto=format&fit=crop" alt="Quality Manufacturing" className="w-full h-full object-cover" />
+                <img src="/why nov decor.webp" alt="Why Nova Decorative" className="w-full h-full object-cover" />
                 <div className="absolute bottom-4 left-4 right-4 sm:right-auto bg-white/95 backdrop-blur-md p-4 rounded-xl shadow-lg border border-gray-100 flex items-center gap-4">
                   <div className="text-center px-2">
                     <span className="block text-2xl font-bold text-primary leading-none mb-1">7+</span>
@@ -525,7 +483,7 @@ const Home = () => {
             </div>
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop"
+                src="/sample section img.webp"
                 alt="Product Samples"
                 className="w-full h-full object-cover transform hover:scale-105 transition-transform duration-700"
               />
@@ -917,8 +875,8 @@ const Home = () => {
             <div className="order-1 lg:order-2 relative">
               <div className="relative aspect-[16/10] rounded-3xl overflow-hidden shadow-lg luxury-shadow group">
                 <img
-                  src="https://images.unsplash.com/photo-1615529182904-14819c35db37?q=80&w=2000&auto=format&fit=crop"
-                  alt="Premium Interior Advantage"
+                  src="/fire A rated section img.webp"
+                  alt="Fire A Rated Premium Interior"
                   className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/40 via-transparent to-transparent opacity-50"></div>

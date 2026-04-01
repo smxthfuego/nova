@@ -6,13 +6,13 @@ export const CATEGORIES: Category[] = [
     id: '2x2-ceiling-tiles',
     title: 'Decorative Ceiling Tiles',
     description: 'Modern, high-precision tiles designed for professional grid systems and contemporary residential interiors.',
-    image: '/categoriesimg/2x2-ceiling-tiles.png',
+    image: '/pc-dct.webp',
   },
   {
     id: 'decorative-wall-panels',
     title: 'Decorative Wall Panels',
     description: 'Elegant, high-precision panels designed for professional installations and contemporary residential interiors.',
-    image: '/categoriesimg/DecorativeWall.png',
+    image: '/pc-dwp.webp',
   },
   {
     id: 'self-adhesive',
@@ -30,7 +30,7 @@ export const CATEGORIES: Category[] = [
     id: '3d-wall-panels',
     title: '3D Wall Panels',
     description: 'Add depth and architectural character with our signature 3D wall panels. Create stunning feature walls that demand attention.',
-    image: '/categoriesimg/3DWallPanels.png',
+    image: '/pc-3dwp.webp',
   },
   {
     id: 'jharukha',

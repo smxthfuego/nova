@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { PRODUCTS, CATEGORIES } from '../data';
@@ -7,7 +7,15 @@ import { Helmet } from 'react-helmet-async';
 
 const PRODUCTS_PER_PAGE = 12;
 
+const HERO_IMAGES = ['/1.jpg', '/2.jpg', '/3.jpg', '/4.jpg'];
+
 const ProductList = () => {
+  const [heroSlide, setHeroSlide] = useState(0);
+
+  useEffect(() => {
+    const t = setInterval(() => setHeroSlide(p => (p + 1) % HERO_IMAGES.length), 5000);
+    return () => clearInterval(t);
+  }, []);
   const [searchParams, setSearchParams] = useSearchParams();
   const selectedCategory = searchParams.get('category') || 'all';
   const searchQuery = searchParams.get('q') || '';
@@ -193,16 +201,33 @@ const ProductList = () => {
       </Helmet>
       {/* Hero Section - Immersive Full Viewport */}
       <section className="relative h-screen min-h-[600px] w-full flex items-center justify-center overflow-hidden">
-        {/* Background Image Layer */}
+        {/* Background Image Slider */}
         <div className="absolute inset-0 z-0">
-          <img
-            src="/collections-hero-full.png"
-            alt="Collections Background"
-            className="w-full h-full object-cover object-center scale-[1.01]"
-          />
-          {/* Subtle Contrast Gradient for depth and text legibility */}
+          {HERO_IMAGES.map((src, i) => (
+            <img
+              key={i}
+              src={src}
+              alt="Collections Background"
+              className={`absolute inset-0 w-full h-full object-cover object-center scale-[1.01] transition-opacity duration-1000 ${i === heroSlide ? 'opacity-100' : 'opacity-0'}`}
+            />
+          ))}
           <div className="absolute inset-0 bg-black/40"></div>
           <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/60"></div>
+        </div>
+
+        {/* Slider Arrows */}
+        <button onClick={() => setHeroSlide(p => (p - 1 + HERO_IMAGES.length) % HERO_IMAGES.length)} className="absolute left-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all">
+          <ChevronLeft className="w-6 h-6 text-white" />
+        </button>
+        <button onClick={() => setHeroSlide(p => (p + 1) % HERO_IMAGES.length)} className="absolute right-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all">
+          <ChevronRight className="w-6 h-6 text-white" />
+        </button>
+
+        {/* Dots */}
+        <div className="absolute bottom-24 left-1/2 -translate-x-1/2 z-30 flex gap-2">
+          {HERO_IMAGES.map((_, i) => (
+            <button key={i} onClick={() => setHeroSlide(i)} className={`h-2 rounded-full transition-all ${i === heroSlide ? 'bg-white w-8' : 'bg-white/50 w-2'}`} />
+          ))}
         </div>
 
         <div className="container relative z-10 text-center px-4 animate-fade-in">
