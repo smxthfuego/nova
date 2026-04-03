@@ -7,12 +7,14 @@ export const CATEGORIES: Category[] = [
     title: 'Decorative Ceiling Tiles',
     description: 'Modern, high-precision tiles designed for professional grid systems and contemporary residential interiors.',
     image: '/pc-dct.webp',
+    totalImages: 778,
   },
   {
     id: 'decorative-wall-panels',
     title: 'Decorative Wall Panels',
     description: 'Elegant, high-precision panels designed for professional installations and contemporary residential interiors.',
     image: '/pc-dwp.webp',
+    totalImages: 778,
   },
   {
     id: 'self-adhesive',
@@ -25,12 +27,14 @@ export const CATEGORIES: Category[] = [
     title: '20x40 Inch Self Adhesive Panels',
     description: 'Grand scale panels for commercial lobbies and expansive feature walls. Seamless elegance for high-impact interiors.',
     image: '/categoriesimg/20x40.png',
+    totalImages: 129,
   },
   {
     id: '3d-wall-panels',
     title: '3D Wall Panels',
     description: 'Add depth and architectural character with our signature 3D wall panels. Create stunning feature walls that demand attention.',
     image: '/pc-3dwp.webp',
+    totalImages: 190,
   },
   {
     id: 'jharukha',

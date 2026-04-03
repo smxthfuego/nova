@@ -167,9 +167,17 @@ const ProductList = () => {
     let count = 0;
     filteredProducts.forEach(p => {
       if (p.variants) {
+        const validVariants = p.variants.filter(v => {
+          const isMockup = v.colorName?.toLowerCase().includes('mockup') ||
+                          v.colorName === '' ||
+                          v.colorName === '400' ||
+                          v.colorName?.toLowerCase() === p.id.toLowerCase() ||
+                          (v.image && v.image.split('/').pop()?.toLowerCase() === `${p.id.toLowerCase()}.webp`);
+          return !isMockup;
+        });
         const variantsToCount = selectedColors.length > 0
-          ? p.variants.filter(v => selectedColors.includes(v.colorName))
-          : p.variants;
+          ? validVariants.filter(v => selectedColors.includes(v.colorName))
+          : validVariants;
         count += (variantsToCount?.length || 0);
       } else {
         count += 1;
@@ -398,7 +406,11 @@ const ProductList = () => {
               {/* Result Summary */}
               <div className="mb-6 flex items-center justify-between border-b border-gray-100 pb-4">
                 <span className="text-[10px] max-md:text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/60">
-                  Showing {totalVariantCount} Options across {filteredProducts.length} {filteredProducts.length === 1 ? 'Product' : 'Products'}
+                  {(() => {
+                    const cat = CATEGORIES.find(c => c.id === selectedCategory);
+                    const displayCount = cat?.totalImages ?? totalVariantCount;
+                    return `Showing ${displayCount} Options across ${filteredProducts.length} ${filteredProducts.length === 1 ? 'Product' : 'Products'}`;
+                  })()}
                 </span>
 
                 {selectedCategory !== 'all' && (

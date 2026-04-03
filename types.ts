@@ -35,6 +35,7 @@ export interface Category {
   image: string;
   hideFromSidebar?: boolean;
   hideFromHome?: boolean;
+  totalImages?: number;
 }
 
 export interface Testimonial {

@@ -6,7 +6,7 @@ import { PRODUCTS } from '../data';
 import {
   ArrowLeft,
   ChevronRight,
-  Download,
+  BookOpen,
   Layers,
   Search,
   ShieldCheck,
@@ -307,8 +307,8 @@ const ProductDetail = () => {
                 {/* Secondary row */}
                 <div className="flex flex-wrap gap-4">
                   <button className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200">
-                    <Download size={14} />
-                    <span>Spec Sheet</span>
+                    <BookOpen size={14} />
+                    <span>Brochure</span>
                   </button>
                   <button className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200">
                     <Layers size={14} />

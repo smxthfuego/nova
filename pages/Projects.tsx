@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { Layout } from '../components/Layout';
 import { PROJECTS } from '../data';
 import { Search, X, ChevronLeft, ChevronRight, MapPin, ArrowRight } from 'lucide-react';
@@ -53,6 +53,17 @@ const Projects = () => {
     setCurrentImageIndex(0);
     document.body.style.overflow = 'auto';
   };
+
+  // Close on Escape key
+  useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') closeModal();
+      if (e.key === 'ArrowRight') nextImage();
+      if (e.key === 'ArrowLeft') prevImage();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [selectedProject]);
 
   const nextImage = () => {
     if (selectedProject?.images) {
@@ -153,6 +164,11 @@ const Projects = () => {
           </div>
 
           {/* Projects Grid - 4 columns (LG) */}
+          <div className="mb-4 text-center">
+            <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary/60">
+              Showing {Math.min(currentPage * ITEMS_PER_PAGE, filteredProjects.length)} of {filteredProjects.length} {filteredProjects.length === 1 ? 'Image' : 'Images'}
+            </span>
+          </div>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
             {currentProjects.map((project) => (
               <div
@@ -237,7 +253,7 @@ const Projects = () => {
       {/* Image Gallery Modal */}
       {selectedProject && (
         <div
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-8"
+          className="fixed inset-0 z-[100] flex items-center justify-center p-2 md:p-4"
           onClick={closeModal}
         >
           {/* Backdrop with extreme blur for focus */}
@@ -245,10 +261,10 @@ const Projects = () => {
 
           {/* Modal Container */}
           <div
-            className="relative w-full max-w-6xl h-full flex flex-col items-center justify-center animate-zoom-in"
+            className="relative w-full max-w-6xl max-h-[95vh] flex flex-col items-center justify-center animate-zoom-in"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Close Button - Premium Glass Style */}
+            {/* Close Button */}
             <button
               onClick={closeModal}
               className="absolute top-0 right-0 z-20 p-3 bg-white/10 backdrop-blur-md rounded-full text-white hover:bg-white/20 transition-all hover:rotate-90 group"
@@ -256,14 +272,13 @@ const Projects = () => {
               <X className="w-6 h-6" />
             </button>
 
-            {/* Main Content Area */}
-            <div className="relative w-full h-[70vh] md:h-[80vh] flex items-center justify-center">
-              {/* Image with smooth transition */}
+            {/* Main Image Area */}
+            <div className="relative w-full flex items-center justify-center" style={{ maxHeight: '80vh' }}>
               <img
                 key={`${selectedProject.id}-${currentImageIndex}`}
                 src={selectedProject.images?.[currentImageIndex] || selectedProject.image}
                 alt={`${selectedProject.title}`}
-                className="max-w-full max-h-full object-contain shadow-2xl rounded-lg animate-fade-in"
+                className="max-w-full max-h-[80vh] w-auto h-auto object-contain shadow-2xl rounded-lg animate-fade-in"
               />
 
               {/* Navigation Arrows - Floating Style */}
