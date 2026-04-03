@@ -65,7 +65,7 @@ const Home = () => {
         <link rel="canonical" href="https://nova-decorative.com/" />
       </Helmet>
       {/* Hero Section with Slider - Full Viewport */}
-      <section className="snap-section-hero relative bg-primary overflow-hidden h-screen flex items-center justify-center">
+      <section className="snap-section-hero relative bg-primary overflow-hidden h-screen max-md:h-[80vh] flex items-center justify-center">
         {/* Slider Images */}
         {HERO_SLIDES.map((slide, index) => (
           <div
@@ -139,10 +139,10 @@ const Home = () => {
       {/* Category Highlights - Enlarged Premium Grid */}
       <Section variant="content" className="bg-white !py-12 md:!py-24 !min-h-0">
         <div className="mb-10 md:mb-16 text-center mx-4">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-light tracking-tight mb-4 text-primary">
-            Product  <span className="text-accent">Categories</span>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl max-md:text-2xl font-light tracking-tight mb-4 text-primary">
+            Product <span className="text-accent">Categories</span>
           </h2>
-          <p className="text-sm md:text-base text-secondary max-w-2xl mx-auto leading-relaxed">Explore our range of premium surface solutions, architecturally engineered for modern excellence.</p>
+          <p className="text-sm md:text-base max-md:text-xs text-secondary max-w-2xl mx-auto leading-relaxed">Explore our range of premium surface solutions, architecturally engineered for modern excellence.</p>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 max-w-7xl mx-auto px-4 md:px-8">
@@ -177,9 +177,9 @@ const Home = () => {
       </Section>
 
       {/* Why Choose Nova - 6 Reasons */}
-      <section className="snap-section-content bg-white border-t border-gray-100">
+      <section className="snap-section-content bg-white border-t border-gray-100 max-md:py-12">
         <div className="container">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-center">
+          <div className="grid grid-cols-2 max-lg:grid-cols-1 gap-8 lg:gap-16 items-center">
             <div className="order-2 lg:order-1">
               <div className="mb-6">
                 <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-4 text-primary">Why <span className="text-accent">Nova Decorative</span>?</h2>
@@ -242,17 +242,17 @@ const Home = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 1.2, ease: [0.23, 1, 0.32, 1] }}
-              className="max-w-xl"
+              className="max-w-xl max-md:text-center"
             >
               <div className="mb-3 opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards]">
                 <span className="inline-block py-1 px-4 border border-accent/100 rounded-full text-[9px] font-bold tracking-[0.3em] uppercase text-accent bg-accent/5">
                   Curated Excellence
                 </span>
               </div>
-              <h2 className="text-3xl md:text-5xl font-light tracking-tight mb-4 text-primary leading-[1.1]">
+              <h2 className="text-3xl md:text-5xl max-md:text-2xl font-light tracking-tight mb-4 text-primary leading-[1.1]">
                 Trending <span className="text-secondary italic font-serif opacity-70">Now</span>
               </h2>
-              <p className="text-base md:text-lg text-secondary/80 font-light leading-relaxed max-w-md">
+              <p className="text-base md:text-lg max-md:text-xs text-secondary/80 font-light leading-relaxed max-w-md mx-auto">
                 A thoughtfully selected ensemble of our most coveted designs.
               </p>
             </motion.div>
@@ -277,8 +277,8 @@ const Home = () => {
             </motion.div>
           </div>
 
-          {/* Editorial Grid - Desktop */}
-          <div className="hidden md:grid grid-cols-4 gap-6 lg:gap-10 items-center pb-4">
+          {/* Editorial Grid - Responsive (2x2 on Mobile/Tablet) */}
+          <div className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-2 gap-6 lg:gap-10 items-center pb-4">
             {(() => {
               const categoriesToFeature = [
                 '2x2-ceiling-tiles',
@@ -341,8 +341,8 @@ const Home = () => {
             })()}
           </div>
 
-          {/* Swipable Luxury Panels - Mobile */}
-          <div className="md:hidden">
+          {/* Mobile Swiper (Optional/Disabled in favor of Grid) */}
+          <div className="md:hidden hidden">
             <div className="luxury-scroll -mx-6 px-6 gap-4 pb-12">
               {(() => {
                 const categoriesToFeature = [
@@ -526,7 +526,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 max-w-5xl mx-auto">
+          <div className="grid grid-cols-2 max-md:grid-cols-1 gap-8 md:gap-12 max-w-5xl mx-auto">
             {/* Become a Dealer */}
             <div className="relative bg-white/5 backdrop-blur-lg p-10 md:p-12 rounded-[2.5rem] shadow-2xl border border-white/10 hover:border-white/20 transition-all duration-500 group overflow-hidden">
               {/* Branding gradient "sun ray" from top right */}
@@ -602,7 +602,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-6 md:gap-10 max-w-5xl mx-auto px-4">
+          <div className="flex flex-wrap justify-center gap-6 md:gap-10 max-w-5xl mx-auto px-4 max-md:grid max-md:grid-cols-2 max-md:gap-4">
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
@@ -726,9 +726,9 @@ const Home = () => {
       <section className="py-16 md:py-24 bg-white border-t border-gray-100">
         <div className="container">
           <div className="max-w-4xl mx-auto">
-            <div className="bg-primary rounded-3xl p-10 md:p-14 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
+            <div className="bg-primary rounded-3xl p-10 md:p-14 max-md:p-8 flex flex-col md:flex-row items-center gap-10 shadow-2xl relative overflow-hidden">
               <div className="absolute top-0 right-0 w-64 h-64 bg-accent/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
-              <div className="flex-shrink-0 w-full max-w-[280px] md:max-w-[380px] relative z-10 group">
+              <div className="flex-shrink-0 w-full max-w-[280px] md:max-w-[380px] max-md:max-w-full relative z-10 group">
                 <div className="w-full aspect-square relative flex items-center justify-center transform group-hover:scale-105 transition-transform duration-700 ease-out">
                   <svg viewBox="0 0 400 400" className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
                     <defs>

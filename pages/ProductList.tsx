@@ -216,10 +216,10 @@ const ProductList = () => {
         </div>
 
         {/* Slider Arrows */}
-        <button onClick={() => setHeroSlide(p => (p - 1 + HERO_IMAGES.length) % HERO_IMAGES.length)} className="absolute left-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all">
+        <button onClick={() => setHeroSlide(p => (p - 1 + HERO_IMAGES.length) % HERO_IMAGES.length)} className="absolute left-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all hidden md:block">
           <ChevronLeft className="w-6 h-6 text-white" />
         </button>
-        <button onClick={() => setHeroSlide(p => (p + 1) % HERO_IMAGES.length)} className="absolute right-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all">
+        <button onClick={() => setHeroSlide(p => (p + 1) % HERO_IMAGES.length)} className="absolute right-6 top-1/2 -translate-y-1/2 z-30 p-3 bg-white/10 backdrop-blur-sm rounded-full hover:bg-white/20 transition-all hidden md:block">
           <ChevronRight className="w-6 h-6 text-white" />
         </button>
 
@@ -232,10 +232,10 @@ const ProductList = () => {
 
         <div className="container relative z-10 text-center px-4 animate-fade-in">
           <div className="max-w-5xl mx-auto space-y-8">
-            <h1 className="text-6xl md:text-8xl lg:text-9xl font-serif font-medium tracking-tight text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.6)]">
-              Our <span className="text-secondary italic">Collections</span>
+            <h1 className="text-6xl md:text-8xl lg:text-9xl max-md:text-4xl max-sm:text-3xl font-serif font-medium tracking-tight text-white drop-shadow-[0_15px_30px_rgba(0,0,0,0.6)]">
+              Our <span className="italic bg-clip-text text-transparent bg-gradient-to-r from-accent via-white to-accent animate-shine">Collections</span>
             </h1>
-            <p className="text-xl md:text-3xl text-white/95 font-light leading-relaxed max-w-4xl mx-auto drop-shadow-lg">
+            <p className="text-xl md:text-3xl max-md:text-sm text-white/95 font-light leading-relaxed max-w-4xl mx-auto drop-shadow-lg px-4">
               Architectural surface solutions that redefine the boundary between imagination and reality.
             </p>
           </div>
@@ -397,7 +397,7 @@ const ProductList = () => {
             <div className="flex-grow">
               {/* Result Summary */}
               <div className="mb-6 flex items-center justify-between border-b border-gray-100 pb-4">
-                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-secondary/60">
+                <span className="text-[10px] max-md:text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/60">
                   Showing {totalVariantCount} Options across {filteredProducts.length} {filteredProducts.length === 1 ? 'Product' : 'Products'}
                 </span>
 
@@ -478,35 +478,43 @@ const ProductList = () => {
                     })}
                   </div>
 
-                  {/* Pagination Controls */}
+                  {/* Pagination Controls - Responsive Scaling */}
                   {totalPages > 1 && (
-                    <div className="mt-12 flex items-center justify-center gap-2">
+                    <div className="mt-12 flex items-center justify-center gap-2 max-sm:gap-1.5 px-4 overflow-hidden">
                       <button
                         onClick={() => { setCurrentPage(prev => Math.max(1, prev - 1)); scrollToTop(); }}
                         disabled={currentPage === 1}
-                        className="p-2 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
+                        className="p-2 max-sm:p-1.5 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
                       >
-                        <ChevronLeft size={20} />
+                        <ChevronLeft size={18} />
                       </button>
 
-                      <div className="flex items-center gap-1">
-                        {[...Array(totalPages)].map((_, i) => (
-                          <button
-                            key={i + 1}
-                            onClick={() => { setCurrentPage(i + 1); scrollToTop(); }}
-                            className={`w-10 h-10 rounded-lg text-sm font-medium transition-all ${currentPage === i + 1 ? 'bg-primary text-white shadow-lg' : 'hover:bg-gray-50 text-secondary border border-gray-200'}`}
-                          >
-                            {i + 1}
-                          </button>
-                        ))}
+                      <div className="flex items-center gap-1.5 max-sm:gap-1">
+                        {(() => {
+                          const range = [];
+                          const delta = 2; // Show +/- 2 pages (approx 5 buttons) on all screens
+                          for (let i = Math.max(1, currentPage - delta); i <= Math.min(totalPages, currentPage + delta); i++) {
+                            range.push(i);
+                          }
+
+                          return range.map((pageNum) => (
+                            <button
+                              key={pageNum}
+                              onClick={() => { setCurrentPage(pageNum); scrollToTop(); }}
+                              className={`w-10 h-10 max-sm:w-8 max-sm:h-8 rounded-lg text-sm max-sm:text-xs font-medium transition-all ${currentPage === pageNum ? 'bg-primary text-white shadow-lg' : 'hover:bg-gray-50 text-secondary border border-gray-200'}`}
+                            >
+                              {pageNum}
+                            </button>
+                          ));
+                        })()}
                       </div>
 
                       <button
                         onClick={() => { setCurrentPage(prev => Math.min(totalPages, prev + 1)); scrollToTop(); }}
                         disabled={currentPage === totalPages}
-                        className="p-2 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
+                        className="p-2 max-sm:p-1.5 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
                       >
-                        <ChevronRight size={20} />
+                        <ChevronRight size={18} />
                       </button>
                     </div>
                   )}

@@ -4,13 +4,13 @@
     "name": "Structural Ribbon Panel",
     "category": "charcoal-louvers",
     "priceRange": "₹₹₹₹₹",
-    "image": "/categoriesimg/wallartdecor.png",
+    "image": "/productimages/a.jpeg",
     "colorName": "Architectural Grey",
     "variants": [
       {
         "id": "23-1",
         "colorName": "Architectural Grey",
-        "image": "/categoriesimg/wallartdecor.png"
+        "image": "/productimages/a.jpeg"
       },
       {
         "id": "23-2",
@@ -42,14 +42,14 @@
       "Cinema Walls"
     ],
     "extraImages": [
-      "/categoriesimg/20x40.png",
-      "/categoriesimg/2x2-ceiling-tiles.png",
-      "/categoriesimg/3DWallPanels.png",
-      "/categoriesimg/DecorativeCeiling.png",
-      "/categoriesimg/DecorativeWall.png",
-      "/categoriesimg/ganeshdecorpanels.png",
-      "/categoriesimg/jharukhapanels.png",
-      "/categoriesimg/Self-adhesive3DWallPAnels.png"
+      "/productimages/b.jpeg",
+      "/productimages/dc1.jpeg",
+      "/productimages/ww1.jpeg",
+      "/productimages/sa1.jpeg",
+      "/productimages/dc2.jpeg",
+      "/productimages/ww2.jpeg",
+      "/productimages/sa2.jpeg",
+      "/productimages/dc3.jpeg"
     ]
   }
 ]

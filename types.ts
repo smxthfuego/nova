@@ -50,6 +50,7 @@ export interface Project {
   title: string;
   location: string;
   image: string;
+  thumbnail?: string;
   category: string;
   images?: string[];
 }

@@ -21,6 +21,26 @@ const Projects = () => {
     );
   }, [searchQuery]);
 
+  const ITEMS_PER_PAGE = 16;
+  const [currentPage, setCurrentPage] = useState(1);
+
+  // Pagination logic
+  const totalPages = Math.ceil(filteredProjects.length / ITEMS_PER_PAGE);
+  const currentProjects = useMemo(() => {
+    const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+    return filteredProjects.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+  }, [filteredProjects, currentPage]);
+
+  const goToPage = (page: number) => {
+    setCurrentPage(page);
+    window.scrollTo({ top: document.getElementById('gallery')?.offsetTop ? document.getElementById('gallery')!.offsetTop - 100 : 0, behavior: 'smooth' });
+  };
+
+  // Reset pagination on search
+  useMemo(() => {
+    setCurrentPage(1);
+  }, [searchQuery]);
+
   // Modal handlers
   const openModal = (project: Project) => {
     setSelectedProject(project);
@@ -119,77 +139,95 @@ const Projects = () => {
       </section>
 
       {/* Anchor for gallery */}
-      <div id="gallery"></div>
+      <div id="gallery" className="scroll-mt-24"></div>
 
       {/* Projects Gallery Section */}
       <section className="snap-section-content bg-white border-t border-gray-100">
         <div className="container py-12 md:py-16">
-          {/* Header with Search */}
-          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-6 mb-10">
-            <div>
-              <h2 className="text-2xl md:text-3xl lg:text-4xl font-light tracking-tight mb-2 text-primary">
-                Featured <span className="text-accent">Projects</span>
-              </h2>
-              <p className="text-sm md:text-base text-secondary">Explore our work across various sectors.</p>
-            </div>
-
-            {/* Search Bar */}
-            <div className="relative w-full md:w-80">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
-              <input
-                type="text"
-                placeholder="Search projects..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-11 pr-4 py-3 bg-gray-50 border border-gray-200 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent transition-all placeholder-gray-400"
-              />
-              {searchQuery && (
-                <button
-                  onClick={() => setSearchQuery('')}
-                  className="absolute right-4 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
-                >
-                  <X className="w-4 h-4" />
-                </button>
-              )}
-            </div>
+          {/* Gallery Header */}
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-5xl font-serif text-primary mb-4">
+              Our <span className="italic text-accent">Portfolio</span>
+            </h2>
+            <div className="w-24 h-1 bg-accent mx-auto rounded-full"></div>
           </div>
 
-          {/* Projects Grid - 3 columns */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
-            {filteredProjects.map((project) => (
+          {/* Projects Grid - 4 columns (LG) */}
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6">
+            {currentProjects.map((project) => (
               <div
                 key={project.id}
                 onClick={() => openModal(project)}
-                className="group cursor-pointer overflow-hidden rounded-2xl shadow-sm border border-gray-100 bg-white hover:shadow-lg transition-all duration-300 hover:-translate-y-1"
+                className="group relative cursor-pointer overflow-hidden rounded-2xl shadow-sm border border-gray-100 bg-white hover:shadow-xl transition-all duration-500"
               >
-                <div className="aspect-[4/3] overflow-hidden">
+                <div className="aspect-square overflow-hidden bg-gray-100 relative group">
                   <img
-                    src={project.image}
-                    alt={project.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    src={project.thumbnail || project.image}
+                    alt=""
+                    loading="lazy"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    onLoad={(e) => {
+                      (e.target as HTMLImageElement).classList.add('opacity-100');
+                    }}
                   />
-                </div>
-                <div className="p-5">
-                  <h3 className="text-lg font-medium text-primary mb-2 group-hover:text-accent transition-colors">
-                    {project.title}
-                  </h3>
-                  <span className="px-3 py-1 bg-accent/10 text-accent text-[10px] font-bold uppercase tracking-wider rounded-full">
-                    {project.category}
-                  </span>
+                  {/* Subtle Loading Animation Background */}
+                  <div className="absolute inset-0 bg-gray-100 -z-10 animate-pulse"></div>
+                  {/* Hover effect */}
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-300"></div>
                 </div>
               </div>
             ))}
           </div>
 
+          {/* Pagination Controls */}
+          {totalPages > 1 && (
+            <div className="mt-16 flex items-center justify-center gap-2">
+              <button
+                onClick={() => goToPage(Math.max(1, currentPage - 1))}
+                disabled={currentPage === 1}
+                className="p-2.5 rounded-full border border-gray-200 text-secondary hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              >
+                <ChevronLeft size={20} />
+              </button>
+              
+              <div className="flex items-center gap-2 px-4">
+                {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
+                  <button
+                    key={page}
+                    onClick={() => goToPage(page)}
+                    className={`w-10 h-10 rounded-full text-sm font-medium transition-all ${
+                      currentPage === page
+                        ? 'bg-accent text-white shadow-lg shadow-accent/20'
+                        : 'text-secondary hover:bg-gray-100'
+                    }`}
+                  >
+                    {page}
+                  </button>
+                ))}
+              </div>
+
+              <button
+                onClick={() => goToPage(Math.min(totalPages, currentPage + 1))}
+                disabled={currentPage === totalPages}
+                className="p-2.5 rounded-full border border-gray-200 text-secondary hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+              >
+                <ChevronRight size={20} />
+              </button>
+            </div>
+          )}
+
           {/* No Results */}
           {filteredProjects.length === 0 && (
-            <div className="text-center py-16">
+            <div className="text-center py-20">
+              <div className="w-20 h-20 bg-gray-50 rounded-full flex items-center justify-center mx-auto mb-6">
+                <Search className="w-8 h-8 text-gray-300" />
+              </div>
               <p className="text-secondary text-lg">No projects found matching "{searchQuery}"</p>
               <button
                 onClick={() => setSearchQuery('')}
                 className="mt-4 text-accent font-medium hover:underline"
               >
-                Clear search
+                Clear all filters
               </button>
             </div>
           )}
@@ -199,102 +237,82 @@ const Projects = () => {
       {/* Image Gallery Modal */}
       {selectedProject && (
         <div
-          className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-6"
+          className="fixed inset-0 z-[100] flex items-center justify-center p-4 md:p-8"
           onClick={closeModal}
         >
-          {/* Backdrop */}
-          <div className="absolute inset-0 bg-black/80 backdrop-blur-sm"></div>
+          {/* Backdrop with extreme blur for focus */}
+          <div className="absolute inset-0 bg-black/90 backdrop-blur-md animate-fade-in"></div>
 
-          {/* Modal Content */}
+          {/* Modal Container */}
           <div
-            className="relative bg-white rounded-3xl overflow-hidden max-w-4xl w-full max-h-[90vh] shadow-2xl flex flex-col"
+            className="relative w-full max-w-6xl h-full flex flex-col items-center justify-center animate-zoom-in"
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Close Button - Fixed position */}
+            {/* Close Button - Premium Glass Style */}
             <button
               onClick={closeModal}
-              className="absolute top-4 right-4 z-20 p-2.5 bg-white/90 backdrop-blur-sm rounded-full shadow-lg hover:bg-white transition-colors group"
+              className="absolute top-0 right-0 z-20 p-3 bg-white/10 backdrop-blur-md rounded-full text-white hover:bg-white/20 transition-all hover:rotate-90 group"
             >
-              <X className="w-5 h-5 text-gray-600 group-hover:text-primary" />
+              <X className="w-6 h-6" />
             </button>
 
-            {/* Scrollable Content */}
-            <div className="overflow-y-auto flex-1 custom-scrollbar">
-              {/* Image Container */}
-              <div className="relative aspect-[16/10] md:aspect-[16/9] bg-gray-100">
-                <img
-                  src={selectedProject.images?.[currentImageIndex] || selectedProject.image}
-                  alt={`${selectedProject.title} - Image ${currentImageIndex + 1}`}
-                  className="w-full h-full object-cover"
-                />
+            {/* Main Content Area */}
+            <div className="relative w-full h-[70vh] md:h-[80vh] flex items-center justify-center">
+              {/* Image with smooth transition */}
+              <img
+                key={`${selectedProject.id}-${currentImageIndex}`}
+                src={selectedProject.images?.[currentImageIndex] || selectedProject.image}
+                alt={`${selectedProject.title}`}
+                className="max-w-full max-h-full object-contain shadow-2xl rounded-lg animate-fade-in"
+              />
 
-                {/* Navigation Arrows */}
-                {selectedProject.images && selectedProject.images.length > 1 && (
-                  <>
+              {/* Navigation Arrows - Floating Style */}
+              {selectedProject.images && selectedProject.images.length > 1 && (
+                <>
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      prevImage();
+                    }}
+                    className="absolute left-0 md:-left-16 top-1/2 -translate-y-1/2 p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-full text-white transition-all hover:scale-110 active:scale-95"
+                  >
+                    <ChevronLeft className="w-8 h-8" />
+                  </button>
+                  <button
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      nextImage();
+                    }}
+                    className="absolute right-0 md:-right-16 top-1/2 -translate-y-1/2 p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-full text-white transition-all hover:scale-110 active:scale-95"
+                  >
+                    <ChevronRight className="w-8 h-8" />
+                  </button>
+                </>
+              )}
+            </div>
+
+            {/* Bottom Info Bar - Minimalist (Removed all text) */}
+            <div className="mt-8 text-center text-white space-y-2 animate-fade-in-up">
+              {/* Labels removed per request */}
+
+              {/* Thumbnails if multiple images exists */}
+              {selectedProject.images && selectedProject.images.length > 1 && (
+                <div className="mt-6 flex justify-center gap-3">
+                  {selectedProject.images.map((img, idx) => (
                     <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        prevImage();
-                      }}
-                      className="absolute left-4 top-1/2 -translate-y-1/2 p-3 bg-white/90 backdrop-blur-sm rounded-full shadow-lg hover:bg-white transition-all hover:scale-110"
+                      key={idx}
+                      onClick={() => setCurrentImageIndex(idx)}
+                      className={`w-16 h-12 rounded-lg overflow-hidden border-2 transition-all duration-300 ${
+                        idx === currentImageIndex
+                          ? 'border-accent scale-110 shadow-lg shadow-accent/20'
+                          : 'border-white/10 opacity-40 hover:opacity-100'
+                      }`}
                     >
-                      <ChevronLeft className="w-5 h-5 text-gray-700" />
+                      <img src={img} alt="" className="w-full h-full object-cover" />
                     </button>
-                    <button
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        nextImage();
-                      }}
-                      className="absolute right-4 top-1/2 -translate-y-1/2 p-3 bg-white/90 backdrop-blur-sm rounded-full shadow-lg hover:bg-white transition-all hover:scale-110"
-                    >
-                      <ChevronRight className="w-5 h-5 text-gray-700" />
-                    </button>
-                  </>
-                )}
-
-                {/* Image Counter */}
-                {selectedProject.images && selectedProject.images.length > 1 && (
-                  <div className="absolute bottom-4 left-1/2 -translate-x-1/2 px-4 py-2 bg-black/60 backdrop-blur-sm rounded-full">
-                    <span className="text-white text-sm font-medium">
-                      {currentImageIndex + 1} / {selectedProject.images.length}
-                    </span>
-                  </div>
-                )}
-              </div>
-
-              {/* Project Info */}
-              <div className="p-6 md:p-8">
-                <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-                  <div>
-                    <h3 className="text-2xl md:text-3xl font-light text-primary mb-2">
-                      {selectedProject.title}
-                    </h3>
-                    <div className="flex items-center gap-4 text-secondary">
-                      <span className="px-3 py-1 bg-accent/10 text-accent text-xs font-bold uppercase tracking-wider rounded-full">
-                        {selectedProject.category}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Thumbnail Navigation */}
-                  {selectedProject.images && selectedProject.images.length > 1 && (
-                    <div className="flex gap-2">
-                      {selectedProject.images.map((img, idx) => (
-                        <button
-                          key={idx}
-                          onClick={() => setCurrentImageIndex(idx)}
-                          className={`w-14 h-10 md:w-16 md:h-12 rounded-lg overflow-hidden border-2 transition-all ${idx === currentImageIndex
-                            ? 'border-accent shadow-md scale-105'
-                            : 'border-transparent opacity-60 hover:opacity-100'
-                            }`}
-                        >
-                          <img src={img} alt="" className="w-full h-full object-cover" />
-                        </button>
-                      ))}
-                    </div>
-                  )}
+                  ))}
                 </div>
-              </div>
+              )}
             </div>
           </div>
         </div>

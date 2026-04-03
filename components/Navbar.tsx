@@ -76,38 +76,50 @@ const Navbar = () => {
                 </button>
             </div>
 
-            {/* Mobile Menu */}
+            {/* Mobile Menu (Dropdown) - Only applies below 1024px */}
             {isOpen && (
-                <div className="lg:hidden absolute top-full left-0 w-full bg-white border-t border-gray-100 h-screen overflow-y-auto pb-24">
-                    <div className="flex flex-col p-6 space-y-6">
-                        <Link to="/" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Home</Link>
+                <div className="lg:hidden absolute top-[calc(100%+8px)] left-4 right-4 bg-white/95 backdrop-blur-md rounded-[2.5rem] shadow-2xl border border-gray-100 overflow-hidden animate-slide-down z-[100] max-h-[80vh] overflow-y-auto">
+                    <div className="flex flex-col p-8 space-y-6">
+                        <Link to="/" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary hover:text-accent'}`}>Home</Link>
+                        
                         <div className="space-y-4">
-                            <p className="text-xs font-black text-secondary uppercase tracking-widest">Products</p>
-                            {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
-                                <Link key={cat.id} to={`/products?category=${cat.id}`} className="block text-sm font-bold pl-4 border-l-2 border-transparent hover:border-accent transition-colors text-primary">
-                                    {cat.title}
-                                </Link>
-                            ))}
+                            <p className="text-[10px] font-black text-secondary/50 uppercase tracking-[0.2em] border-b border-gray-50 pb-2">Collections</p>
+                            <div className="grid grid-cols-1 gap-3">
+                                <Link to="/products" className="block text-sm font-bold text-gray-600 hover:text-accent">All Products</Link>
+                                {CATEGORIES.filter(cat => !cat.hideFromSidebar).map(cat => (
+                                    <Link key={cat.id} to={`/products?category=${cat.id}`} className="block text-sm font-bold text-gray-600 hover:text-accent">
+                                        {cat.title}
+                                    </Link>
+                                ))}
+                            </div>
                         </div>
-                        <Link to="/projects" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/projects' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Projects</Link>
-                        <Link to="/installation" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/installation' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Installation</Link>
-                        <Link to="/blog" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/blog' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Blog</Link>
-                        <Link to="/about" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/about' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>About Us</Link>
-                        <Link to="/dealers" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/dealers' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Become a Dealer</Link>
-                        <Link to="/contact" className={`text-sm font-black uppercase tracking-wider ${location.pathname === '/contact' ? 'text-accent border-l-4 border-accent pl-3' : 'text-primary'}`}>Contact</Link>
-                        <a
-                            href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="w-full text-center px-6 py-3 bg-red-600 text-white text-[10px] font-bold tracking-widest uppercase rounded-full leading-tight flex flex-col justify-center"
-                        >
-                            <span>Fire 'A' Rated</span>
-                            <span>certificate</span>
-                        </a>
 
-                        <Link to="/contact" className="w-full text-center px-6 py-4 bg-primary text-white text-xs font-black tracking-widest uppercase rounded-full">
-                            Get Quote
-                        </Link>
+                        <div className="h-px bg-gray-50 my-2"></div>
+
+                        <div className="grid grid-cols-2 gap-x-4 gap-y-6">
+                            <Link to="/projects" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/projects' ? 'text-accent' : 'text-primary'}`}>Projects</Link>
+                            <Link to="/installation" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/installation' ? 'text-accent' : 'text-primary'}`}>Installation</Link>
+                            <Link to="/blog" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/blog' ? 'text-accent' : 'text-primary'}`}>Blog</Link>
+                            <Link to="/about" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/about' ? 'text-accent' : 'text-primary'}`}>About Us</Link>
+                            <Link to="/dealers" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/dealers' ? 'text-accent' : 'text-primary'}`}>Dealers</Link>
+                            <Link to="/contact" className={`text-xs font-black uppercase tracking-widest ${location.pathname === '/contact' ? 'text-accent' : 'text-primary'}`}>Contact</Link>
+                        </div>
+                        
+                        <div className="pt-6 border-t border-gray-100 flex flex-col gap-3">
+                            <a
+                                href="https://drive.google.com/file/d/1pmi69FyPYoripOlX_hUUzaH65nej3m60/view?usp=sharing"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="w-full text-center px-6 py-3 bg-red-600 text-white text-[10px] font-bold tracking-widest uppercase rounded-2xl leading-tight flex flex-col justify-center shadow-lg"
+                            >
+                                <span>Fire 'A' Rated</span>
+                                <span>certificate</span>
+                            </a>
+
+                            <Link to="/contact" className="w-full text-center px-6 py-4 bg-primary text-white text-xs font-black tracking-widest uppercase rounded-2xl hover:bg-accent transition-colors shadow-lg shadow-primary/10">
+                                Get Quote
+                            </Link>
+                        </div>
                     </div>
                 </div>
             )}

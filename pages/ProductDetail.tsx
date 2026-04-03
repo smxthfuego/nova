@@ -166,7 +166,7 @@ const ProductDetail = () => {
         <div className="relative z-10 max-w-[1600px] mx-auto w-full grid grid-cols-1 lg:grid-cols-2">
 
           {/* ── LEFT: Image & Thumbnails ── */}
-          <div className="px-6 lg:px-20 py-6 lg:py-8 flex flex-col justify-center items-center lg:min-h-[calc(100vh-120px)]">
+          <div className="px-6 lg:px-20 pt-16 lg:py-8 pb-6 flex flex-col justify-center items-center lg:min-h-[calc(100vh-120px)]">
 
             {/* Main Image - Reduced size to fit swatches without scrolling */}
             <div className="w-full max-w-[420px] aspect-square rounded-[32px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">

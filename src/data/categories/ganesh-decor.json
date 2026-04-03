@@ -1,55 +1,52 @@
 [
   {
-    "id": "22",
+    "id": "ganesh-divine-panel",
     "name": "Divine Ganesh Wall Panel",
+    "slug": "ganesh-divine-panel",
     "category": "ganesh-decor",
     "priceRange": "₹₹₹₹",
-    "image": "/categoriesimg/ganeshdecorpanels.png",
-    "colorName": "White Ceramic",
+    "image": "/jharukha&ganesh-panels/Ganesh Gold.webp",
+    "colorName": "Gold",
     "variants": [
       {
-        "id": "22-1",
-        "colorName": "White Ceramic",
-        "image": "/categoriesimg/ganeshdecorpanels.png"
+        "id": "g-gold",
+        "colorName": "Gold",
+        "image": "/jharukha&ganesh-panels/Ganesh Gold.webp"
       },
       {
-        "id": "22-2",
-        "colorName": "Ivory Gold",
-        "image": "/productimages/dc2.jpeg"
+        "id": "g-antique-gold",
+        "colorName": "Antique Gold",
+        "image": "/jharukha&ganesh-panels/Ganesh Antique Gold.webp"
       },
       {
-        "id": "22-3",
-        "colorName": "Sandstone",
-        "image": "/productimages/sa3.jpeg"
+        "id": "g-silver",
+        "colorName": "Silver",
+        "image": "/jharukha&ganesh-panels/Ganesh Silver.webp"
+      },
+      {
+        "id": "g-antique-silver",
+        "colorName": "Antique Silver",
+        "image": "/jharukha&ganesh-panels/Ganesh Antique Silver.webp"
       }
     ],
-    "description": "Spiritually inspired wall decor featuring Lord Ganesh. This panel is crafted with high-precision CNC to create a serene Atmosphere in your spiritual spaces.",
+    "description": "Exquisitely detailed CNC cut panel featuring Lord Ganesh, symbolizing auspiciousness and traditional elegance. Perfectly suited for Pooja rooms, temple entryways, and spiritual decor.",
     "features": [
-      "CNC Cut Precision",
-      "Easy to Clean",
-      "Serene Aesthetics"
+      "Sacred Geometry Design",
+      "Superior CNC Precision",
+      "Wall Mount Ready",
+      "High Relief Texture"
     ],
     "specs": {
-      "size": "2ft x 2ft",
-      "thickness": "8mm",
-      "material": "PVC / HDMR",
-      "finish": "Glossy White",
-      "weight": "1.5kg/panel"
+      "size": "24x24 Inch",
+      "thickness": "12mm",
+      "material": "HDMR / WPC",
+      "finish": "Premium Metallic",
+      "weight": "2.8kg"
     },
     "applications": [
       "Pooja Room",
-      "Home Entry",
-      "Yoga Studio"
-    ],
-    "extraImages": [
-      "/categoriesimg/20x40.png",
-      "/categoriesimg/2x2-ceiling-tiles.png",
-      "/categoriesimg/3DWallPanels.png",
-      "/categoriesimg/DecorativeCeiling.png",
-      "/categoriesimg/DecorativeWall.png",
-      "/categoriesimg/jharukhapanels.png",
-      "/categoriesimg/Self-adhesive3DWallPAnels.png",
-      "/categoriesimg/wallartdecor.png"
+      "Home Entrance",
+      "Spiritual Spaces"
     ]
   }
 ]

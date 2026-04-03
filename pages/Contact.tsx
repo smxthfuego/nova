@@ -51,10 +51,10 @@ const Contact = () => {
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-accent/5 rounded-full blur-3xl -translate-x-1/2 translate-y-1/2" />
 
         <div className="container mx-auto max-w-7xl relative z-10 text-center mt-16 md:mt-24">
-          <h1 className="text-4xl md:text-5xl lg:text-7xl font-light mb-6 text-primary tracking-tight">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl max-md:text-3xl font-light mb-6 text-primary tracking-tight">
             Let's Transform Your <span className="font-serif italic text-accent">Space</span>
           </h1>
-          <p className="text-lg text-secondary font-light max-w-2xl mx-auto leading-relaxed">
+          <p className="text-lg md:text-xl max-md:text-sm text-secondary font-light max-w-2xl mx-auto leading-relaxed px-4">
             Whether you're looking for premium ceiling tiles, wall panels, or a complete design consultation, we're here to bring your vision to life.
           </p>
         </div>
@@ -122,7 +122,7 @@ const Contact = () => {
               </div>
 
               {/* Mini Features Grid */}
-              <div className="grid grid-cols-3 gap-4 pt-8 border-t border-gray-100">
+              <div className="grid grid-cols-3 max-md:grid-cols-1 gap-6 pt-8 border-t border-gray-100">
                 <div className="text-center group">
                   <div className="mx-auto w-12 h-12 rounded-full bg-accent/5 flex items-center justify-center mb-3 group-hover:bg-accent/10 transition-colors">
                     <ShieldCheck className="w-6 h-6 text-accent" strokeWidth={1.5} />

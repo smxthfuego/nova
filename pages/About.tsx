@@ -42,7 +42,7 @@ const About = () => {
         {/* Hero Section - Split Layout matching Blog/Dealer */}
         <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">
           <div className="container px-4 md:px-6">
-            <div className="flex flex-col md:flex-row items-center justify-between gap-12 lg:gap-20">
+            <div className="flex flex-col md:flex-row max-lg:flex-col items-center justify-between gap-12 lg:gap-20">
               {/* Text Content */}
               <div className="flex-1 max-w-xl text-center md:text-left order-2 md:order-1 md:pl-10">
                 <div className="mb-6 opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards] flex justify-center md:justify-start">
@@ -50,11 +50,11 @@ const About = () => {
                     Est. 2019 • Architectural Excellence
                   </span>
                 </div>
-                <h1 className="text-4xl md:text-5xl lg:text-6xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
+                <h1 className="text-4xl md:text-5xl lg:text-6xl max-md:text-3xl font-serif leading-[1.1] mb-6 text-[#2C3E50] animate-fade-in-up">
                   Crafting <br />
                   <span className="italic text-[#4B99AD]">Excellence</span>
                 </h1>
-                <p className="text-lg md:text-xl text-secondary/80 font-light mb-10 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
+                <p className="text-lg md:text-xl max-md:text-sm text-secondary/80 font-light mb-10 leading-relaxed animate-fade-in-up" style={{ animationDelay: '100ms' }}>
                   With over 7 years of excellence in architectural surfaces, we've been transforming spaces across the nation with premium ceiling tiles and decorative wall panels.
                 </p>
 
@@ -176,7 +176,7 @@ const About = () => {
                   <span className="inline-block py-1 px-4 bg-accent/5 border border-accent/10 rounded-full text-[9px] font-bold tracking-[0.3em] uppercase text-accent mb-5">
                     Our Heritage
                   </span>
-                  <h2 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] leading-tight tracking-tight">
+                  <h2 className="text-3xl md:text-4xl lg:text-5xl max-md:text-2xl font-serif text-[#2C3E50] leading-tight tracking-tight">
                     The Nova <span className="italic text-[#4B99AD]">Narrative</span>
                   </h2>
                 </motion.div>
@@ -265,13 +265,14 @@ const About = () => {
                   </div>
 
                   <div>
-                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl max-md:text-2xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
                       Our <span className="italic text-[#4B99AD] block md:inline">Mission</span>
                     </h3>
-
-                    <p className="text-lg md:text-xl text-secondary/70 font-light leading-relaxed max-w-xl">
+                  <div>
+                    <p className="text-lg md:text-xl max-md:text-sm text-secondary/70 font-light leading-relaxed max-w-xl">
                       To redefine architectural boundaries by engineering <span className="text-primary font-medium">superior surfaces</span> that balance aesthetic poetry with manufacturing precision.
                     </p>
+                  </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-4">
@@ -314,13 +315,14 @@ const About = () => {
                   </div>
 
                   <div>
-                    <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
+                    <h3 className="text-3xl md:text-4xl lg:text-5xl max-md:text-2xl font-serif text-[#2C3E50] mb-6 leading-[1.1]">
                       Our <span className="italic text-[#4B99AD] block md:inline">Vision</span>
                     </h3>
-
-                    <p className="text-lg md:text-xl text-secondary/70 font-light leading-relaxed max-w-xl">
+                  <div>
+                    <p className="text-lg md:text-xl max-md:text-sm text-secondary/70 font-light leading-relaxed max-w-xl">
                       To be the silent orchestrator of <span className="text-primary font-medium">iconic spaces</span>, where every surface tells a story of innovation and enduring quality.
                     </p>
+                  </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-10 pt-4">
@@ -357,7 +359,7 @@ const About = () => {
               </p>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <div className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-6 md:gap-8">
               {values.map((value, index) => (
                 <div key={index} className="border border-gray-100 rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 bg-white">
                   <div className="p-6 md:p-8 text-center">

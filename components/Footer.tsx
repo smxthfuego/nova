@@ -28,7 +28,7 @@ const Footer = () => {
 
 
             <div className="container relative z-10 mx-auto px-4 min-h-screen flex flex-col justify-center pt-32 md:pt-20 pb-10">
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12 items-start">
+                <div className="grid grid-cols-4 max-lg:grid-cols-2 max-sm:grid-cols-1 gap-12 max-lg:gap-10 mb-12 max-md:mb-8 items-start">
                     {/* Company Info */}
                     <div className="space-y-6 flex flex-col items-center md:items-start">
                         <Link to="/" className="inline-block transition-transform hover:scale-105 duration-300">
