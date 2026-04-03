@@ -464,7 +464,7 @@ const ProductList = () => {
 
                           <div className="mt-auto">
                             <a
-                              href={`https://wa.me/15551234567?text=I am interested in ${product.name}`}
+                              href={`https://wa.me/919558011107?text=${encodeURIComponent(`*🌟 NEW PRODUCT ENQUIRY 🌟*\n\n*Product:* ${product.name}\n\n_Sent from Nova Decorative Website_`)}`}
                               target="_blank"
                               rel="noreferrer"
                               className="block w-full py-3 bg-gray-50 border border-transparent rounded-xl text-center text-[10px] font-bold uppercase tracking-widest text-primary hover:bg-primary hover:text-white transition-all duration-300 group-hover:border-primary/10"

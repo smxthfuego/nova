@@ -14,7 +14,7 @@ const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({
   className = "",
   withArrow = false,
 }) => {
-  const whatsappUrl = `https://wa.me/916352711793?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/919558011107?text=${encodeURIComponent(message)}`;
 
   return (
     <a

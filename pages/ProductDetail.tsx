@@ -300,7 +300,7 @@ const ProductDetail = () => {
               <div className="space-y-3">
                 {/* WhatsApp CTA */}
                 <WhatsAppButton 
-                  message={`Enquiry for ${product.name}`}
+                  message={`*🌟 NEW PRODUCT ENQUIRY 🌟*\n\n*Product:* ${product.name}\n\n_Sent from Nova Decorative Website_`}
                   label="Enquire Now"
                 />
 
@@ -389,7 +389,7 @@ const ProductDetail = () => {
                   {/* Send Quote */}
                   <div className="flex justify-center">
                     <a
-                      href={`https://wa.me/916352711793?text=Enquiry%20for%20${encodeURIComponent(product.name)}%20-%20${areaSqFt}%20sq.ft%20(${calcWidth}x${calcHeight}ft,%20${panelsEstimated}%20panels)`}
+                      href={`https://wa.me/919558011107?text=${encodeURIComponent(`*🌟 NEW PROJECT ESTIMATION 🌟*\n\n*Product:* ${product.name}\n*Coverage:* ${areaSqFt} sq.ft\n*Dimensions:* ${calcWidth}x${calcHeight} ft\n*Panels:* ${panelsEstimated} pcs\n\n_Sent from Nova Decorative Website_`)}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="group relative inline-flex items-center justify-center gap-3 w-fit bg-[#25D366] hover:bg-[#128C7E] text-white px-12 py-4 rounded-[20px] font-bold text-[12px] uppercase tracking-[0.1em] transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:shadow-[#25D366]/20 overflow-hidden"

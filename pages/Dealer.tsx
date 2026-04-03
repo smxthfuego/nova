@@ -5,9 +5,49 @@ import { CheckCircle } from 'lucide-react';
 
 const Dealer = () => {
   const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState({
+    name: '',
+    email: '',
+    phone: '',
+    company: '',
+    type: '',
+    location: '',
+    description: ''
+  });
+  const [selectedProducts, setSelectedProducts] = useState<string[]>([]);
+
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
+    const { id, value } = e.target;
+    setFormData(prev => ({ ...prev, [id]: value }));
+  };
+
+  const toggleProduct = (product: string) => {
+    setSelectedProducts(prev => 
+      prev.includes(product) 
+        ? prev.filter(p => p !== product) 
+        : [...prev, product]
+    );
+  };
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Format message for WhatsApp
+    const whatsappMessage = 
+      `*🌟 NEW DEALER APPLICATION 🌟*%0A%0A` +
+      `*Name:* ${formData.name}%0A` +
+      `*Company:* ${formData.company}%0A` +
+      `*Email:* ${formData.email}%0A` +
+      `*Phone:* ${formData.phone}%0A` +
+      `*Location:* ${formData.location}%0A` +
+      `*Type:* ${formData.type || 'Not specified'}%0A%0A` +
+      `*Products:* ${selectedProducts.join(', ') || 'None selected'}%0A%0A` +
+      `*Message:*%0A${formData.description || 'No additional requirements'}%0A%0A` +
+      `_Sent from Nova Decorative Website_`;
+
+    const whatsappNumber = "919558011107";
+    window.open(`https://wa.me/${whatsappNumber}?text=${whatsappMessage}`, '_blank');
+    
     setSubmitted(true);
   };
 
@@ -75,6 +115,8 @@ const Dealer = () => {
                         id="name"
                         required
                         placeholder="e.g., Jane Smith"
+                        value={formData.name}
+                        onChange={handleInputChange}
                       />
                     </div>
                     <div className="space-y-2.5">
@@ -85,6 +127,8 @@ const Dealer = () => {
                         id="email"
                         required
                         placeholder="jane@business.com"
+                        value={formData.email}
+                        onChange={handleInputChange}
                       />
                     </div>
                   </div>
@@ -98,6 +142,8 @@ const Dealer = () => {
                         id="phone"
                         required
                         placeholder="+91 00000 00000"
+                        value={formData.phone}
+                        onChange={handleInputChange}
                       />
                     </div>
                     <div className="space-y-2.5">
@@ -107,6 +153,8 @@ const Dealer = () => {
                         id="company"
                         required
                         placeholder="Your Firm Name"
+                        value={formData.company}
+                        onChange={handleInputChange}
                       />
                     </div>
                   </div>
@@ -118,7 +166,8 @@ const Dealer = () => {
                         <select
                           className="flex h-12 w-full appearance-none rounded-2xl border border-gray-200 bg-white px-5 py-2 text-sm placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] transition-all duration-300"
                           id="type"
-                          defaultValue=""
+                          value={formData.type}
+                          onChange={handleInputChange}
                         >
                           <option value="" disabled>Select business type</option>
                           <option value="retailer">Retailer / Showroom</option>
@@ -138,6 +187,8 @@ const Dealer = () => {
                         id="location"
                         required
                         placeholder="e.g., Mumbai, MH"
+                        value={formData.location}
+                        onChange={handleInputChange}
                       />
                     </div>
                   </div>
@@ -152,6 +203,8 @@ const Dealer = () => {
                               type="checkbox"
                               id={item}
                               className="peer h-5 w-5 rounded-lg border-gray-300 text-[#4B99AD] focus:ring-[#4B99AD] cursor-pointer transition-all appearance-none border checked:bg-[#4B99AD] checked:border-transparent"
+                              checked={selectedProducts.includes(item)}
+                              onChange={() => toggleProduct(item)}
                             />
                             <svg className="absolute w-3.5 h-3.5 text-white pointer-events-none hidden peer-checked:block left-[3px]" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
                           </div>
@@ -172,6 +225,8 @@ const Dealer = () => {
                       className="flex w-full rounded-[2rem] border border-gray-200 bg-white px-6 py-4 text-sm placeholder:text-gray-300 focus:outline-none focus:ring-2 focus:ring-[#4B99AD]/30 focus:border-[#4B99AD] min-h-[140px] transition-all duration-300"
                       id="description"
                       placeholder="Please describe your business model, current scale, and how you plan to showcase Nova products..."
+                      value={formData.description}
+                      onChange={handleInputChange}
                     ></textarea>
                   </div>
 

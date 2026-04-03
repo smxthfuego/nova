@@ -20,12 +20,15 @@ const Contact = () => {
     e.preventDefault();
 
     // Format the message for WhatsApp
-    const whatsappMessage = `*New Inquiry from Website*%0A%0A` +
+    const whatsappMessage = 
+      `*🌟 NEW WEBSITE INQUIRY 🌟*%0A%0A` +
+      `*Form:* Contact Us%0A` +
       `*Name:* ${formData.fullName}%0A` +
       `*Email:* ${formData.email}%0A` +
       `*Phone:* ${formData.phone || 'Not provided'}%0A` +
       `*Subject:* ${formData.subject}%0A%0A` +
-      `*Message:*%0A${formData.message}`;
+      `*Message:*%0A${formData.message}%0A%0A` +
+      `_Sent from Nova Decorative Website_`;
 
     // WhatsApp number
     const whatsappNumber = "919558011107"; // Updated to Nova Decorative contact
