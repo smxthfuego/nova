@@ -17,6 +17,7 @@ import {
   BadgeCheck,
   Leaf,
   ArrowRight,
+  AlertCircle,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
@@ -164,7 +165,7 @@ const ProductDetail = () => {
         <div className="relative z-10 max-w-[1600px] mx-auto w-full grid grid-cols-1 lg:grid-cols-2">
 
           {/* ── LEFT: Image & Thumbnails ── */}
-          <div className="px-6 lg:px-20 pt-16 lg:py-8 pb-6 flex flex-col justify-center items-center lg:min-h-[calc(100vh-120px)]">
+          <div className="px-6 lg:px-20 pt-28 lg:pt-36 pb-12 flex flex-col items-center lg:min-h-[calc(100vh-120px)] justify-start">
 
             {/* Main Image - Square format */}
             <div className="w-full max-w-[420px] aspect-square overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">
@@ -182,7 +183,7 @@ const ProductDetail = () => {
               </AnimatePresence>
             </div>
 
-            {/* Sub-images for the active variant + Extra images (Mockups) - Square format */}
+            {/* Gallery Thumbnails */}
             {(activeVariantImages.length > 0 || mockupGalleryImages.length > 0) && (
               <div className="flex justify-center flex-wrap gap-3 mt-4">
                 {[
@@ -201,6 +202,16 @@ const ProductDetail = () => {
                 ))}
               </div>
             )}
+            
+            {/* Disclaimer Note */}
+            <div className="mt-8 max-w-[420px] text-center">
+              <div className="inline-flex items-start gap-3 p-4 rounded-2xl bg-[#F9F9F7] border border-gray-100">
+                <AlertCircle size={14} className="text-secondary/40 mt-0.5 flex-shrink-0" />
+                <p className="text-[10px] text-secondary/60 leading-relaxed font-medium italic">
+                  Note: The actual product color may differ slightly from the product photo you see because each laptop and mobile screen may show slight variations.
+                </p>
+              </div>
+            </div>
           </div>
 
           {/* ── RIGHT: Product Info ── */}
