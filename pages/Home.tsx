@@ -423,16 +423,16 @@ const Home = () => {
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 md:gap-6">
             {/* Application Areas - Immersive Gallery */}
             {[
-              { name: 'Residential', image: '/residential.webp' },
-              { name: 'Commercial', image: '/Commercial.webp' },
-              { name: 'Hospitality', image: '/Hospitality.webp' },
-              { name: 'Photobooth', image: '/photobooth.webp' },
-              { name: 'Film Sets', image: '/FilmSets.webp' },
-              { name: 'Events', image: '/Events.webp' }
+              { name: 'Residential', image: '/residential.webp', filterValue: 'Residential' },
+              { name: 'Commercial', image: '/Commercial.webp', filterValue: 'Commercial' },
+              { name: 'Hospitality', image: '/Hospitality.webp', filterValue: 'Hospitality' },
+              { name: 'Photobooth', image: '/photobooth.webp', filterValue: 'Photobooth' },
+              { name: 'Film Sets', image: '/FilmSets.webp', filterValue: 'Filmset,Film Sets' },
+              { name: 'Events', image: '/Events.webp', filterValue: 'Events' }
             ].map((app, idx) => (
               <Link
                 key={idx}
-                to={`/products?apps=${encodeURIComponent(app.name)}`}
+                to={`/products?apps=${encodeURIComponent(app.filterValue)}`}
                 className="bg-white border border-gray-100 p-2 flex flex-col hover:shadow-xl hover:-translate-y-2 transition-all duration-500 rounded-3xl group shadow-sm overflow-hidden"
               >
                 <div className="aspect-[3/4] overflow-hidden rounded-2xl mb-3 bg-gray-50">
