@@ -7,7 +7,7 @@ import { Project } from '../types';
 const Projects = () => {
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const [imageLoaded, setImageLoaded] = useState(false);
 
   // Filter projects based on search
   const filteredProjects = useMemo(() => {
@@ -44,13 +44,13 @@ const Projects = () => {
   // Modal handlers
   const openModal = (project: Project) => {
     setSelectedProject(project);
-    setCurrentImageIndex(0);
+    setImageLoaded(false);
     document.body.style.overflow = 'hidden';
   };
 
   const closeModal = () => {
     setSelectedProject(null);
-    setCurrentImageIndex(0);
+    setImageLoaded(false);
     document.body.style.overflow = 'auto';
   };
 
@@ -58,28 +58,10 @@ const Projects = () => {
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.key === 'Escape') closeModal();
-      if (e.key === 'ArrowRight') nextImage();
-      if (e.key === 'ArrowLeft') prevImage();
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [selectedProject]);
-
-  const nextImage = () => {
-    if (selectedProject?.images) {
-      setCurrentImageIndex((prev) =>
-        prev === selectedProject.images!.length - 1 ? 0 : prev + 1
-      );
-    }
-  };
-
-  const prevImage = () => {
-    if (selectedProject?.images) {
-      setCurrentImageIndex((prev) =>
-        prev === 0 ? selectedProject.images!.length - 1 : prev - 1
-      );
-    }
-  };
+  }, []);
 
   return (
     <Layout>
@@ -250,7 +232,7 @@ const Projects = () => {
         </div>
       </section>
 
-      {/* Image Gallery Modal */}
+      {/* Image Gallery Modal - Single Image Viewer */}
       {selectedProject && (
         <div
           className="fixed inset-0 z-[100] flex items-center justify-center p-2 md:p-4"
@@ -275,59 +257,18 @@ const Projects = () => {
             {/* Main Image Area */}
             <div className="relative w-full flex items-center justify-center" style={{ maxHeight: '80vh' }}>
               <img
-                key={`${selectedProject.id}-${currentImageIndex}`}
-                src={selectedProject.images?.[currentImageIndex] || selectedProject.image}
-                alt={`${selectedProject.title}`}
-                className="max-w-full max-h-[80vh] w-auto h-auto object-contain shadow-2xl rounded-lg animate-fade-in"
+                src={selectedProject.image}
+                alt={selectedProject.title || 'Project Image'}
+                className="max-w-full max-h-[80vh] w-auto h-auto object-contain shadow-2xl rounded-lg"
+                onError={(e) => {
+                  console.error('Image failed to load:', selectedProject.image);
+                  // Try thumbnail as fallback
+                  const target = e.target as HTMLImageElement;
+                  if (selectedProject.thumbnail && target.src !== selectedProject.thumbnail) {
+                    target.src = selectedProject.thumbnail;
+                  }
+                }}
               />
-
-              {/* Navigation Arrows - Floating Style */}
-              {selectedProject.images && selectedProject.images.length > 1 && (
-                <>
-                  <button
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      prevImage();
-                    }}
-                    className="absolute left-0 md:-left-16 top-1/2 -translate-y-1/2 p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-full text-white transition-all hover:scale-110 active:scale-95"
-                  >
-                    <ChevronLeft className="w-8 h-8" />
-                  </button>
-                  <button
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      nextImage();
-                    }}
-                    className="absolute right-0 md:-right-16 top-1/2 -translate-y-1/2 p-4 bg-white/5 hover:bg-white/10 backdrop-blur-sm rounded-full text-white transition-all hover:scale-110 active:scale-95"
-                  >
-                    <ChevronRight className="w-8 h-8" />
-                  </button>
-                </>
-              )}
-            </div>
-
-            {/* Bottom Info Bar - Minimalist (Removed all text) */}
-            <div className="mt-8 text-center text-white space-y-2 animate-fade-in-up">
-              {/* Labels removed per request */}
-
-              {/* Thumbnails if multiple images exists */}
-              {selectedProject.images && selectedProject.images.length > 1 && (
-                <div className="mt-6 flex justify-center gap-3">
-                  {selectedProject.images.map((img, idx) => (
-                    <button
-                      key={idx}
-                      onClick={() => setCurrentImageIndex(idx)}
-                      className={`w-16 h-12 rounded-lg overflow-hidden border-2 transition-all duration-300 ${
-                        idx === currentImageIndex
-                          ? 'border-accent scale-110 shadow-lg shadow-accent/20'
-                          : 'border-white/10 opacity-40 hover:opacity-100'
-                      }`}
-                    >
-                      <img src={img} alt="" className="w-full h-full object-cover" />
-                    </button>
-                  ))}
-                </div>
-              )}
             </div>
           </div>
         </div>

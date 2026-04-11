@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { Layout } from '../components/Layout';
 import { Section, SectionHeader, Button } from '../components/UI';
 import WhatsAppButton from '../components/WhatsAppButton';
+import BrochureModal from '../components/BrochureModal';
 import { CATEGORIES, PRODUCTS, TESTIMONIALS } from '../data';
 import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, Wind, Flame, Star, Palette, Download, Play, Camera, ChevronLeft, ChevronRight, Feather, Users } from 'lucide-react';
 import { motion } from 'motion/react';
@@ -37,10 +38,16 @@ const YT_SHORTS = [
 const Home = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [activeVideo, setActiveVideo] = useState<string | null>(null);
+  const [isBrochureModalOpen, setIsBrochureModalOpen] = useState(false);
 
   // Close modal on ESC key
   useEffect(() => {
-    const handleKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setActiveVideo(null); };
+    const handleKey = (e: KeyboardEvent) => { 
+      if (e.key === 'Escape') {
+        setActiveVideo(null);
+        setIsBrochureModalOpen(false);
+      }
+    };
     window.addEventListener('keydown', handleKey);
     return () => window.removeEventListener('keydown', handleKey);
   }, []);
@@ -72,8 +79,8 @@ const Home = () => {
             key={index}
             className={`absolute inset-0 transition-opacity duration-1000 ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
           >
-            <div className="absolute inset-0 bg-black/20 z-10"></div>
-            <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/50 z-10"></div>
+            <div className="absolute inset-0 bg-black/10 z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/30 z-10"></div>
             <img
               src={slide.image}
               alt="Nova Decorative"
@@ -151,7 +158,7 @@ const Home = () => {
               <img
                 src={cat.image}
                 alt={cat.title}
-                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                className={`w-full h-full ${cat.id === 'large-format' ? 'object-contain' : 'object-cover'} transition-transform duration-1000 group-hover:scale-110`}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/20 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
 
@@ -655,7 +662,7 @@ const Home = () => {
                   onError={(e) => { (e.currentTarget as HTMLImageElement).src = `https://img.youtube.com/vi/${short.id}/0.jpg`; }}
                 />
                 {/* Dark gradient overlay */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent group-hover:from-black/50 transition-all duration-500" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5 to-transparent group-hover:from-black/30 transition-all duration-500" />
                 {/* YouTube Shorts branding badge */}
                 <div className="absolute top-3 left-3 flex items-center gap-1.5 bg-black/60 backdrop-blur-sm rounded-full px-2.5 py-1">
                   <svg viewBox="0 0 24 24" className="w-3 h-3 fill-red-500" xmlns="http://www.w3.org/2000/svg"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1C24 15.9 24 12 24 12s0-3.9-.5-5.8z" /><polygon points="9.6,15.6 15.8,12 9.6,8.4" fill="white" /></svg>
@@ -827,11 +834,12 @@ const Home = () => {
                 <p className="text-white/80 mb-8 leading-relaxed text-lg">
                   Get our comprehensive product catalogue with specifications, finishes, and design inspiration for your next project.
                 </p>
-                <a href="/catalog.pdf" download>
-                  <button className="py-3 px-8 bg-white text-primary rounded-full font-bold uppercase tracking-widest text-xs shadow-lg hover:bg-accent hover:text-white hover:shadow-accent/30 transition-all duration-300 transform hover:-translate-y-1 border border-white flex items-center gap-2">
-                    <Download size={22} /> Download Brochure
-                  </button>
-                </a>
+                <button 
+                  onClick={() => setIsBrochureModalOpen(true)}
+                  className="py-3 px-8 bg-white text-primary rounded-full font-bold uppercase tracking-widest text-xs shadow-lg hover:bg-accent hover:text-white hover:shadow-accent/30 transition-all duration-300 transform hover:-translate-y-1 border border-white flex items-center gap-2"
+                >
+                  <Download size={22} /> Download Brochure
+                </button>
               </div>
             </div>
           </div>
@@ -945,11 +953,24 @@ const Home = () => {
             </p>
             <div className="flex flex-col sm:flex-row justify-center items-center space-y-3 sm:space-y-0 sm:space-x-4">
               <WhatsAppButton withArrow />
-              <a href="/catalog.pdf" download><Button variant="secondary" className="py-3 px-6">Download Brochure</Button></a>
+              <Button 
+                variant="secondary" 
+                className="py-3 px-6"
+                onClick={() => setIsBrochureModalOpen(true)}
+              >
+                Download Brochure
+              </Button>
             </div>
           </div>
         </div>
       </section>
+
+      {/* Brochure Modal */}
+      <BrochureModal 
+        isOpen={isBrochureModalOpen}
+        onClose={() => setIsBrochureModalOpen(false)}
+        brochureUrl="https://drive.google.com/drive/folders/1UKS0kGZP7Foz_p9m0et_HspeZ-YNb6Re"
+      />
     </Layout>
   );
 };

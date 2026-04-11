@@ -143,6 +143,14 @@
         ]
       },
       {
+        "id": "702-8",
+        "colorName": "Pearl White",
+        "image": "/productimages/3d wall panels/702/702.webp",
+        "images": [
+          "/productimages/3d wall panels/702/702.webp"
+        ]
+      },
+      {
         "id": "702-9",
         "colorName": "704 Chutney Green",
         "image": "/productimages/3d wall panels/702/704 Chutney Green.webp",
@@ -170,9 +178,8 @@
       "Living Area"
     ],
     "extraImages": [
-      "/productimages/3d wall panels/702/702 White mockup.webp",
-      "/productimages/3d wall panels/702/702.webp"
-    ]
+      "/productimages/3d wall panels/702/702 White mockup.webp"
+        ]
   },
   {
     "id": "703",

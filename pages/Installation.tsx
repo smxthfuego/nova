@@ -86,9 +86,6 @@ const Installation = () => {
                 <a href="#guides" className="px-8 py-4 bg-[#4B99AD] text-white rounded-full font-bold text-sm tracking-widest uppercase hover:bg-[#3d8395] transition-all shadow-lg hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
                   View Guides
                 </a>
-                <Button variant="outline" className="rounded-full px-8 py-4 text-sm">
-                  Watch Tutorials
-                </Button>
               </div>
             </div>
 
@@ -142,24 +139,24 @@ const Installation = () => {
       </Section>
 
       {/* Installation Steps + Video - Full Viewport */}
-      <Section variant="content" className="!pt-10 !pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 max-w-6xl mx-auto px-4 md:px-6">
+      <Section variant="content" className="!pt-6 !pb-8 min-h-[100vh] flex items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-8 max-w-6xl mx-auto px-4 md:px-6 w-full">
           {/* Steps Side */}
-          <div className="bg-gray-50/50 rounded-2xl p-6 md:p-8">
+          <div className="bg-gray-50/50 rounded-2xl p-5 md:p-6 flex flex-col justify-center">
             <SectionHeader
               title="Step-by-Step Process"
               subtitle={activeTab === 'self-adhesive' ? 'For 20x20 Inch Self Adhesive Wall Panels' : 'For Decorative Ceiling Tiles and Wall Panels'}
               compact
             />
-            <div className="space-y-4 mt-6">
+            <div className="space-y-3 mt-4">
               {currentSteps.map((step, index) => (
-                <div key={step.id} className="flex gap-4 animate-fade-in-up" style={{ animationDelay: `${index * 100}ms` }}>
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold text-sm">
+                <div key={step.id} className="flex gap-3 animate-fade-in-up" style={{ animationDelay: `${index * 100}ms` }}>
+                  <div className="flex-shrink-0 w-7 h-7 rounded-full bg-primary text-white flex items-center justify-center font-bold text-xs">
                     {index + 1}
                   </div>
                   <div className="pt-0.5">
-                    <h3 className="text-sm font-semibold mb-1 text-primary">{step.title}</h3>
-                    <p className="text-secondary text-xs leading-relaxed">{step.description}</p>
+                    <h3 className="text-xs font-semibold mb-0.5 text-primary">{step.title}</h3>
+                    <p className="text-secondary text-[11px] leading-relaxed">{step.description}</p>
                   </div>
                 </div>
               ))}
@@ -167,40 +164,40 @@ const Installation = () => {
           </div>
 
           {/* Video + Downloads Side */}
-          <div className="space-y-6">
-            <div className="bg-gray-900 rounded-2xl aspect-video flex items-center justify-center relative group cursor-pointer overflow-hidden shadow-lg">
-              <img
+          <div className="space-y-3 flex flex-col justify-center">
+            <div className="bg-gray-900 rounded-2xl overflow-hidden shadow-lg" style={{ height: '420px' }}>
+              <video
                 src={activeTab === 'self-adhesive'
-                  ? "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop"
-                  : "https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=800&auto=format&fit=crop"
+                  ? "/self-adhesive-visuals.mp4"
+                  : "/Ceiling-Tiles-visuals.mp4"
                 }
-                className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700"
-                alt="Video Thumbnail"
-              />
-              <PlayCircle size={60} className="text-white relative z-10 opacity-90 group-hover:opacity-100 transition-opacity" />
-              <span className="absolute bottom-6 text-white text-xs font-bold tracking-widest uppercase">
-                Watch {activeTab === 'self-adhesive' ? 'Self-Adhesive' : 'Ceiling Tile'} Tutorial
-              </span>
+                className="w-full h-full object-cover"
+                controls
+                playsInline
+                preload="metadata"
+              >
+                Your browser does not support the video tag.
+              </video>
             </div>
 
-            <div className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm">
-              <h3 className="text-base font-bold mb-4 text-primary">Downloads</h3>
-              <div className="space-y-3">
-                <button className="flex items-center justify-between w-full p-4 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 transition-colors group">
+            <div className="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+              <h3 className="text-sm font-bold mb-2.5 text-primary">Downloads</h3>
+              <div className="space-y-2">
+                <button className="flex items-center justify-between w-full p-2.5 bg-white border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors group">
                   <div className="flex items-center">
-                    <FileText size={18} className="text-secondary group-hover:text-primary mr-3" />
-                    <span className="text-sm font-medium text-primary">
+                    <FileText size={15} className="text-secondary group-hover:text-primary mr-2" />
+                    <span className="text-[11px] font-medium text-primary">
                       {activeTab === 'self-adhesive' ? 'Self-Adhesive Installation Manual' : 'Ceiling Tile Installation Manual'} (PDF)
                     </span>
                   </div>
-                  <Download size={16} className="text-gray-400" />
+                  <Download size={13} className="text-gray-400" />
                 </button>
-                <button className="flex items-center justify-between w-full p-4 bg-white border border-gray-200 rounded-xl hover:bg-gray-50 transition-colors group">
+                <button className="flex items-center justify-between w-full p-2.5 bg-white border border-gray-200 rounded-lg hover:bg-gray-50 transition-colors group">
                   <div className="flex items-center">
-                    <FileText size={18} className="text-secondary group-hover:text-primary mr-3" />
-                    <span className="text-sm font-medium text-primary">Technical Data Sheet</span>
+                    <FileText size={15} className="text-secondary group-hover:text-primary mr-2" />
+                    <span className="text-[11px] font-medium text-primary">Technical Data Sheet</span>
                   </div>
-                  <Download size={16} className="text-gray-400" />
+                  <Download size={13} className="text-gray-400" />
                 </button>
               </div>
             </div>

@@ -449,11 +449,11 @@ const ProductList = () => {
 
                       return (
                         <div key={product.id} className="group bg-white border border-gray-100 rounded-[1.5rem] p-2 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col">
-                          <Link to={detailUrl} className="block relative aspect-square overflow-hidden bg-gray-100 rounded-2xl">
+                          <Link to={detailUrl} className="block relative aspect-square overflow-hidden bg-gray-100">
                             <img
                               src={displayImage}
                               alt={product.name}
-                              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                              className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
                             />
                             {/* Glassmorphism Overlay */}
                             <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">

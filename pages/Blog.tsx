@@ -43,11 +43,6 @@ const Blog = () => {
                             <p className="text-lg md:text-xl text-secondary/80 font-light mb-8 max-w-md mx-auto md:mx-0 leading-relaxed">
                                 Premium design insights, structural guides, and creative inspiration to make your renovations easier and more enjoyable.
                             </p>
-                            <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
-                                <button className="px-8 py-4 bg-[#4B99AD] text-white rounded-full font-bold text-sm tracking-widest uppercase hover:bg-[#3d8395] transition-all shadow-lg hover:shadow-[#4B99AD]/30 hover:-translate-y-1">
-                                    Read Articles
-                                </button>
-                            </div>
                         </div>
 
                         {/* Hero Illustration */}

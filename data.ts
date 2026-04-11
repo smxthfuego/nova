@@ -40,7 +40,7 @@ export const CATEGORIES: Category[] = [
     id: 'jharukha',
     title: 'Jharokha Panels',
     description: 'Traditional Indian Jharokha-inspired decorative panels. Bring heritage elegance to modern spaces.',
-    image: '/jharukha&ganesh-panels/201 Jarukho Gold.webp',
+    image: '/jharukha&ganesh-panels/201 Jharukho - Antique Copper.webp',
   },
   {
     id: 'ganesh-decor',
@@ -52,7 +52,7 @@ export const CATEGORIES: Category[] = [
     id: 'charcoal-louvers',
     title: 'Accessories',
     description: 'Structural louvered panels designed for superior depth, acoustic precision, and architectural elegance in modern interiors.',
-    image: '/productimages/a.jpeg',
+    image: '/accessories.webp',
   },
 ];
 

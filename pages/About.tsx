@@ -235,6 +235,258 @@ const About = () => {
           </div>
         </section>
 
+        {/* Global Presence Section - Country Flags */}
+        <section className="min-h-screen flex items-center justify-center py-20 md:py-24 bg-white border-t border-gray-100 relative overflow-hidden">
+          {/* Background Elements */}
+          <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-accent/[0.02] rounded-full blur-[120px] pointer-events-none"></div>
+          <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary/[0.02] rounded-full blur-[100px] pointer-events-none"></div>
+
+          <div className="container relative z-10">
+            <motion.div
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 1 }}
+              className="text-center mb-16 md:mb-20"
+            >
+              <span className="inline-block py-1 px-4 bg-accent/5 border border-accent/10 rounded-full text-[9px] font-bold tracking-[0.3em] uppercase text-accent mb-6">
+                Global Reach
+              </span>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl max-md:text-2xl font-serif text-[#2C3E50] mb-6 leading-tight">
+                Trusted <span className="italic text-[#4B99AD]">Worldwide</span>
+              </h2>
+              <p className="text-lg md:text-xl max-md:text-sm text-secondary/70 font-light max-w-2xl mx-auto leading-relaxed">
+                Our premium architectural surfaces grace spaces across continents, bringing Nova quality to discerning clients globally.
+              </p>
+            </motion.div>
+
+            {/* Country Flags Grid - 5 per row */}
+            <div className="grid grid-cols-5 max-md:grid-cols-3 gap-8 md:gap-12 max-w-5xl mx-auto">
+              {[
+                {
+                  name: "USA",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="600" fill="#B22234"/>
+                      {Array.from({length: 7}, (_, i) => (
+                        <rect key={i} y={i * 92.3} width="900" height="46.15" fill="#FFFFFF"/>
+                      ))}
+                      <rect width="360" height="315" fill="#3C3B6E"/>
+                      <g fill="#FFFFFF">
+                        {Array.from({length: 50}, (_, i) => {
+                          const row = Math.floor(i / 10);
+                          const col = i % 10;
+                          const offsetX = row % 2 === 1 ? 18 : 0;
+                          return (
+                            <circle key={i} cx={36 + col * 36 + offsetX} cy={31.5 + row * 31.5} r="8"/>
+                          );
+                        })}
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Canada",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="225" height="600" fill="#FF0000"/>
+                      <rect x="225" width="450" height="600" fill="#FFFFFF"/>
+                      <rect x="675" width="225" height="600" fill="#FF0000"/>
+                      <g transform="translate(450,300)" fill="#FF0000">
+                        <path d="M-60,-60 L-30,-30 L-45,-15 L-15,-45 L0,-30 L15,-45 L45,-15 L30,-30 L60,-60 L45,-45 L60,-30 L30,0 L45,15 L15,0 L0,15 L-15,0 L-45,15 L-30,0 L-60,-30 L-45,-45 Z"/>
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Malaysia",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      {Array.from({length: 14}, (_, i) => (
+                        <rect key={i} y={i * 42.86} width="900" height="42.86" fill={i % 2 === 0 ? "#CC0001" : "#FFFFFF"}/>
+                      ))}
+                      <rect width="450" height="300" fill="#010066"/>
+                      <g transform="translate(225,150)">
+                        <circle r="60" fill="#FCC116"/>
+                        <circle cx="15" r="48" fill="#010066"/>
+                        <g fill="#FCC116">
+                          {Array.from({length: 14}, (_, i) => {
+                            const angle = (i * 360 / 14 - 90) * Math.PI / 180;
+                            return <circle key={i} cx={Math.cos(angle) * 75} cy={Math.sin(angle) * 75} r="6"/>;
+                          })}
+                        </g>
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Singapore",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="300" fill="#ED2939"/>
+                      <rect y="300" width="900" height="300" fill="#FFFFFF"/>
+                      <circle cx="225" cy="150" r="60" fill="#FFFFFF"/>
+                      <circle cx="240" cy="150" r="48" fill="#ED2939"/>
+                      <g fill="#FFFFFF" transform="translate(225,150)">
+                        {Array.from({length: 5}, (_, i) => (
+                          <circle key={i} cx={Math.cos(i * 2 * Math.PI / 5 - Math.PI/2) * 25} cy={Math.sin(i * 2 * Math.PI / 5 - Math.PI/2) * 25} r="4"/>
+                        ))}
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Australia",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="600" fill="#012169"/>
+                      <g fill="#FFFFFF">
+                        <rect width="360" height="300"/>
+                        <rect x="150" width="60" height="300" fill="#C8102E"/>
+                        <rect y="120" width="360" height="60" fill="#C8102E"/>
+                      </g>
+                      <g fill="#FFFFFF">
+                        <circle cx="675" cy="150" r="8"/>
+                        <circle cx="750" cy="200" r="6"/>
+                        <circle cx="720" cy="250" r="5"/>
+                        <circle cx="800" cy="300" r="7"/>
+                        <circle cx="650" cy="350" r="6"/>
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Dubai",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="225" height="600" fill="#CE1126"/>
+                      <rect x="225" width="675" height="200" fill="#009639"/>
+                      <rect x="225" y="200" width="675" height="200" fill="#FFFFFF"/>
+                      <rect x="225" y="400" width="675" height="200" fill="#000000"/>
+                    </svg>
+                  )
+                },
+                {
+                  name: "India",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="200" fill="#FF9933"/>
+                      <rect y="200" width="900" height="200" fill="#FFFFFF"/>
+                      <rect y="400" width="900" height="200" fill="#138808"/>
+                      <circle cx="450" cy="300" r="40" fill="none" stroke="#000080" strokeWidth="2"/>
+                      <g stroke="#000080" strokeWidth="1" fill="#000080">
+                        {Array.from({length: 24}, (_, i) => (
+                          <line key={i} x1="450" y1="260" x2="450" y2="270" transform={`rotate(${i * 15} 450 300)`}/>
+                        ))}
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Vietnam",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="600" fill="#DA251D"/>
+                      <g transform="translate(450,300)" fill="#FFFF00">
+                        {Array.from({length: 5}, (_, i) => {
+                          const angle = (i * 144 - 90) * Math.PI / 180;
+                          return <circle key={i} cx={Math.cos(angle) * 80} cy={Math.sin(angle) * 80} r="12"/>;
+                        })}
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Mexico",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="300" height="600" fill="#006847"/>
+                      <rect x="300" width="300" height="600" fill="#FFFFFF"/>
+                      <rect x="600" width="300" height="600" fill="#CE1126"/>
+                      <g transform="translate(450,300)">
+                        <circle r="60" fill="#8B4513"/>
+                        <path d="M-20,-40 L0,-60 L20,-40 L15,-20 L-15,-20 Z" fill="#228B22"/>
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "United Kingdom",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="600" fill="#012169"/>
+                      <g fill="#FFFFFF">
+                        <rect x="375" width="150" height="600"/>
+                        <rect y="225" width="900" height="150"/>
+                      </g>
+                      <g fill="#C8102E">
+                        <rect x="405" width="90" height="600"/>
+                        <rect y="255" width="900" height="90"/>
+                      </g>
+                      <g fill="#FFFFFF" stroke="#C8102E" strokeWidth="30">
+                        <path d="M0,0 L900,600 M900,0 L0,600"/>
+                      </g>
+                    </svg>
+                  )
+                },
+                {
+                  name: "Netherlands",
+                  flag: (
+                    <svg viewBox="0 0 900 600" className="w-full h-full">
+                      <rect width="900" height="200" fill="#AE1C28"/>
+                      <rect y="200" width="900" height="200" fill="#FFFFFF"/>
+                      <rect y="400" width="900" height="200" fill="#21468B"/>
+                    </svg>
+                  )
+                }
+              ].map((country, index) => (
+                <motion.div
+                  key={country.name}
+                  initial={{ opacity: 0, y: 30, scale: 0.8 }}
+                  whileInView={{ opacity: 1, y: 0, scale: 1 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.6, delay: index * 0.1 }}
+                  whileHover={{ y: -8, scale: 1.05 }}
+                  className="group flex flex-col items-center"
+                >
+                  <div className="relative w-16 h-12 md:w-20 md:h-15 lg:w-24 lg:h-18 rounded-lg overflow-hidden shadow-lg border border-gray-200 group-hover:shadow-xl transition-all duration-300 mb-4">
+                    {country.flag}
+                  </div>
+                  <span className="text-xs md:text-sm font-medium text-primary group-hover:text-accent transition-colors duration-300 text-center">
+                    {country.name}
+                  </span>
+                </motion.div>
+              ))}
+            </div>
+
+            {/* Bottom Stats */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8, delay: 0.5 }}
+              className="text-center mt-16 md:mt-20"
+            >
+              <div className="flex justify-center items-center gap-8 md:gap-12">
+                <div>
+                  <div className="text-2xl md:text-3xl font-light text-accent mb-1">10+</div>
+                  <div className="text-[10px] uppercase tracking-widest text-secondary font-bold">Countries</div>
+                </div>
+                <div className="w-px h-8 bg-gray-200"></div>
+                <div>
+                  <div className="text-2xl md:text-3xl font-light text-accent mb-1">5</div>
+                  <div className="text-[10px] uppercase tracking-widest text-secondary font-bold">Continents</div>
+                </div>
+                <div className="w-px h-8 bg-gray-200"></div>
+                <div>
+                  <div className="text-2xl md:text-3xl font-light text-accent mb-1">Global</div>
+                  <div className="text-[10px] uppercase tracking-widest text-secondary font-bold">Shipping</div>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        </section>
+
         {/* Mission & Vision Section - Refined Editorial */}
         <section className="py-20 md:py-24 bg-white relative overflow-hidden border-t border-gray-100">
           {/* Subtle Branded Bloom */}

@@ -43,35 +43,45 @@ const Footer = () => {
                         </p>
                         <div className="flex gap-4 flex-wrap">
                             <a
-                                href="#"
+                                href="https://www.instagram.com/nova.decorative/"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110"
                                 aria-label="Instagram"
                             >
                                 <Instagram size={18} className="text-white" />
                             </a>
                             <a
-                                href="#"
+                                href="https://www.linkedin.com/company/nova-decorative-industries/"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110"
                                 aria-label="LinkedIn"
                             >
                                 <Linkedin size={18} className="text-white" />
                             </a>
                             <a
-                                href="#"
+                                href="https://www.facebook.com/novadecorative"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110"
                                 aria-label="Facebook"
                             >
                                 <Facebook size={18} className="text-white" />
                             </a>
                             <a
-                                href="#"
+                                href="https://in.pinterest.com/novadecorative"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110"
                                 aria-label="Pinterest"
                             >
                                 <PinterestIcon />
                             </a>
                             <a
-                                href="#"
+                                href="https://www.youtube.com/@novadecorative/shorts"
+                                target="_blank"
+                                rel="noopener noreferrer"
                                 className="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center transition-all duration-300 hover:scale-110"
                                 aria-label="YouTube"
                             >
@@ -195,13 +205,13 @@ const Footer = () => {
                         </p>
                         <div className="flex gap-6 justify-center md:justify-end">
                             <Link
-                                to="/privacy"
+                                to="/privacy-policy"
                                 className="text-white/70 hover:text-white text-xs transition-colors duration-300"
                             >
                                 Privacy Policy
                             </Link>
                             <Link
-                                to="/terms"
+                                to="/terms-of-use"
                                 className="text-white/70 hover:text-white text-xs transition-colors duration-300"
                             >
                                 Terms of Use

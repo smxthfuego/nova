@@ -10,6 +10,8 @@ import Projects from './pages/Projects';
 import Installation from './pages/Installation';
 import Blog from './pages/Blog';
 import BlogDetail from './pages/BlogDetail';
+import PrivacyPolicy from './pages/PrivacyPolicy';
+import TermsOfUse from './pages/TermsOfUse';
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -50,6 +52,8 @@ const App: React.FC = () => {
         <Route path="/installation" element={<Installation />} />
         <Route path="/blog" element={<Blog />} />
         <Route path="/blog/:slug" element={<BlogDetail />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/terms-of-use" element={<TermsOfUse />} />
       </Routes>
     </Router>
   );

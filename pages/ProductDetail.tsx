@@ -68,17 +68,15 @@ const ProductDetail = () => {
     const fileName = img.split('/').pop()?.toLowerCase() || '';
     const colorNameLower = (color || '').toLowerCase().trim();
     const id = product.id.toLowerCase();
+    
     return (
       fileName.includes('mockup') || 
       fileName.includes('mock up') || 
+      fileName.includes('mock-up') ||
       colorNameLower.includes('mockup') ||
       colorNameLower === '' ||
-      colorNameLower === '400' || 
-      colorNameLower === id ||
-      fileName === `${id}.webp` ||
-      fileName === `${id}.png` ||
-      fileName === `${id}.jpg` ||
-      fileName === `${id}.jpeg`
+      colorNameLower === '400' ||
+      colorNameLower === 'default'
     );
   };
 
@@ -168,8 +166,8 @@ const ProductDetail = () => {
           {/* ── LEFT: Image & Thumbnails ── */}
           <div className="px-6 lg:px-20 pt-16 lg:py-8 pb-6 flex flex-col justify-center items-center lg:min-h-[calc(100vh-120px)]">
 
-            {/* Main Image - Reduced size to fit swatches without scrolling */}
-            <div className="w-full max-w-[420px] aspect-square rounded-[32px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">
+            {/* Main Image - Square format */}
+            <div className="w-full max-w-[420px] aspect-square overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">
               <AnimatePresence mode="wait">
                 <motion.img
                   key={activeImage}
@@ -184,7 +182,7 @@ const ProductDetail = () => {
               </AnimatePresence>
             </div>
 
-            {/* Sub-images for the active variant + Extra images (Mockups) */}
+            {/* Sub-images for the active variant + Extra images (Mockups) - Square format */}
             {(activeVariantImages.length > 0 || mockupGalleryImages.length > 0) && (
               <div className="flex justify-center flex-wrap gap-3 mt-4">
                 {[
@@ -195,7 +193,7 @@ const ProductDetail = () => {
                   <button
                     key={idx}
                     onClick={() => setActiveImage(img)}
-                    className={`w-16 h-16 rounded-2xl overflow-hidden border-2 transition-all ${activeImage === img ? 'border-primary shadow-md scale-105' : 'border-gray-100 opacity-60 hover:opacity-100'
+                    className={`w-16 h-16 overflow-hidden border-2 transition-all ${activeImage === img ? 'border-primary shadow-md scale-105' : 'border-gray-100 opacity-60 hover:opacity-100'
                       }`}
                   >
                     <img src={img} alt={`${product.name} view ${idx + 1}`} className="w-full h-full object-cover" />
@@ -240,7 +238,7 @@ const ProductDetail = () => {
                 </p>
               </div>
 
-              {/* Colour Swatches (Moved here) */}
+              {/* Colour Swatches - Square format */}
               {galleryImages.length > 1 && (
                 <div className="mb-6">
                   <div className="grid grid-cols-7 gap-1.5 sm:gap-2 w-full">
@@ -253,7 +251,7 @@ const ProductDetail = () => {
                           setActiveVariantImages(variant.images || []);
                         }}
                         title={variant.colorName}
-                        className={`relative w-full aspect-square rounded-[8px] overflow-hidden transition-all duration-300 border-[2px] shadow-sm ${activeColorName === variant.colorName
+                        className={`relative w-full aspect-square overflow-hidden transition-all duration-300 border-[2px] shadow-sm ${activeColorName === variant.colorName
                           ? 'border-primary/30 scale-105 opacity-100'
                           : 'border-transparent hover:border-primary/10 opacity-70 hover:opacity-100 hover:scale-105'
                           }`}
@@ -306,14 +304,46 @@ const ProductDetail = () => {
 
                 {/* Secondary row */}
                 <div className="flex flex-wrap gap-4">
-                  <button className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200">
-                    <BookOpen size={14} />
-                    <span>Brochure</span>
-                  </button>
-                  <button className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200">
+                  {(() => {
+                    let brochureUrl = '';
+                    
+                    // Determine brochure URL based on category
+                    if (product.category === 'large-format') {
+                      brochureUrl = 'https://drive.google.com/file/d/1SPLEJ7iSTNXqKM-EPjrUAmjF1p7Aly6j/view?usp=drive_link';
+                    } else if (product.category === '2x2-ceiling-tiles' || product.category === 'decorative-wall-panels') {
+                      brochureUrl = 'https://drive.google.com/file/d/1xXh5FZQfZ2I4ZvTTHDExKEB-myUPRDxT/view';
+                    } else if (product.category === '3d-wall-panels') {
+                      brochureUrl = 'https://drive.google.com/file/d/1c1KybgtjKI0NfgpcnCYq3PJ7hZ2TsNu3/view';
+                    } else if (product.category === 'self-adhesive') {
+                      brochureUrl = 'https://drive.google.com/file/d/13rmnZjeWYooXMo4PnmWAQ4XIiBXIDDWi/view';
+                    }
+
+                    return brochureUrl ? (
+                      <a
+                        href={brochureUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200"
+                      >
+                        <BookOpen size={14} />
+                        <span>Brochure</span>
+                      </a>
+                    ) : (
+                      <button className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200">
+                        <BookOpen size={14} />
+                        <span>Brochure</span>
+                      </button>
+                    );
+                  })()}
+                  <a
+                    href="https://drive.google.com/file/d/1n2M4UX4atY8qUHBiUEzj3UT713VjWhMa/view"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 border border-gray-200 px-8 py-3.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-secondary hover:bg-[#F9F9F7] hover:border-gray-300 hover:text-primary transition-all duration-200"
+                  >
                     <Layers size={14} />
                     <span>Install Guide</span>
-                  </button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -459,7 +489,7 @@ const ProductDetail = () => {
                 onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 className="group flex flex-col"
               >
-                <div className="aspect-[4/5] bg-[#F9F9F7] rounded-[24px] overflow-hidden mb-5 relative shadow-sm border border-gray-50 group-hover:shadow-md transition-all duration-500">
+                <div className="aspect-square bg-[#F9F9F7] overflow-hidden mb-5 relative shadow-sm border border-gray-50 group-hover:shadow-md transition-all duration-500">
                   <img
                     src={p.image}
                     alt={p.name}
