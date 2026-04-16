@@ -98,15 +98,37 @@ const ProductDetail = () => {
   const h = parseFloat(calcHeight) || 0;
   const areaSqFt = (w * h).toFixed(2);
 
-  const getPanelCoverage = (size: string) => {
-    if (size.includes('500mm')) return 2.69;
-    if (size.includes('600mm')) return 3.87;
-    if (size.includes('20x40')) return 5.55;
-    if (size.includes('2ft')) return 4.0;
-    return 1;
+  // Category-specific panel coverage (sq ft per panel)
+  const getCoverageByCategory = (category: string): { coverage: number; panelSize: string; unit: string } => {
+    switch (category) {
+      case '3d-wall-panels':
+        // 20x20 inch = (20/12) x (20/12) = 1.667 x 1.667 = 2.778 sq ft... but 20x20 inch = 400 sq in = 400/144 = 2.778 sq ft
+        return { coverage: 2.778, panelSize: '20×20 Inch', unit: 'per panel' };
+      case 'self-adhesive':
+        // 20x20 inch = 2.778 sq ft per panel
+        return { coverage: 2.778, panelSize: '20×20 Inch', unit: 'per panel' };
+      case '2x2-ceiling-tiles':
+        // 2x2 ft = 4 sq ft per panel
+        return { coverage: 4.0, panelSize: '2×2 Ft', unit: 'per panel' };
+      case 'decorative-wall-panels':
+        // 2x2 ft = 4 sq ft per panel
+        return { coverage: 4.0, panelSize: '2×2 Ft', unit: 'per panel' };
+      case 'large-format':
+        // 20x40 inch = (20/12) x (40/12) = 1.667 x 3.333 = 5.556 sq ft per panel
+        return { coverage: 5.556, panelSize: '20×40 Inch', unit: 'per panel' };
+      default:
+        // fallback: use product spec size if available
+        if (product.specs.size?.includes('20x40') || product.specs.size?.includes('20×40')) {
+          return { coverage: 5.556, panelSize: '20×40 Inch', unit: 'per panel' };
+        }
+        if (product.specs.size?.includes('2ft') || product.specs.size?.includes('2x2') || product.specs.size?.includes('2×2')) {
+          return { coverage: 4.0, panelSize: '2×2 Ft', unit: 'per panel' };
+        }
+        return { coverage: 2.778, panelSize: '20×20 Inch', unit: 'per panel' };
+    }
   };
 
-  const coverage = getPanelCoverage(product.specs.size);
+  const { coverage, panelSize, unit } = getCoverageByCategory(product.category);
   const panelsEstimated = w * h > 0 ? Math.ceil((w * h) / coverage) : 0;
 
   // Filter related products
@@ -442,7 +464,7 @@ const ProductDetail = () => {
                   </div>
 
                   <p className="text-[9px] text-secondary/40 text-center font-medium uppercase tracking-wider">
-                    Based on {product.specs.size} panels · {coverage} sq.ft coverage each
+                    Based on {panelSize} panels · {coverage.toFixed(3)} sq.ft coverage {unit}
                   </p>
                 </div>
               </div>
