@@ -6,6 +6,7 @@ import SendButton from "@/components/ui/send-button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent } from "@/components/ui/card";
+import SEO from "@/components/SEO";
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -45,8 +46,16 @@ const Contact = () => {
   };
 
   return (
-    <div className="w-full bg-white">
-      <Navbar />
+    <>
+      <SEO
+        title="Contact Us - Get in Touch with Nova Decorative"
+        description="Contact Nova Decorative for premium 3D wall panels, ceiling tiles, and decorative surfaces. Call +91-9558011107 or visit our showroom. Expert consultation and support available."
+        keywords="contact nova decorative, wall panel supplier, ceiling tile dealer, decorative panel showroom, interior design consultation, architectural surfaces india"
+        canonicalUrl="/contact"
+        ogType="website"
+      />
+      <div className="w-full bg-white">
+        <Navbar />
 
       {/* Hero Section */}
       <section className="relative pt-32 pb-20 px-4 sm:px-6 bg-white overflow-hidden">
@@ -259,6 +268,7 @@ const Contact = () => {
 
       <Footer />
     </div>
+    </>
   );
 };
 

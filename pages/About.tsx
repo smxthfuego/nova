@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Layout } from '../components/Layout';
 import { Award, Handshake, ShieldCheck, Building2, CheckCircle2, Sparkles, PenTool, Factory, Droplets, Wind, Flame, Star, Target, Lightbulb } from 'lucide-react';
+import SEO from '../components/SEO';
 
 const About = () => {
   const values = [
@@ -38,6 +39,13 @@ const About = () => {
 
   return (
     <Layout>
+      <SEO
+        title="About Us - Premium Decorative Panel Manufacturer"
+        description="Learn about Nova Decorative, India's leading manufacturer of premium 3D wall panels, ceiling tiles, and decorative surfaces. Committed to quality, innovation, and customer satisfaction since our inception."
+        keywords="about nova decorative, wall panel manufacturer, ceiling tile manufacturer india, premium interior surfaces, architectural panels, decorative panel company"
+        canonicalUrl="/about"
+        ogType="website"
+      />
       <div className="min-h-screen">
         {/* Hero Section - Split Layout matching Blog/Dealer */}
         <section className="min-h-screen flex items-center justify-center bg-white overflow-hidden pt-20">

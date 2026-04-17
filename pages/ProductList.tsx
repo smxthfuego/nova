@@ -4,6 +4,8 @@ import { Layout } from '../components/Layout';
 import { PRODUCTS, CATEGORIES } from '../data';
 import { Filter, ArrowRight, Search, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Helmet } from 'react-helmet-async';
+import SEO from '../components/SEO';
+import { generateCategorySEO } from '../utils/seoHelpers';
 
 const PRODUCTS_PER_PAGE = 12;
 
@@ -239,13 +241,25 @@ const ProductList = () => {
     ? 'All Collections' 
     : CATEGORIES.find(c => c.id === selectedCategory)?.title || 'Products';
 
+  // Generate advanced SEO using helpers
+  const categorySEO = selectedCategory === 'all'
+    ? {
+        title: 'Premium Decorative Wall Panels & Ceiling Tiles | Buy Online India',
+        description: `Shop ${totalVariantCount}+ premium decorative wall panels, 3D wall panels, ceiling tiles online. Water-resistant, fire-rated, easy installation. Free shipping across India. Best prices guaranteed. Transform your space today.`,
+        keywords: 'decorative wall panels India, 3D wall panels online, ceiling tiles India, self adhesive panels, buy wall panels online, decorative panels manufacturer, premium wall decor, luxury interior panels, wall panels price, ceiling tiles price',
+        h1: 'Premium Decorative Wall Panels & Ceiling Tiles - Buy Online India'
+      }
+    : generateCategorySEO(selectedCategory, filteredProducts.length, totalVariantCount);
+
   return (
     <Layout>
-      <Helmet>
-        <title>{`${currentCategoryTitle} | Premium Decorative Wall Panels & Ceiling Tiles`}</title>
-        <meta name="description" content={`Explore our ${currentCategoryTitle.toLowerCase()} featuring luxury 3D wall panels, charcoal louvers, and self-adhesive surfaces. Perfect for premium home and office interiors.`} />
-        <meta name="keywords" content="decorative wall panels, luxury home decor, 3d wall panels india, ceiling tile designs, charcoal louvers, interior design surfaces" />
-      </Helmet>
+      <SEO
+        title={categorySEO.title}
+        description={categorySEO.description}
+        keywords={categorySEO.keywords}
+        canonicalUrl={selectedCategory === 'all' ? '/products' : `/products?category=${selectedCategory}`}
+        ogType="website"
+      />
       {/* Hero Section - Immersive Full Viewport */}
       <section className="relative h-screen min-h-[600px] w-full flex items-center justify-center overflow-hidden">
         {/* Background Image Slider */}

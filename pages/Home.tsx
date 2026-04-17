@@ -9,6 +9,7 @@ import { Check, Shield, PenTool, Truck, ArrowRight, Headphones, Leaf, Droplets, 
 import { motion } from 'motion/react';
 import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
 import { Helmet } from 'react-helmet-async';
+import SEO from '../components/SEO';
 
 // Hero slider images
 const HERO_SLIDES = [
@@ -65,12 +66,13 @@ const Home = () => {
 
   return (
     <Layout>
-      <Helmet>
-        <title>Nova Decorative | India's Leading 3D Wall Panels & Ceiling Tiles Manufacturer</title>
-        <meta name="description" content="Elevate your interiors with Nova Decorative. Premium 3D wall panels, 20x20 self-adhesive panels, and designer ceiling tiles. High-quality architectural surfaces for home and office." />
-        <meta name="keywords" content="nova decorative, 3d wall panels india, self adhesive wall panels, decorative ceiling tiles, charcoal louvers, interior design india, wall decor store" />
-        <link rel="canonical" href="https://nova-decorative.com/" />
-      </Helmet>
+      <SEO
+        title="Nova Decorative | India's Leading 3D Wall Panels & Ceiling Tiles Manufacturer"
+        description="Elevate your interiors with Nova Decorative. Premium 3D wall panels, 20x20 self-adhesive panels, and designer ceiling tiles. High-quality architectural surfaces for home and office. Water-resistant, fire-rated, and easy to install."
+        keywords="nova decorative, 3d wall panels india, self adhesive wall panels, decorative ceiling tiles, 2x2 ceiling tiles, charcoal louvers, interior design india, wall decor, luxury wall panels, premium ceiling tiles, architectural surfaces"
+        canonicalUrl="/"
+        ogType="website"
+      />
       {/* Hero Section with Slider - Full Viewport */}
       <section className="snap-section-hero relative bg-primary overflow-hidden h-screen max-md:h-[80vh] flex items-center justify-center">
         {/* Slider Images */}

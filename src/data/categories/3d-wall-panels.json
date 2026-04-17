@@ -5,11 +5,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/701/701 Almond Sand mirror.webp",
-    "colorName": "Almond Sand mirror",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "701-1",
-        "colorName": "Almond Sand mirror",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/701/701 Almond Sand mirror.webp",
         "images": [
           "/productimages/3d wall panels/701/701 Almond Sand mirror.webp"
@@ -17,7 +17,7 @@
       },
       {
         "id": "701-2",
-        "colorName": "Chautney green Mirror",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/701/701 Chautney green Mirror.webp",
         "images": [
           "/productimages/3d wall panels/701/701 Chautney green Mirror.webp"
@@ -41,7 +41,7 @@
       },
       {
         "id": "701-5",
-        "colorName": "Velour Gray gold Mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp",
         "images": [
           "/productimages/3d wall panels/701/701 Velour Gray gold Mirror.webp"
@@ -57,7 +57,7 @@
       },
       {
         "id": "701-8",
-        "colorName": "mint crush Mirror",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/701/701 mint crush Mirror.webp",
         "images": [
           "/productimages/3d wall panels/701/701 mint crush Mirror.webp"
@@ -128,7 +128,7 @@
       },
       {
         "id": "702-5",
-        "colorName": "Velour Gray new",
+        "colorName": "Velour Gray New",
         "image": "/productimages/3d wall panels/702/702 Velour Gray new.webp",
         "images": [
           "/productimages/3d wall panels/702/702 Velour Gray new.webp"
@@ -152,7 +152,7 @@
       },
       {
         "id": "702-9",
-        "colorName": "704 Chutney Green",
+        "colorName": "Chutney Green",
         "image": "/productimages/3d wall panels/702/704 Chutney Green.webp",
         "images": [
           "/productimages/3d wall panels/702/704 Chutney Green.webp"
@@ -179,7 +179,7 @@
     ],
     "extraImages": [
       "/productimages/3d wall panels/702/702 White mockup.webp"
-        ]
+    ]
   },
   {
     "id": "703",
@@ -187,11 +187,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp",
-    "colorName": "Almond Sand gold mirror",
+    "colorName": "Almond Sand Gold Mirror",
     "variants": [
       {
         "id": "703-2",
-        "colorName": "Almond Sand gold mirror",
+        "colorName": "Almond Sand Gold Mirror",
         "image": "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/703/703 Almond Sand gold mirror.webp"
@@ -199,7 +199,7 @@
       },
       {
         "id": "703-3",
-        "colorName": "Chutney Green gold mirror",
+        "colorName": "Chutney Green Gold Mirror",
         "image": "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/703/703 Chutney Green gold mirror.webp"
@@ -274,11 +274,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/704/704 almond sand.webp",
-    "colorName": "almond sand",
+    "colorName": "Almond Sand",
     "variants": [
       {
         "id": "704-2",
-        "colorName": "almond sand",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/704/704 almond sand.webp",
         "images": [
           "/productimages/3d wall panels/704/704 almond sand.webp"
@@ -286,7 +286,7 @@
       },
       {
         "id": "704-3",
-        "colorName": "chutney green",
+        "colorName": "Chutney Green",
         "image": "/productimages/3d wall panels/704/704 chutney green.webp",
         "images": [
           "/productimages/3d wall panels/704/704 chutney green.webp"
@@ -294,7 +294,7 @@
       },
       {
         "id": "704-4",
-        "colorName": "mint crush",
+        "colorName": "Mint Crush",
         "image": "/productimages/3d wall panels/704/704 mint crush.webp",
         "images": [
           "/productimages/3d wall panels/704/704 mint crush.webp"
@@ -302,7 +302,7 @@
       },
       {
         "id": "704-5",
-        "colorName": "moccasin",
+        "colorName": "Moccasin",
         "image": "/productimages/3d wall panels/704/704 moccasin.webp",
         "images": [
           "/productimages/3d wall panels/704/704 moccasin.webp"
@@ -310,7 +310,7 @@
       },
       {
         "id": "704-6",
-        "colorName": "steel",
+        "colorName": "Steel",
         "image": "/productimages/3d wall panels/704/704 steel.webp",
         "images": [
           "/productimages/3d wall panels/704/704 steel.webp"
@@ -318,7 +318,7 @@
       },
       {
         "id": "704-7",
-        "colorName": "velour gray",
+        "colorName": "Velour Gray",
         "image": "/productimages/3d wall panels/704/704 velour gray.webp",
         "images": [
           "/productimages/3d wall panels/704/704 velour gray.webp"
@@ -367,7 +367,7 @@
       },
       {
         "id": "705-3",
-        "colorName": "almond sand",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/705/705 almond sand.webp",
         "images": [
           "/productimages/3d wall panels/705/705 almond sand.webp"
@@ -375,7 +375,7 @@
       },
       {
         "id": "705-4",
-        "colorName": "chutney green",
+        "colorName": "Chutney Green",
         "image": "/productimages/3d wall panels/705/705 chutney green.webp",
         "images": [
           "/productimages/3d wall panels/705/705 chutney green.webp"
@@ -383,7 +383,7 @@
       },
       {
         "id": "705-5",
-        "colorName": "mint crush",
+        "colorName": "Mint Crush",
         "image": "/productimages/3d wall panels/705/705 mint crush.webp",
         "images": [
           "/productimages/3d wall panels/705/705 mint crush.webp"
@@ -391,7 +391,7 @@
       },
       {
         "id": "705-6",
-        "colorName": "mocassin",
+        "colorName": "Moccasin",
         "image": "/productimages/3d wall panels/705/705 mocassin.webp",
         "images": [
           "/productimages/3d wall panels/705/705 mocassin.webp"
@@ -399,7 +399,7 @@
       },
       {
         "id": "705-7",
-        "colorName": "steel",
+        "colorName": "Steel",
         "image": "/productimages/3d wall panels/705/705 steel.webp",
         "images": [
           "/productimages/3d wall panels/705/705 steel.webp"
@@ -407,7 +407,7 @@
       },
       {
         "id": "705-8",
-        "colorName": "velor gray",
+        "colorName": "Velour Gray",
         "image": "/productimages/3d wall panels/705/705 velor gray.webp",
         "images": [
           "/productimages/3d wall panels/705/705 velor gray.webp"
@@ -442,11 +442,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
-    "colorName": "Alomnd Sand",
+    "colorName": "Almond Sand",
     "variants": [
       {
         "id": "706-1",
-        "colorName": "Alomnd Sand",
+        "colorName": "Almond Sand",
         "image": "/productimages/3d wall panels/706/706 Alomnd Sand.webp",
         "images": [
           "/productimages/3d wall panels/706/706 Alomnd Sand.webp"
@@ -454,7 +454,7 @@
       },
       {
         "id": "706-2",
-        "colorName": "Chutney green",
+        "colorName": "Chutney Green",
         "image": "/productimages/3d wall panels/706/706 Chutney green.webp",
         "images": [
           "/productimages/3d wall panels/706/706 Chutney green.webp"
@@ -470,7 +470,7 @@
       },
       {
         "id": "706-4",
-        "colorName": "Mocassin",
+        "colorName": "Moccasin",
         "image": "/productimages/3d wall panels/706/706 Mocassin.webp",
         "images": [
           "/productimages/3d wall panels/706/706 Mocassin.webp"
@@ -616,11 +616,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/708/708 Almond Sand mirror.webp",
-    "colorName": "Almond Sand mirror",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "708-1",
-        "colorName": "Almond Sand mirror",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/708/708 Almond Sand mirror.webp",
         "images": [
           "/productimages/3d wall panels/708/708 Almond Sand mirror.webp"
@@ -644,7 +644,7 @@
       },
       {
         "id": "708-4",
-        "colorName": "Moccasin mirror",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/708/708 Moccasin mirror.webp",
         "images": [
           "/productimages/3d wall panels/708/708 Moccasin mirror.webp"
@@ -652,7 +652,7 @@
       },
       {
         "id": "708-5",
-        "colorName": "Steel mirror",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/708/708 Steel mirror.webp",
         "images": [
           "/productimages/3d wall panels/708/708 Steel mirror.webp"
@@ -660,7 +660,7 @@
       },
       {
         "id": "708-6",
-        "colorName": "Velour Gray gold Mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp",
         "images": [
           "/productimages/3d wall panels/708/708 Velour Gray gold Mirror.webp"
@@ -715,7 +715,7 @@
       },
       {
         "id": "709-2",
-        "colorName": "Chuteny Green",
+        "colorName": "Chutney Green",
         "image": "/productimages/3d wall panels/709/709 Chuteny Green.webp",
         "images": [
           "/productimages/3d wall panels/709/709 Chuteny Green.webp"
@@ -755,7 +755,7 @@
       },
       {
         "id": "709-7",
-        "colorName": "White Mocuup",
+        "colorName": "White",
         "image": "/productimages/3d wall panels/709/709 White Mocuup.webp",
         "images": [
           "/productimages/3d wall panels/709/709 White Mocuup.webp"
@@ -839,7 +839,7 @@
       },
       {
         "id": "710-6",
-        "colorName": "Velour Gray new",
+        "colorName": "Velour Gray New",
         "image": "/productimages/3d wall panels/710/710 Velour Gray new.webp",
         "images": [
           "/productimages/3d wall panels/710/710 Velour Gray new.webp"
@@ -981,7 +981,7 @@
       },
       {
         "id": "712-2",
-        "colorName": "Chutney Green mirror",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/712/712 Chutney Green mirror.webp",
         "images": [
           "/productimages/3d wall panels/712/712 Chutney Green mirror.webp"
@@ -997,7 +997,7 @@
       },
       {
         "id": "712-4",
-        "colorName": "Moccasin mirror",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/712/712 Moccasin mirror.webp",
         "images": [
           "/productimages/3d wall panels/712/712 Moccasin mirror.webp"
@@ -1005,7 +1005,7 @@
       },
       {
         "id": "712-5",
-        "colorName": "Steel Gold mirror",
+        "colorName": "Steel Gold Mirror",
         "image": "/productimages/3d wall panels/712/712 Steel Gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/712/712 Steel Gold mirror.webp"
@@ -1013,7 +1013,7 @@
       },
       {
         "id": "712-6",
-        "colorName": "Velour Gray Gold mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/712/712 Velour Gray Gold mirror.webp"
@@ -1143,11 +1143,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/714/714 Almond Sand mirror.webp",
-    "colorName": "Almond Sand mirror",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "714-1",
-        "colorName": "Almond Sand mirror",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/714/714 Almond Sand mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Almond Sand mirror.webp"
@@ -1155,7 +1155,7 @@
       },
       {
         "id": "714-2",
-        "colorName": "Chutney Green mirror",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/714/714 Chutney Green mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Chutney Green mirror.webp"
@@ -1163,7 +1163,7 @@
       },
       {
         "id": "714-3",
-        "colorName": "Mint Crush mrrior",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Mint Crush mrrior.webp"
@@ -1171,7 +1171,7 @@
       },
       {
         "id": "714-4",
-        "colorName": "Moccasin mirror",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/714/714 Moccasin mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Moccasin mirror.webp"
@@ -1179,7 +1179,7 @@
       },
       {
         "id": "714-5",
-        "colorName": "Steel mirror",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/714/714 Steel mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Steel mirror.webp"
@@ -1187,7 +1187,7 @@
       },
       {
         "id": "714-6",
-        "colorName": "Velour Gray GOLD  Mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 Velour Gray GOLD  Mirror.webp"
@@ -1195,7 +1195,7 @@
       },
       {
         "id": "714-9",
-        "colorName": "White mirror",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/714/714 White mirror.webp",
         "images": [
           "/productimages/3d wall panels/714/714 White mirror.webp"
@@ -1319,11 +1319,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
-    "colorName": "Almond Sand Gold mirror",
+    "colorName": "Almond Sand Gold Mirror",
     "variants": [
       {
         "id": "716-1",
-        "colorName": "Almond Sand Gold mirror",
+        "colorName": "Almond Sand Gold Mirror",
         "image": "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Almond Sand Gold mirror.webp"
@@ -1331,7 +1331,7 @@
       },
       {
         "id": "716-2",
-        "colorName": "Chutney Green Gold mirror",
+        "colorName": "Chutney Green Gold Mirror",
         "image": "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Chutney Green Gold mirror.webp"
@@ -1339,7 +1339,7 @@
       },
       {
         "id": "716-3",
-        "colorName": "Mint Crush gold mirror",
+        "colorName": "Mint Crush Gold Mirror",
         "image": "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Mint Crush gold mirror.webp"
@@ -1347,7 +1347,7 @@
       },
       {
         "id": "716-4",
-        "colorName": "Moccasin mirror",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/716/716 Moccasin mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Moccasin mirror.webp"
@@ -1355,7 +1355,7 @@
       },
       {
         "id": "716-5",
-        "colorName": "Steel gold mirror",
+        "colorName": "Steel Gold Mirror",
         "image": "/productimages/3d wall panels/716/716 Steel gold mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Steel gold mirror.webp"
@@ -1363,7 +1363,7 @@
       },
       {
         "id": "716-6",
-        "colorName": "Velour Gray Mirror new",
+        "colorName": "Velour Gray Mirror New",
         "image": "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp",
         "images": [
           "/productimages/3d wall panels/716/716 Velour Gray Mirror new.webp"
@@ -1371,7 +1371,7 @@
       },
       {
         "id": "716-8",
-        "colorName": "White mirror",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/716/716 White mirror.webp",
         "images": [
           "/productimages/3d wall panels/716/716 White mirror.webp"
@@ -1406,11 +1406,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
-    "colorName": "Almond Sand mirror",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "717-1",
-        "colorName": "Almond Sand mirror",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/717/717 Almond Sand mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Almond Sand mirror.webp"
@@ -1418,7 +1418,7 @@
       },
       {
         "id": "717-2",
-        "colorName": "Chutney Green mirror",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/717/717 Chutney Green mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Chutney Green mirror.webp"
@@ -1426,7 +1426,7 @@
       },
       {
         "id": "717-3",
-        "colorName": "Mint Crush mirror",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/717/717 Mint Crush mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Mint Crush mirror.webp"
@@ -1434,7 +1434,7 @@
       },
       {
         "id": "717-4",
-        "colorName": "Moccasin mirror",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/717/717 Moccasin mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Moccasin mirror.webp"
@@ -1442,7 +1442,7 @@
       },
       {
         "id": "717-5",
-        "colorName": "Steel mirror",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/717/717 Steel mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Steel mirror.webp"
@@ -1450,7 +1450,7 @@
       },
       {
         "id": "717-6",
-        "colorName": "Velour Gray mirror",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/717/717 Velour Gray mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 Velour Gray mirror.webp"
@@ -1458,7 +1458,7 @@
       },
       {
         "id": "717-8",
-        "colorName": "white mirror",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/717/717 white mirror.webp",
         "images": [
           "/productimages/3d wall panels/717/717 white mirror.webp"
@@ -1513,7 +1513,7 @@
       },
       {
         "id": "718-3",
-        "colorName": "Mit Crush Mirror",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp",
         "images": [
           "/productimages/3d wall panels/718/718 Mit Crush Mirror.webp"
@@ -1537,7 +1537,7 @@
       },
       {
         "id": "718-6",
-        "colorName": "Velour Gray GOLD Mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp",
         "images": [
           "/productimages/3d wall panels/718/718 Velour Gray GOLD Mirror.webp"
@@ -1580,11 +1580,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
-    "colorName": "MINT CRUSH MIRROR",
+    "colorName": "Mint Crush Mirror",
     "variants": [
       {
         "id": "719-1",
-        "colorName": "MINT CRUSH MIRROR",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp",
         "images": [
           "/productimages/3d wall panels/719/719 MINT CRUSH MIRROR.webp"
@@ -1608,7 +1608,7 @@
       },
       {
         "id": "719-4",
-        "colorName": "Velour Gray GOLD mirror",
+        "colorName": "Velour Gray Gold Mirror",
         "image": "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp",
         "images": [
           "/productimages/3d wall panels/719/719 Velour Gray GOLD mirror.webp"
@@ -1616,7 +1616,7 @@
       },
       {
         "id": "719-5",
-        "colorName": "White Gold Mirror 2",
+        "colorName": "White Gold Mirror",
         "image": "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp",
         "images": [
           "/productimages/3d wall panels/719/719 White Gold Mirror 2.webp"
@@ -1624,7 +1624,7 @@
       },
       {
         "id": "719-6",
-        "colorName": "almond sand Gold Mirror",
+        "colorName": "Almond Sand Gold Mirror",
         "image": "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp",
         "images": [
           "/productimages/3d wall panels/719/719 almond sand Gold Mirror.webp"
@@ -1632,7 +1632,7 @@
       },
       {
         "id": "719-7",
-        "colorName": "chutney green Gold Mirror",
+        "colorName": "Chutney Green Gold Mirror",
         "image": "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp",
         "images": [
           "/productimages/3d wall panels/719/719 chutney green Gold Mirror.webp"
@@ -1664,11 +1664,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp",
-    "colorName": "Almond Sand Mirror@300x-100",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "720-1",
-        "colorName": "Almond Sand Mirror@300x-100",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Almond Sand Mirror@300x-100.webp"
@@ -1676,7 +1676,7 @@
       },
       {
         "id": "720-2",
-        "colorName": "Chutney Green mirror@300x-100",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Chutney Green mirror@300x-100.webp"
@@ -1684,7 +1684,7 @@
       },
       {
         "id": "720-3",
-        "colorName": "Mint crush mirror@300x-100",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Mint crush mirror@300x-100.webp"
@@ -1692,7 +1692,7 @@
       },
       {
         "id": "720-4",
-        "colorName": "Moccasin Mirror@300x-100",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Moccasin Mirror@300x-100.webp"
@@ -1700,7 +1700,7 @@
       },
       {
         "id": "720-5",
-        "colorName": "Steel Mirror@300x-100",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Steel Mirror@300x-100.webp"
@@ -1708,7 +1708,7 @@
       },
       {
         "id": "720-6",
-        "colorName": "Velour Gray mirror@300x-100",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 Velour Gray mirror@300x-100.webp"
@@ -1716,7 +1716,7 @@
       },
       {
         "id": "720-7",
-        "colorName": "White Mirror@300x-100",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/720/720 White Mirror@300x-100.webp"
@@ -1748,11 +1748,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
-    "colorName": "Almond sand mirror@300x-100",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "721-1",
-        "colorName": "Almond sand mirror@300x-100",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 Almond sand mirror@300x-100.webp"
@@ -1760,7 +1760,7 @@
       },
       {
         "id": "721-2",
-        "colorName": "Chutney Green Mirror@300x-100",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 Chutney Green Mirror@300x-100.webp"
@@ -1768,7 +1768,7 @@
       },
       {
         "id": "721-3",
-        "colorName": "White mirror@300x-100",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/721/721 White mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 White mirror@300x-100.webp"
@@ -1776,7 +1776,7 @@
       },
       {
         "id": "721-4",
-        "colorName": "mint crush mirror@300x-100",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 mint crush mirror@300x-100.webp"
@@ -1784,7 +1784,7 @@
       },
       {
         "id": "721-5",
-        "colorName": "moccasin mirror@300x-100",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 moccasin mirror@300x-100.webp"
@@ -1792,7 +1792,7 @@
       },
       {
         "id": "721-6",
-        "colorName": "steel mirror@300x-100",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 steel mirror@300x-100.webp"
@@ -1800,7 +1800,7 @@
       },
       {
         "id": "721-7",
-        "colorName": "velour gray miirror@300x-100",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/721/721 velour gray miirror@300x-100.webp"
@@ -1832,11 +1832,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
-    "colorName": "Almond Sand Mirror@300x-100",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "722-1",
-        "colorName": "Almond Sand Mirror@300x-100",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Almond Sand Mirror@300x-100.webp"
@@ -1844,7 +1844,7 @@
       },
       {
         "id": "722-2",
-        "colorName": "Chutney Green mirror@300x-100",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Chutney Green mirror@300x-100.webp"
@@ -1852,7 +1852,7 @@
       },
       {
         "id": "722-3",
-        "colorName": "Mint Crush Mirror@300x-100",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Mint Crush Mirror@300x-100.webp"
@@ -1860,7 +1860,7 @@
       },
       {
         "id": "722-4",
-        "colorName": "Moccasin Mirror@300x-100",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Moccasin Mirror@300x-100.webp"
@@ -1868,7 +1868,7 @@
       },
       {
         "id": "722-5",
-        "colorName": "Steel Mirror@300x-100",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Steel Mirror@300x-100.webp"
@@ -1876,7 +1876,7 @@
       },
       {
         "id": "722-6",
-        "colorName": "Velour Gray Mirror@300x-100",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 Velour Gray Mirror@300x-100.webp"
@@ -1884,7 +1884,7 @@
       },
       {
         "id": "722-7",
-        "colorName": "White mirror@300x-100",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/722/722 White mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/722/722 White mirror@300x-100.webp"
@@ -1916,11 +1916,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
-    "colorName": "Almond Sand mirror@300x-100",
+    "colorName": "Almond Sand Mirror",
     "variants": [
       {
         "id": "723-1",
-        "colorName": "Almond Sand mirror@300x-100",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Almond Sand mirror@300x-100.webp"
@@ -1928,7 +1928,7 @@
       },
       {
         "id": "723-2",
-        "colorName": "Chutney Green mirror@300x-100",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Chutney Green mirror@300x-100.webp"
@@ -1936,7 +1936,7 @@
       },
       {
         "id": "723-3",
-        "colorName": "Mint Crush Mirror@300x-100",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Mint Crush Mirror@300x-100.webp"
@@ -1944,7 +1944,7 @@
       },
       {
         "id": "723-4",
-        "colorName": "Moccasin Mirror@300x-100",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Moccasin Mirror@300x-100.webp"
@@ -1952,7 +1952,7 @@
       },
       {
         "id": "723-5",
-        "colorName": "Steel Miroor@300x-100",
+        "colorName": "Steel Mirror",
         "image": "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Steel Miroor@300x-100.webp"
@@ -1960,7 +1960,7 @@
       },
       {
         "id": "723-6",
-        "colorName": "Velour Gray mirror@300x-100",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 Velour Gray mirror@300x-100.webp"
@@ -1968,7 +1968,7 @@
       },
       {
         "id": "723-7",
-        "colorName": "white mirror gold@300x-100",
+        "colorName": "White Mirror Gold",
         "image": "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/723/723 white mirror gold@300x-100.webp"
@@ -2000,11 +2000,11 @@
     "category": "3d-wall-panels",
     "priceRange": "",
     "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
-    "colorName": "Steel@300x-100",
+    "colorName": "Steel",
     "variants": [
       {
         "id": "724-1",
-        "colorName": "Steel@300x-100",
+        "colorName": "Steel",
         "image": "/productimages/3d wall panels/724/724 Steel@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 Steel@300x-100.webp"
@@ -2012,7 +2012,7 @@
       },
       {
         "id": "724-2",
-        "colorName": "almond sand mirror@300x-100",
+        "colorName": "Almond Sand Mirror",
         "image": "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 almond sand mirror@300x-100.webp"
@@ -2020,7 +2020,7 @@
       },
       {
         "id": "724-3",
-        "colorName": "chutney green mirror@300x-100",
+        "colorName": "Chutney Green Mirror",
         "image": "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 chutney green mirror@300x-100.webp"
@@ -2028,7 +2028,7 @@
       },
       {
         "id": "724-4",
-        "colorName": "mint crush mirror@300x-100",
+        "colorName": "Mint Crush Mirror",
         "image": "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 mint crush mirror@300x-100.webp"
@@ -2036,7 +2036,7 @@
       },
       {
         "id": "724-5",
-        "colorName": "moccasin mirror@300x-100",
+        "colorName": "Moccasin Mirror",
         "image": "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 moccasin mirror@300x-100.webp"
@@ -2044,7 +2044,7 @@
       },
       {
         "id": "724-6",
-        "colorName": "velour gray mirror@300x-100",
+        "colorName": "Velour Gray Mirror",
         "image": "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 velour gray mirror@300x-100.webp"
@@ -2052,7 +2052,7 @@
       },
       {
         "id": "724-7",
-        "colorName": "white mirror@300x-100",
+        "colorName": "White Mirror",
         "image": "/productimages/3d wall panels/724/724 white mirror@300x-100.webp",
         "images": [
           "/productimages/3d wall panels/724/724 white mirror@300x-100.webp"

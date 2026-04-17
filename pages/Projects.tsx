@@ -177,39 +177,81 @@ const Projects = () => {
             ))}
           </div>
 
-          {/* Pagination Controls */}
+          {/* Pagination Controls - Responsive */}
           {totalPages > 1 && (
-            <div className="mt-16 flex items-center justify-center gap-2">
+            <div className="mt-16 flex items-center justify-center gap-2 max-sm:gap-1.5 px-4 overflow-hidden">
               <button
                 onClick={() => goToPage(Math.max(1, currentPage - 1))}
                 disabled={currentPage === 1}
-                className="p-2.5 rounded-full border border-gray-200 text-secondary hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                className="p-2 max-sm:p-1.5 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
               >
-                <ChevronLeft size={20} />
+                <ChevronLeft size={18} />
               </button>
-              
-              <div className="flex items-center gap-2 px-4">
-                {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) => (
-                  <button
-                    key={page}
-                    onClick={() => goToPage(page)}
-                    className={`w-10 h-10 rounded-full text-sm font-medium transition-all ${
-                      currentPage === page
-                        ? 'bg-accent text-white shadow-lg shadow-accent/20'
-                        : 'text-secondary hover:bg-gray-100'
-                    }`}
-                  >
-                    {page}
-                  </button>
-                ))}
+
+              <div className="flex items-center gap-1.5 max-sm:gap-1">
+                {(() => {
+                  const delta = 2; // Show +/- 2 pages around current (5 buttons total on desktop)
+                  const mobileDelta = 1; // Show +/- 1 page on mobile (3 buttons total)
+                  const isMobile = typeof window !== 'undefined' && window.innerWidth < 640;
+                  const activeDelta = isMobile ? mobileDelta : delta;
+                  
+                  const range = [];
+                  const rangeWithDots = [];
+                  
+                  // Always show first page
+                  if (currentPage > activeDelta + 1) {
+                    rangeWithDots.push(1);
+                    if (currentPage > activeDelta + 2) {
+                      rangeWithDots.push('...');
+                    }
+                  }
+                  
+                  // Show pages around current page
+                  for (let i = Math.max(1, currentPage - activeDelta); i <= Math.min(totalPages, currentPage + activeDelta); i++) {
+                    range.push(i);
+                    rangeWithDots.push(i);
+                  }
+                  
+                  // Always show last page
+                  if (currentPage < totalPages - activeDelta) {
+                    if (currentPage < totalPages - activeDelta - 1) {
+                      rangeWithDots.push('...');
+                    }
+                    rangeWithDots.push(totalPages);
+                  }
+
+                  return rangeWithDots.map((pageNum, idx) => {
+                    if (pageNum === '...') {
+                      return (
+                        <span key={`ellipsis-${idx}`} className="w-10 h-10 max-sm:w-8 max-sm:h-8 flex items-center justify-center text-secondary/40">
+                          ...
+                        </span>
+                      );
+                    }
+                    
+                    return (
+                      <button
+                        key={pageNum}
+                        onClick={() => goToPage(pageNum as number)}
+                        className={`w-10 h-10 max-sm:w-8 max-sm:h-8 rounded-lg text-sm max-sm:text-xs font-medium transition-all ${
+                          currentPage === pageNum
+                            ? 'bg-accent text-white shadow-lg shadow-accent/20'
+                            : 'hover:bg-gray-50 text-secondary border border-gray-200'
+                        }`}
+                      >
+                        {pageNum}
+                      </button>
+                    );
+                  });
+                })()}
               </div>
 
               <button
                 onClick={() => goToPage(Math.min(totalPages, currentPage + 1))}
                 disabled={currentPage === totalPages}
-                className="p-2.5 rounded-full border border-gray-200 text-secondary hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+                className="p-2 max-sm:p-1.5 rounded-lg border border-gray-200 disabled:opacity-30 disabled:cursor-not-allowed hover:bg-gray-50 transition-colors"
               >
-                <ChevronRight size={20} />
+                <ChevronRight size={18} />
               </button>
             </div>
           )}

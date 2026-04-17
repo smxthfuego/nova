@@ -4,24 +4,24 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { PRODUCTS } from '../data';
 import {
-  ArrowLeft,
   ChevronRight,
   BookOpen,
   Layers,
-  Search,
   ShieldCheck,
   Droplets,
   Flame,
   Feather,
   Zap,
-  BadgeCheck,
-  Leaf,
   ArrowRight,
   AlertCircle,
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Helmet } from 'react-helmet-async';
 import WhatsAppButton from '../components/WhatsAppButton';
+import Breadcrumbs from '../components/Breadcrumbs';
+import SEO from '../components/SEO';
+import { CATEGORIES } from '../data';
+import { generateProductSEO, generateProductFAQ } from '../utils/seoHelpers';
 
 const ProductDetail = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -43,12 +43,14 @@ const ProductDetail = () => {
         ? product.variants?.find(v => v.colorName === initialColor)
         : null;
 
-      if (variantToSet) {
+      if (variantToSet && variantToSet.image) {
         setActiveImage(variantToSet.image);
         setActiveColorName(variantToSet.colorName);
         setActiveVariantImages(variantToSet.images || []);
       } else {
-        setActiveImage(product.image);
+        // Fallback to product image or first valid variant image
+        const fallbackImage = product.image || product.variants?.[0]?.image || '/placeholder.webp';
+        setActiveImage(fallbackImage);
         setActiveColorName(product.colorName || 'Default');
         const initialVariant = product.variants?.find(v => v.image === product.image);
         setActiveVariantImages(initialVariant?.images || []);
@@ -160,26 +162,64 @@ const ProductDetail = () => {
     },
   ];
 
+  // Get category info for breadcrumbs and SEO
+  const categoryInfo = CATEGORIES.find(c => c.id === product.category);
+  const categoryTitle = categoryInfo?.title || product.category.replace(/-/g, ' ');
+
+  // Generate advanced SEO using helpers
+  const productSEO = generateProductSEO(
+    product.name,
+    product.category,
+    activeColorName || 'Default',
+    product.specs.material || 'Premium Material',
+    product.specs.finish || 'Premium Finish',
+    product.specs.size || 'Standard Size'
+  );
+
+  // Generate FAQ schema
+  const faqSchema = generateProductFAQ(product.name, product.category);
+
+  // Breadcrumb items
+  const breadcrumbItems = [
+    { label: 'Products', path: '/products' },
+    { label: categoryTitle, path: `/products?category=${product.category}` },
+    { label: product.name },
+  ];
+
   return (
     <div className="min-h-screen w-full bg-white flex flex-col">
-      <Helmet>
-        <title>{`${product.name}${activeColorName !== 'Default' ? ` - ${activeColorName}` : ''} | Nova Decorative`}</title>
-        <meta name="description" content={`Premium ${product.name} in ${activeColorName} color. ${product.description.substring(0, 150)}... Perfect for luxury interiors.`} />
-        <meta name="keywords" content={`${product.name}, ${activeColorName}, wall panels, luxury decor, interior design`} />
-      </Helmet>
+      <SEO
+        title={productSEO.title}
+        description={productSEO.description}
+        keywords={productSEO.keywords}
+        canonicalUrl={`/products/${product.slug}`}
+        ogImage={activeImage}
+        ogType="product"
+        productSchema={{
+          name: product.name,
+          image: activeImage,
+          description: product.description,
+          brand: 'Nova Decorative',
+          category: categoryTitle,
+          offers: {
+            availability: 'InStock',
+            url: `/products/${product.slug}`,
+          },
+        }}
+      />
+      {/* FAQ Schema */}
+      <script type="application/ld+json">
+        {JSON.stringify(faqSchema)}
+      </script>
       <Navbar />
       <div className="h-[70px] lg:h-[88px] w-full flex-shrink-0" />
 
       {/* ── HERO: Split Layout ── */}
       <section className="relative w-full border-b border-gray-100">
-        {/* ── BACK BUTTON (Absolute positioned) ── */}
-        <button
-          onClick={() => window.history.back()}
-          className="absolute top-6 left-6 lg:left-20 z-20 inline-flex items-center gap-2 text-sm font-medium text-secondary/70 hover:text-primary transition-colors duration-200 group"
-        >
-          <ArrowLeft size={16} className="group-hover:-translate-x-1 transition-transform duration-200" />
-          <span>Back to Products</span>
-        </button>
+        {/* ── BREADCRUMBS (Absolute positioned) ── */}
+        <div className="absolute top-6 left-6 lg:left-20 z-20">
+          <Breadcrumbs items={breadcrumbItems} />
+        </div>
         
         {/* Split Background (Now consistent white) */}
         <div className="absolute inset-y-0 left-0 w-1/2 bg-white z-0 hidden lg:block" />
@@ -191,18 +231,24 @@ const ProductDetail = () => {
 
             {/* Main Image - Square format */}
             <div className="w-full max-w-[420px] aspect-square overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] group cursor-zoom-in relative bg-white border border-gray-100/50">
-              <AnimatePresence mode="wait">
-                <motion.img
-                  key={activeImage}
-                  src={activeImage}
-                  alt={product.name}
-                  className="absolute inset-0 w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
-                  initial={{ opacity: 0 }}
-                  animate={{ opacity: 1 }}
-                  exit={{ opacity: 0 }}
-                  transition={{ duration: 0.4 }}
-                />
-              </AnimatePresence>
+              {activeImage ? (
+                <AnimatePresence mode="wait">
+                  <motion.img
+                    key={activeImage}
+                    src={activeImage}
+                    alt={product.name}
+                    className="absolute inset-0 w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.4 }}
+                  />
+                </AnimatePresence>
+              ) : (
+                <div className="absolute inset-0 flex items-center justify-center bg-gray-50">
+                  <p className="text-secondary/40 text-sm">No image available</p>
+                </div>
+              )}
             </div>
 
             {/* Gallery Thumbnails */}
@@ -210,12 +256,12 @@ const ProductDetail = () => {
               <div className="flex justify-center flex-wrap gap-3 mt-4">
                 {[
                   activeImage, 
-                  ...activeVariantImages.filter(img => img !== activeImage),
-                  ...mockupGalleryImages.filter(img => img !== activeImage)
-                ].slice(0, 6).map((img, idx) => (
+                  ...activeVariantImages.filter(img => img && img !== activeImage),
+                  ...mockupGalleryImages.filter(img => img && img !== activeImage)
+                ].filter(Boolean).slice(0, 6).map((img, idx) => (
                   <button
                     key={idx}
-                    onClick={() => setActiveImage(img)}
+                    onClick={() => img && setActiveImage(img)}
                     className={`w-16 h-16 overflow-hidden border-2 transition-all ${activeImage === img ? 'border-primary shadow-md scale-105' : 'border-gray-100 opacity-60 hover:opacity-100'
                       }`}
                   >
