@@ -20,6 +20,9 @@ const ProductList = () => {
   const selectedCategory = searchParams.get('category') || 'all';
   const searchQuery = searchParams.get('q') || '';
   const selectedColors = useMemo(() => searchParams.get('colors')?.split(',') || [], [searchParams]);
+  const colorPrefix = searchParams.get('colorPrefix') || '';
+  const colorExcludePrefix = searchParams.get('colorExcludePrefix') || '';
+  const multicolorMode = searchParams.get('multicolor') === 'true';
   const selectedSizes = useMemo(() => searchParams.get('sizes')?.split(',').filter(Boolean) || [], [searchParams]);
   const selectedDepths = useMemo(() => searchParams.get('depths')?.split(',').filter(Boolean) || [], [searchParams]);
   const selectedApps = useMemo(() => searchParams.get('apps')?.split(',').filter(Boolean) || [], [searchParams]);
@@ -119,9 +122,16 @@ const ProductList = () => {
   const filteredProducts = useMemo(() => {
     let result = PRODUCTS;
 
-    // Filter by Category
+    // Special case: Multicolor mode shows ALL products from ALL categories
+    if (multicolorMode) {
+      // Skip all filters, just randomize and return all products
+      return [...result].sort(() => Math.random() - 0.5);
+    }
+
+    // Filter by Category (support multiple categories separated by comma)
     if (selectedCategory !== 'all') {
-      result = result.filter(p => p.category === selectedCategory);
+      const categories = selectedCategory.split(',').map(c => c.trim());
+      result = result.filter(p => categories.includes(p.category));
     }
 
     // Filter by Search Query
@@ -133,13 +143,27 @@ const ProductList = () => {
       );
     }
 
-    // Filter by Colors
+    // Filter by Color Prefix (e.g., "Antique" matches "Antique Brass", "Antique Gold", etc.)
+    // Only show products where the main/default color starts with the prefix
+    if (colorPrefix) {
+      result = result.filter(p => p.colorName?.startsWith(colorPrefix));
+    }
+
+    // Filter by Colors (pattern match - includes any color that contains the selected color name)
+    // But excludes colors that start with the colorExcludePrefix (e.g., exclude "Antique" colors)
     if (selectedColors.length > 0) {
       result = result.filter(p => {
         const productColors = p.variants 
           ? p.variants.map(v => v.colorName) 
           : [p.colorName];
-        return selectedColors.some(sc => productColors.includes(sc));
+        // Check if any product color contains any of the selected colors
+        // AND does not start with the exclude prefix
+        return selectedColors.some(sc => 
+          productColors.some(pc => 
+            pc?.includes(sc) && 
+            (!colorExcludePrefix || !pc?.startsWith(colorExcludePrefix))
+          )
+        );
       });
     }
 
@@ -160,8 +184,20 @@ const ProductList = () => {
       );
     }
 
+    // Randomize products when:
+    // 1. Multiple categories are selected (for Pastel Series)
+    // 2. Using colorPrefix (for Antique Series)
+    // 3. Multiple colors are selected (for Metallic Series)
+    // 4. Single color selected across all categories (for Pearl White Series)
+    if ((selectedCategory !== 'all' && selectedCategory.includes(',')) || 
+        colorPrefix || 
+        selectedColors.length > 1 ||
+        (selectedColors.length === 1 && selectedCategory === 'all')) {
+      result = [...result].sort(() => Math.random() - 0.5);
+    }
+
     return result;
-  }, [selectedCategory, searchQuery, selectedColors, selectedSizes, selectedDepths, selectedApps]);
+  }, [selectedCategory, searchQuery, selectedColors, colorPrefix, colorExcludePrefix, multicolorMode, selectedSizes, selectedDepths, selectedApps]);
 
   const totalVariantCount = useMemo(() => {
     let count = 0;
@@ -176,7 +212,10 @@ const ProductList = () => {
           return !isMockup;
         });
         const variantsToCount = selectedColors.length > 0
-          ? validVariants.filter(v => selectedColors.includes(v.colorName))
+          ? validVariants.filter(v => 
+              selectedColors.some(sc => v.colorName?.includes(sc)) &&
+              (!colorExcludePrefix || !v.colorName?.startsWith(colorExcludePrefix))
+            )
           : validVariants;
         count += (variantsToCount?.length || 0);
       } else {
@@ -184,7 +223,7 @@ const ProductList = () => {
       }
     });
     return count;
-  }, [filteredProducts, selectedColors]);
+  }, [filteredProducts, selectedColors, colorExcludePrefix]);
 
   const totalPages = Math.ceil(filteredProducts.length / PRODUCTS_PER_PAGE);
   const paginatedProducts = useMemo(() => {
@@ -362,7 +401,7 @@ const ProductList = () => {
                 {/* Depth Filters */}
                 {filterCriteria.depths.length > 0 && (
                   <div className="mb-8">
-                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Depth</h4>
+                    <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">Material Thickness</h4>
                     <div className="space-y-1 text-sm text-secondary">
                       {filterCriteria.depths.map(depth => (
                         <label key={depth} className="flex items-center space-x-3 p-2 hover:bg-gray-50 rounded-lg transition-colors cursor-pointer">
@@ -433,13 +472,31 @@ const ProductList = () => {
                         return !isMockup;
                       });
 
-                      const matchedVariant = selectedColors.length > 0 
-                        ? (validVariants.find(v => selectedColors.includes(v.colorName)) || null)
+                      // Priority 1: If colorPrefix is active, find the variant matching the prefix
+                      const prefixMatchedVariant = colorPrefix 
+                        ? validVariants.find(v => v.colorName?.startsWith(colorPrefix))
+                        : null;
+
+                      // Priority 2: If specific colors are selected, find matching variant (pattern match)
+                      // Exclude variants that start with colorExcludePrefix
+                      const colorMatchedVariant = selectedColors.length > 0 
+                        ? (validVariants.find(v => 
+                            selectedColors.some(sc => v.colorName?.includes(sc)) &&
+                            (!colorExcludePrefix || !v.colorName?.startsWith(colorExcludePrefix))
+                          ) || null)
                         : null;
                       
-                      // Determination for visual variety: pick a variant based on ID hash if no color selected
+                      // Priority 3: For multicolor mode, pick a truly random variant
+                      // Priority 4: For visual variety, pick a variant based on ID hash
+                      const randomVariant = multicolorMode && validVariants.length > 0
+                        ? validVariants[Math.floor(Math.random() * validVariants.length)]
+                        : null;
+                      
                       const varietyIndex = product.id.split('').reduce((acc, char) => acc + char.charCodeAt(0), 0) % (validVariants.length || 1);
                       const defaultVariant = validVariants[varietyIndex] || validVariants[0];
+
+                      // Determine which variant to display (prefix takes priority, then color match, then random for multicolor, then default)
+                      const matchedVariant = prefixMatchedVariant || colorMatchedVariant || randomVariant;
 
                       const displayImage = matchedVariant?.image || defaultVariant?.image || product.image;
                       const displayColor = matchedVariant?.colorName || defaultVariant?.colorName || product.colorName;

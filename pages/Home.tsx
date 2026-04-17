@@ -20,11 +20,11 @@ const HERO_SLIDES = [
 
 // Color palette for Select by Color section
 const COLOR_PALETTE = [
-  { name: 'Antique Series', color: '#8E7618', image: '/colours/antique.webp' },
-  { name: 'Metallic Series', color: '#D4AF37', image: '/colours/gold.webp' },
-  { name: 'Pearl White Series', color: '#F5F5F5', image: '/colours/white.webp' },
-  { name: 'Multicolor Series', color: '#824E2E', image: '/colours/wooden.webp' },
-  { name: 'Patels Series', color: '#FFD1DC', image: '/colours/pastel.webp' },
+  { name: 'Antique Series', color: '#8E7618', image: '/colours/antique.webp', link: '/products?category=2x2-ceiling-tiles&colorPrefix=Antique' },
+  { name: 'Metallic Series', color: '#D4AF37', image: '/colours/gold.webp', link: '/products?category=2x2-ceiling-tiles&colors=Gold,Silver,Brass,Copper&colorExcludePrefix=Antique' },
+  { name: 'Pearl White Series', color: '#F5F5F5', image: '/colours/white.webp', link: '/products?colors=Pearl White' },
+  { name: 'Multicolor Series', color: '#824E2E', image: '/colours/wooden.webp', link: '/products?multicolor=true' },
+  { name: 'Pastel Series', color: '#FFD1DC', image: '/productimages/3d wall panels/702/702 Moccasin.webp', link: '/products?category=self-adhesive,large-format,3d-wall-panels' },
 ];
 
 // YouTube Shorts data
@@ -613,7 +613,7 @@ const Home = () => {
             {COLOR_PALETTE.map((item, idx) => (
               <Link
                 key={idx}
-                to={`/products?color=${item.name.toLowerCase().replace(/ /g, '-')}`}
+                to={item.link}
                 className="group flex flex-col items-center w-24 md:w-36"
               >
                 <div className="relative w-full aspect-square rounded-full overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.12)] group-hover:scale-105 group-hover:shadow-[0_20px_40px_rgb(0,0,0,0.2)] transition-all duration-500 border border-gray-100">

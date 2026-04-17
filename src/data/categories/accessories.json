@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ng1-antique-copper",
+    "name": "NG 1 Decorative Trim - Antique Copper",
+    "slug": "ng1-antique-copper",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Antique Copper.webp",
+    "colorName": "Antique Copper",
+    "description": "Premium PVC decorative trim with antique copper finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Antique Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Antique Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  },
+  {
+    "id": "ng1-antique-gold",
+    "name": "NG 1 Decorative Trim - Antique Gold",
+    "slug": "ng1-antique-gold",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Antique Gold.webp",
+    "colorName": "Antique Gold",
+    "description": "Premium PVC decorative trim with antique gold finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Antique Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Antique Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  },
+  {
+    "id": "ng1-antique-silver",
+    "name": "NG 1 Decorative Trim - Antique Silver",
+    "slug": "ng1-antique-silver",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Antique Silver.webp",
+    "colorName": "Antique Silver",
+    "description": "Premium PVC decorative trim with antique silver finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Antique Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Antique Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  },
+  {
+    "id": "ng1-copper",
+    "name": "NG 1 Decorative Trim - Copper",
+    "slug": "ng1-copper",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Copper.webp",
+    "colorName": "Copper",
+    "description": "Premium PVC decorative trim with metallic copper finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Metallic Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Metallic Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  },
+  {
+    "id": "ng1-gold",
+    "name": "NG 1 Decorative Trim - Gold",
+    "slug": "ng1-gold",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Gold.webp",
+    "colorName": "Gold",
+    "description": "Premium PVC decorative trim with metallic gold finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Metallic Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Metallic Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  },
+  {
+    "id": "ng1-silver",
+    "name": "NG 1 Decorative Trim - Silver",
+    "slug": "ng1-silver",
+    "category": "charcoal-louvers",
+    "priceRange": "₹₹",
+    "image": "/productimages/accessories/NG 1 - Silver.webp",
+    "colorName": "Silver",
+    "description": "Premium PVC decorative trim with metallic silver finish. Perfect for adding elegant borders and finishing touches to your ceiling tile installations.",
+    "features": [
+      "Easy Installation",
+      "Durable PVC Material",
+      "Metallic Finish",
+      "Lightweight Design"
+    ],
+    "specs": {
+      "size": "2ft X 2CM",
+      "thickness": "N/A",
+      "material": "PVC",
+      "finish": "Metallic Finish",
+      "weight": "0.2kg"
+    },
+    "applications": [
+      "Ceiling Borders",
+      "Wall Trim",
+      "Decorative Edging",
+      "Residential",
+      "Commercial"
+    ]
+  }
+]

@@ -63,6 +63,7 @@ import selfAdhesive from './src/data/categories/self-adhesive.json';
 import jharukha from './src/data/categories/jharukha.json';
 import ganeshDecor from './src/data/categories/ganesh-decor.json';
 import charcoalLouvers from './src/data/categories/fire-rated-ribbon.json';
+import accessories from './src/data/categories/accessories.json';
 import ceilingTiles2x2 from './src/data/categories/2x2-ceiling-tiles.json';
 
 const createSlug = (name: string) => name.toLowerCase().replace(/ /g, '-').replace(/[^\w-]+/g, '');
@@ -75,6 +76,7 @@ export const PRODUCTS: Product[] = [
   ...jharukha,
   ...ganeshDecor,
   ...charcoalLouvers,
+  ...accessories,
   ...ceilingTiles2x2,
   ...ceilingTiles2x2.map((p: any) => ({ 
     ...p, 
