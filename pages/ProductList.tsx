@@ -379,7 +379,7 @@ const ProductList = () => {
                 )}
 
                 {/* Application Filters */}
-                {filterCriteria.apps.length > 0 && (
+                {filterCriteria.apps.length > 0 && selectedCategory !== 'accessories' && (
                   <div className="mb-8">
                     <h4 className="font-bold text-xs uppercase tracking-widest mb-4 text-primary">By Application</h4>
                     <div className="space-y-1 text-sm text-secondary">
