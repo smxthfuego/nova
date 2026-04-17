@@ -303,7 +303,7 @@ const ProductDetail = () => {
                   { label: 'Finish', value: product.specs.finish },
                   { label: 'Size', value: product.specs.size },
                   { label: 'Pattern Size', value: product.specs.patternSize },
-                  { label: 'Depth', value: product.specs.thickness },
+                  { label: 'Thickness', value: product.specs.thickness },
                 ].filter(s => s.value).map((spec, i) => (
                   <div key={spec.label} className="border-b border-gray-100 pb-2">
                     <p className="text-[8px] font-bold uppercase tracking-[0.2em] text-secondary/50 mb-1">
