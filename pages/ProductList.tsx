@@ -538,7 +538,9 @@ const ProductList = () => {
                             <div className="mb-4">
                               <h3 className="text-base font-medium text-primary mb-1">{product.name}</h3>
                               <div className="flex items-center justify-between">
-                                <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
+                                {product.category !== 'charcoal-louvers' && (
+                                  <p className="text-[10px] font-bold uppercase tracking-widest text-secondary/70">{product.category.replace('-', ' ')}</p>
+                                )}
                                 {displayColor && (
                                   <span className="text-[9px] text-accent font-medium italic">{displayColor}</span>
                                 )}

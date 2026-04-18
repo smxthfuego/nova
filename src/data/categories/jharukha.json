@@ -32,6 +32,11 @@
         "id": "j-201-antique-silver",
         "colorName": "Antique Silver",
         "image": "/jharukha&ganesh-panels/201 Jharukho - Antique Silver.webp"
+      },
+      {
+        "id": "j-201-white-antique-metallic",
+        "colorName": "White/Antique/Metallic Finish",
+        "image": "/jharukha&ganesh-panels/201 Jarukho Gold.webp"
       }
     ],
     "description": "Exquisite Jharokha 201 decorative panel, inspired by heritage Indian architecture. Features intricate carving and premium metallic finishes to bring royal elegance to any modern space.",
@@ -45,7 +50,7 @@
       "size": "24x48 Inch",
       "thickness": "18mm",
       "material": "PVC",
-      "finish": "Metallic Polish",
+      "finish": "White/Antique/Metallic Finish",
       "weight": "4.2kg"
     },
     "applications": [
@@ -72,6 +77,11 @@
         "id": "j-203-pearl-white",
         "colorName": "Pearl White",
         "image": "/jharukha&ganesh-panels/203 jharukha peral white.webp"
+      },
+      {
+        "id": "j-203-white-antique-metallic",
+        "colorName": "White/Antique/Metallic Finish",
+        "image": "/jharukha&ganesh-panels/203 jharukha Antique Gold.webp"
       }
     ],
     "description": "Minimalist yet traditional Jharokha 203 panel, designed to create a focal point in spiritual and high-end residential spaces. Features deep texture and refined color options.",
@@ -85,7 +95,7 @@
       "size": "24x48 Inch",
       "thickness": "12mm",
       "material": "PVC",
-      "finish": "Premium Painted",
+      "finish": "White/Antique/Metallic Finish",
       "weight": "3.8kg"
     },
     "applications": [
